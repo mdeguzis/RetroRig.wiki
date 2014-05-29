@@ -1,1 +1,0 @@
-This is a placeholder FAQ page for testing/running RetroRig in Virtualbox, including suggested settings and use scenarios.
