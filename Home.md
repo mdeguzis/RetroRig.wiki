@@ -1,4 +1,4 @@
-(http://www.libregeek.org/wp-content/uploads/2014/05/retro2.jpg) 
+![alt text]((http://www.libregeek.org/wp-content/uploads/2014/05/retro2.jpg "") 
 
 ### Table of Contents
 * [Intro](#intro)
