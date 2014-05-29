@@ -4,26 +4,24 @@
 
 ### Intro
 Welcome to the RetroRig wiki! Here you can find information on the RetroRig projects, as well as tips and tricks on getting RetroRig to work on your Ubuntu installation. Some sections may be incomplete, so please be patient. If folks are interested in contributing, please let me know!
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
 
 <a name="source"></a>
 ### Source website
