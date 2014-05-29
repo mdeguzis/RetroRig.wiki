@@ -1,5 +1,5 @@
 ### FAQ
-* [Why can't I launch a Sega Genesis game?](#intro)
+* [Why can't I launch a Sega Genesis game?](#gens-launch)
 
 # <a name="gens-launch"></a>
 ### Why can't I launch a Sega Genesis game?]
