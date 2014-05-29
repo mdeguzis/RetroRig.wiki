@@ -1,5 +1,5 @@
 # Table of Contents
-* [Intor](#intro)
+* [Intro](#intro)
 * [Source Website](#source-web)
 
 # <a name="intro"></a>
