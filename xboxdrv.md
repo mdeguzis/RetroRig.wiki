@@ -1,6 +1,10 @@
 ### Table of Contents
 * [About xboxdrv](#about)
-* [Using init scripts](#init)
+* [Install](#install)
+* [Implementation Methods](#methods)
+* [Using init scripts (default)](#init)
+* [Using multiple instances of xboxddrv](#multiple)
+* [Using the command line](#cli)
 
 # <a name="about"></a>
 ### About xboxdrv
@@ -9,6 +13,18 @@ Xboxdrv is a Xbox/Xbox360 gamepad driver for Linux that works in
 userspace. It is an alternative to the xpad kernel driver and has
 support for Xbox1 gamepads, Xbox360 USB gamepads and Xbox360 wireless
 gamepads.
+
+# <a name="install"</a>
+### Installing
+
+RetroRig includes xboxdrv as part of its base install, but if you should need to add it manually for whatever reason, you can install it as so:
+````
+sudo apt-get install xboxdrv
+````
+What follows below are the implementation methods you can use.
+
+# <a name="methods"></a>
+## Implementation Methods
 
 # <a name="init"></a>
 ### xboxdrv configuration
@@ -133,3 +149,33 @@ esac
 To specifiy the amount of controller, edit the variable CONTROLLER_NUM.
 
 It is generally advisable to use the daemon mode, 'cause it uses less CPU and RAM instead of several xboxdrv processes for each controller.
+
+# <a name="multiple></a>
+### Multiples instances of xboxdrv
+
+You have to launch multiple instances of xboxdrv (one for each controller). I have found this method to be sub-optimal in some cases, where controllers are disconnected at different times. Resycning a wireless receiver (if wireless is used) helps to some degree.
+
+For example we can edit the file **/etc/rc.local** to start instances of xboxdrv during boot
+
+Here is an example of what to insert in **/etc/rc.local** for 4 wireless pads (put this just before **exit 0**):
+
+    xboxdrv --trigger-as-button --wid 0 --led 2 --deadzone 4000 --silent &
+    sleep 1
+    xboxdrv --trigger-as-button --wid 1 --led 3 --deadzone 4000 --silent &
+    sleep 1
+    xboxdrv --trigger-as-button --wid 2 --led 4 --deadzone 4000 --silent &
+    sleep 1
+    xboxdrv --trigger-as-button --wid 3 --led 5 --deadzone 4000 --silent &
+
+(replace the `--wid` by `--id` if you use wired controllers)
+You **must** swich-on your pads before booting the raspberry.
+
+Notice the `sleep 1` between each instance: this prevents the RPi from setting random controllers with random led status; adjust timing if necessary.
+
+# <a name="cli"></a>
+### Using the command line
+````
+Another way is to specify this single command :
+
+xboxdrv -D i 0 --next-controller -i 1 --next-controller -i 2 --next-controller -i 3 --deadzone 4000 --dbus disabled &
+````
