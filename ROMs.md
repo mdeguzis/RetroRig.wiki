@@ -2,7 +2,8 @@
 * [Intro] (#intro)
 * [Adding ROMs] (#roms)
 
-# <a name="intro"></a>
+<a name="intro"></a>
+***
 ### Intro
 It is a good idea to load games before hand into the predefined folders after the configuration option is ran and you reboot your PC. On first startup Rom Collection Browser will ask for games to import. Several emulators are supported and built in for easy importing.ROMs for emulators are NOT provided for legal reasons. Due to legal gray areas with BIOS files, they will not be provided for emulators that require them (e.g. pcsx, pcsx2). Please do not request these items be added.
 
@@ -19,7 +20,8 @@ Currently importing ROMs into XBMC is a keyboard-less affair for the following c
 * TurboGraphx 16
 
 
-# <a name="roms"></a>
+<a name="roms"></a>
+***
 ### Adding ROMs
 
 All ROMs should be placed in the respective folder under "/home/$USER/Games/ROMs". In due time, I will
