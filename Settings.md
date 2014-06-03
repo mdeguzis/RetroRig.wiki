@@ -56,7 +56,6 @@ In almost all cases, I tried to use a layout that was as true to the original ga
 ***
 ### Controller Layout: Xbox 360
 
-***
 #### XBMC Navigation
 Due to the dpad and triggers being mapped as buttons, the entire XML keyboard mapping file had to be rewritten.
 
