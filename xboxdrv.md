@@ -25,10 +25,10 @@ What follows below are the implementation methods you can use.
 
 # <a name="methods"></a>
 ## Implementation Methods
+RetroRig, by default, makes use of an init script designed for Debian based systems (up until systemd becomes standard across all variants like Ubuntu).The init.d script uses the daemon "-D" Option to handle adding new controllers with correct indicator IDs. Using the daemon method is preferred over launching several different instances, where controllers may hook into the controller hub at the wrong time. Save the follwing content to **/etc/init.d/xboxdrv**:
 
 # <a name="init"></a>
-### xboxdrv configuration
-RetroRig, by default, makes use of an init script designed for Debian based systems (up until systemd becomes standard across all variants like Ubuntu).The init.d script uses the daemon "-D" Option to handle adding new controllers with correct indicator IDs. Using the daemon method is preferred over launching several different instances, where controllers may hook into the controller hub at the wrong time. Save the follwing content to **/etc/init.d/xboxdrv**:
+### Using an init script (default)
 ```
 #! /bin/bash
 ### BEGIN INIT INFO
