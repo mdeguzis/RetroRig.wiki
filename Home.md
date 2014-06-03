@@ -1,6 +1,6 @@
 ### Table of Contents
 * [Intro](#intro)
-* [Main Documentation](#main)
+* [Main Wiki Documentation](#main)
 * [Source Website](#source-web)
 
 # <a name="intro"></a>
