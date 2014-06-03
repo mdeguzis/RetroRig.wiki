@@ -121,8 +121,8 @@ P3 Coin Insert 7
 P4 Coin Insert 8
 Volume Up: Right joystick up
 Volume Up: Right joystick down
-Quick Save State (Left-Thumbstick), requires slot number 0-9!
-Quick Load State (Right-Thumstick), requires slot number 0-9!
+Quick Save State (Left-Thumbstick click), requires slot number 0-9!
+Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 ***
 ##### Mupen64Plus
@@ -139,8 +139,8 @@ Z Trigger (RT)
 Start (Start)
 Select (Select)
 Exit emulator (Guide)
-Quick Save State (Left-Thumbstick)
-Quick Load State (Right-Thumstick)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
 ***
 ##### Stella
@@ -153,8 +153,8 @@ Booster top trigger (B)
 Select (Start)
 Reset (Select)
 Exit emulator (Guide)
-Quick Save State (Left-Thumbstick)
-Quick Load State (Right-Thumstick)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
 ***
 ##### Mednafen (GBC)
@@ -165,8 +165,8 @@ B (A)
 Start (Start)
 Select (Select)
 Exit emulator (Guide)
-Quick Save State (Left-Thumbstick)
-Quick Load State (Right-Thumstick)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
 ***
 ##### Mednafen (SNES)
@@ -179,8 +179,8 @@ Y (X)
 Start (Start)
 Select (Select)
 Exit emulator (Guide)
-Quick Save State (Left-Thumbstick)
-Quick Load State (Right-Thumstick)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
 ***
 ##### Mednafen (NES)
@@ -191,8 +191,8 @@ B (A)
 Start (Start)
 Select (Select)
 Exit emulator (Guide)
-Quick Save State (Left-Thumbstick)
-Quick Load State (Right-Thumstick)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
 ***
 ##### Mednafen (Sega Master System)
@@ -204,8 +204,8 @@ C (A)
 Start (Start)
 Select (Select)
 Exit emulator (Guide)
-Quick Save State (Left-Thumbstick)
-Quick Load State (Right-Thumstick)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
 ***
 ##### Mednafen (GBA)
@@ -216,8 +216,8 @@ B (A)
 Start (Start)  
 Select (Select)  
 Exit emulator (Guide)  
-Quick Save State (Left-Thumbstick)  
-Quick Load State (Right-Thumstick)  
+Quick Save State (Left-Thumbstick click)  
+Quick Load State (Right-Thumstick click)  
 ````
 ***
 ##### Mednafen (Sega Game Gear)
@@ -228,8 +228,8 @@ Button 2 (B)
 Start (Start)  
 Select (Select)  
 Exit emulator (Guide)  
-Quick Save State (Left-Thumbstick)  
-Quick Load State (Right-Thumstick)  
+Quick Save State (Left-Thumbstick click)  
+Quick Load State (Right-Thumstick click)  
 ````
 ***
 ##### Mednafen (TurboGraphx 16)
@@ -246,6 +246,6 @@ IV (LB)
 V (Y)
 VI (RB)
 Exit emulator (Guide)  
-Quick Save State (Left-Thumbstick)  
-Quick Load State (Right-Thumstick)  
+Quick Save State (Left-Thumbstick click)  
+Quick Load State (Right-Thumstick click)  
 ````
