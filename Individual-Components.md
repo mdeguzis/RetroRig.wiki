@@ -1,0 +1,21 @@
+### Table of Contents
+* [About](#about)
+* [Individual Components](#components)
+
+# <a name="about"></a>
+###  About
+
+Here you can find a current list of the individual components used for RetroRig.
+
+# <a name="components"></a>
+### Individual components
+
+* [XBMC](https://github.com/ProfessorKaos64/RetroRig/wiki/XBMC)
+* [ROM Collection Browser](https://github.com/ProfessorKaos64/RetroRig/wiki/romcollectionbrowser)
+* [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen)
+* [Mupen64plus](https://github.com/ProfessorKaos64/RetroRig/wiki/mupen64plus)
+* [Stella](https://github.com/ProfessorKaos64/RetroRig/wiki/stella)
+* [xboxdrv](https://github.com/ProfessorKaos64/RetroRig/wiki/xboxdrv)
+* [qjoypad](https://github.com/ProfessorKaos64/RetroRig/wiki/qjoypad)
+* [Ubuntu 14.04 LTS](releases.ubuntu.com/14.04/)
+* [jstest-gtk](https://github.com/ProfessorKaos64/RetroRig/wiki/jstest-gtk)
