@@ -6,17 +6,20 @@
 * [About the controller layouts](#about-controllers)
 * [Controller Layout: Xbox 360](#layout-xbox360)
 
-# <a name="intro"></a>
+<a name="intro"></a>
+***
 ### Intro
 
 This section serves as a statement to the current preset, adjustable, and future plans for settings from within RetroRig. For manual adjustment advice and help, please see the [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig/wiki/2.-Advanced-Configuration) page on the wiki.
 
-# <a name="current"></a>
+<a name="current"></a>
+***
 ### Current settings
 
 * [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/Medafen)
 
-# <a name="currentadj"></a>
+<a name="currentadj"></a>
+***
 ### Current adjustable settings
 * Resolution for emulators that support it
 * Gamepad selection
@@ -24,7 +27,8 @@ This section serves as a statement to the current preset, adjustable, and future
 * Change plugins/filters/scaling (in progress)
 * Enable SSH support with custom port, if desired.
 
-# <a name="resolution"></a>
+<a name="resolution"></a>
+***
 ### Resolution settings
 
 Some emulator support custom resolutions, others only support filters/scalers/plugin configuration changes. Below is a current listing of both. The latter is not yet implemented.
@@ -43,15 +47,20 @@ pcsx2
 Stella
 ````
 
-# <a name="about-controllers"></a>
+<a name="about-controllers"></a>
+***
 ### About the controller layouts
 In almost all cases, I tried to use a layout that was as true to the original gamepad (such as swapping B and A for SNES/NES controllers). I am open to suggestions on better layouts (please submit an issues ticket). On the subject of letting the user pick, each emulator is unique, and there is no "blanket" configuration, since some use A for this action, and another may use A for another. I figured a nice layout explanation would be just as effective.
 
-# <a name="layout-xbox360"></a>
+<a name="layout-xbox360"></a>
+***
 ### Controller Layout: Xbox 360
 
+***
 #### XBMC Navigation
 Due to the dpad and triggers being mapped as buttons, the entire XML keyboard mapping file had to be rewritten.
+
+***
 ##### General
 ````
 Primary Control: Dpad
@@ -80,8 +89,9 @@ BigStepBack (dpad down)
 StepBack (dpad left)
 StepForward (dpad right)
 ````
-
+***
 ##### MAME
+
 A note on player "start" buttons. There has to be some kind of limitation somewhere with a gamepad. If you're solo gaming, start will work fine, but other players have to chime in with 2,3, or 4 on the keyboard. MAME controls are very extensive, so key entry had to be cut somewhere. 
 
 Also, when asked on ROM startup to perform a "left/right", they are asking for the interface left/right, which is dpad right/left, not the joystick.
@@ -116,6 +126,7 @@ Volume Up: Right joystick down
 Quick Save State (Left-Thumbstick), requires slot number 0-9!
 Quick Load State (Right-Thumstick), requires slot number 0-9!
 ````
+***
 ##### Mupen64Plus
 
 ````
@@ -133,6 +144,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick)
 Quick Load State (Right-Thumstick)
 ````
+***
 ##### Stella
 
 ````
@@ -146,6 +158,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick)
 Quick Load State (Right-Thumstick)
 ````
+***
 ##### Mednafen (GBC)
 ````
 Primary Control: Dpad
@@ -157,6 +170,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick)
 Quick Load State (Right-Thumstick)
 ````
+***
 ##### Mednafen (SNES)
 ````
 Primary Control: Joystick
@@ -170,6 +184,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick)
 Quick Load State (Right-Thumstick)
 ````
+***
 ##### Mednafen (NES)
 ````
 Primary Control: Joystick
@@ -181,6 +196,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick)
 Quick Load State (Right-Thumstick)
 ````
+***
 ##### Mednafen (Sega Master System)
 ````
 Primary Control: Joystick
@@ -193,6 +209,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick)
 Quick Load State (Right-Thumstick)
 ````
+***
 ##### Mednafen (GBA)
 ````
 Primary Control: Joystick  
@@ -204,6 +221,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick)  
 Quick Load State (Right-Thumstick)  
 ````
+***
 ##### Mednafen (Sega Game Gear)
 ````
 Primary Control: Joystick
@@ -215,6 +233,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick)  
 Quick Load State (Right-Thumstick)  
 ````
+***
 ##### Mednafen (TurboGraphx 16)
 **Note:** This layout uses the "[PC Engine Duo Controller](http://www.libregeek.org/wp-content/uploads/2014/06/turbographx16-PC-Engine-Duo.jpg)"
 ````
