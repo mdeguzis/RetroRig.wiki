@@ -17,7 +17,7 @@ Welcome to the RetroRig wiki! Here you can find information on the RetroRig proj
 * [Settings](https://github.com/ProfessorKaos64/RetroRig/wiki/3.-Settings)
 * [FAQ](https://github.com/ProfessorKaos64/RetroRig/wiki/5.-FAQ)
 * [Helping Out](https://github.com/ProfessorKaos64/RetroRig/wiki/6.-Helping-out)
-* External Documentation](https://github.com/ProfessorKaos64/RetroRig/wiki/7.-External-Docs)
+* [External Documentation](https://github.com/ProfessorKaos64/RetroRig/wiki/7.-External-Docs)
 
 # <a name="source-web"></a>
 ###Source website
