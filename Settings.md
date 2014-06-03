@@ -95,7 +95,7 @@ A note on player "start" buttons. There has to be some kind of limitation somewh
 Also, when asked on ROM startup to perform a "left/right", they are asking for the interface left/right, which is dpad right/left, not the joystick.
 ````
 Primary Control: Joystick
-UI Navigation: D-pad (joystick tends to drift)
+UI Navigation: Joystick
 P1-P4 Button 1 (A)
 P1-P4 Button 2 (B)
 P1-P4 Button 3 (X)
