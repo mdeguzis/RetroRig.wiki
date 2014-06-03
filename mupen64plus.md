@@ -1,7 +1,8 @@
 ### Table of Contents
 * [About Mupen64plus](#about)
 
-# <a name="about"></a>
+<a name="about"></a>
+***
 ###  About Mupen64plus
 
 Mupen64Plus, Originally Mupen64-64bit, created by Richard42, is a fork of Mupen64, An N64 emulator created by Hacktarux. Mupen64-64bit was started sometime after the first release of a quick attempt to port Mupen64 to x86_64/AMD64/EM64T was released. 
