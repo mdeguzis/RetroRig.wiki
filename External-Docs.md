@@ -1,13 +1,16 @@
 ### Resources
+***
 ##### XBMC
 * [Rom Collection Browser](http://code.google.com/p/romcollectionbrowser/wiki/Welcome)
 * [XBMC keyboard.xml file help](http://forum.xbmc.org/showthread.php?tid=89630)
 
+***
 ##### Emulator Documentation
 * [Mupen64plus](https://github.com/mupen64plus/mupen64plus-core/wiki)  
 * [Mednafen](http://mednafen.sourceforge.net/documentation/)
 * [MAME](http://www.mamedev.org/devwiki/index.php?title=Main_Page)
 
+***
 ##### Supplemental Guides:
 
 * [Emulation Help (Fantasy Anime)](http://www.fantasyanime.com/emuhelp/emuhelp_zsnes.htm)
