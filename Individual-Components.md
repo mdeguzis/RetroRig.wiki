@@ -2,12 +2,14 @@
 * [About](#about)
 * [Individual Components](#components)
 
-# <a name="about"></a>
+<a name="about"></a>
+***
 ###  About
 
 Here you can find a current list of the individual components used for RetroRig.
 
-# <a name="components"></a>
+<a name="components"></a>
+***
 ### Individual components
 
 * [XBMC](https://github.com/ProfessorKaos64/RetroRig/wiki/XBMC)
