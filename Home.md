@@ -12,6 +12,7 @@ Welcome to the RetroRig wiki! Here you can find information on the RetroRig proj
 
 * [Installation](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation)
 * [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration)
+* [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components)
 * [Settings](https://github.com/ProfessorKaos64/RetroRig/wiki/Settings)
 * [Troubleshooting](https://github.com/ProfessorKaos64/RetroRig/wiki/Troubleshooting)
 * [FAQ](https://github.com/ProfessorKaos64/RetroRig/wiki/FAQ)
