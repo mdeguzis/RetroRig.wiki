@@ -1,6 +1,18 @@
-# <a name="xboxdrv"></a>
+### Table of Contents
+* [About xboxdrv](#about)
+* [Using init scripts](#init)
+
+# <a name="about"></a>
+### About xboxdrv
+
+Xboxdrv is a Xbox/Xbox360 gamepad driver for Linux that works in
+userspace. It is an alternative to the xpad kernel driver and has
+support for Xbox1 gamepads, Xbox360 USB gamepads and Xbox360 wireless
+gamepads.
+
+# <a name="init"></a>
 ### xboxdrv configuration
-RetroRig makes use of an init script designed for Debian based systems (up until systemd becomes standard across all variants like Ubuntu).The init.d script uses the daemon "-D" Option to handle adding new controllers with correct indicator IDs. Using the daemon method is preferred over launching several different instances, where controllers may hook into the controller hub at the wrong time. Save the follwing content to **/etc/init.d/xboxdrv**:
+RetroRig, by default, makes use of an init script designed for Debian based systems (up until systemd becomes standard across all variants like Ubuntu).The init.d script uses the daemon "-D" Option to handle adding new controllers with correct indicator IDs. Using the daemon method is preferred over launching several different instances, where controllers may hook into the controller hub at the wrong time. Save the follwing content to **/etc/init.d/xboxdrv**:
 ```
 #! /bin/bash
 ### BEGIN INIT INFO
