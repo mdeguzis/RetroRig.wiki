@@ -3,16 +3,19 @@
 * [Controllers supported by default](#supported)
 * [Unsupported controllers](#unsupported)
 
-# <a name="about"></a>
+<a name="about"></a>
+***
 ### About this page
 This page serves as a configuration guide for the different supported controllers under RetroRig. Some controllers will be supported in the install script, and by default, others may require manual tweaking. Those that require such tweaking will only be included on the wiki.
 
-# <a name="supported"></a>
+<a name="supported"></a>
+***
 ### Controllers supported by default
 
 * [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-Xbox-360-controller)
 
-# <a name="unsupported"></a>
+<a name="unsupported"></a>
+***
 ### Unsupported controllers
 The list below is a rough overview of unsupported controllers that have been asked for, but have not yet been fully implementted. This does **not** mean documentation will not be provided, it merely means that the controller is not a selectable option during install and must be manually configured for various reasons. 
 
