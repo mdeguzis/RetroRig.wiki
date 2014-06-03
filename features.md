@@ -4,7 +4,7 @@
 
 <a name="current"></a>
 ***
-## Current feature set
+### Current feature set
 
 * Auto-install software, emulator configs, and required components
 * Many supported consoles (Please see the wiki, under 
@@ -25,6 +25,6 @@
 
 <a name="requests"></a>
 ***
-## Requesting Features
+### Requesting Features
 
 Please understand that workign in new features takes time. There are other [branches](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation#branches) that you can checkout with git to see what I am working on, but for the most part, please submit an [issue](https://github.com/ProfessorKaos64/RetroRig/issues) for requested features you may want.
