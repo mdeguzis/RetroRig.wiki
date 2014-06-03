@@ -29,7 +29,7 @@ Please refer to the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/
 
 <a name="prereq"></a>
 ***
-### Pre-requisites:
+### Pre-requisites
 
 You will need git and dialog to run the installer:
 ````
