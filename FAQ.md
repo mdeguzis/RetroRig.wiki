@@ -12,20 +12,17 @@ There are a lot of version good reasons for this. Primary, some emulators, such 
 <a name="features"></a>
 ***
 ### When will feature X come out?
-***
 Until things kinda stabilize and I can try out neat ideas to make this bigger than what it is now, features are added when time allows. You're always welcome to submit a feature request in the issues section at any time.
 
 <a name="whyretro"></a>
 ***
 ### Why don't I just load XBMC+RCB myself?
-***
 
 RetroRig is meat solely to provide an easy base for retro gaming to work from. Everyone has their opinion of what an ideal solution is. For some, RetroArch+Emulation Station is what they love, and for me XBMC, and the slick sorting options of Rom Collection Browser is my thing. Being able to also use XBMC for a myriad of other things is a plus for me as well. I started this for myself, so any benefit another person gets is a plus, and anyone that doesn't care for this, that is completely fine. The springboard RetroRig supplies take a lot of time and frustration out of the typical manual equation of setting this all up for yourself.
 
 <a name="branches"></a>
 ***
 ### Should I use branch X over the master branch?
-***
 
 There currently are 3 branches:
 ````
