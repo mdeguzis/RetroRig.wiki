@@ -12,12 +12,13 @@ Welcome to the RetroRig wiki! Here you can find information on the RetroRig proj
 # <a name="main"></a>
 ### Wiki main documentation list
 
-* [Installation](https://github.com/ProfessorKaos64/RetroRig/wiki/1.-Installation)
-* [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig/wiki/2.-Advanced-Configuration)
-* [Settings](https://github.com/ProfessorKaos64/RetroRig/wiki/3.-Settings)
-* [FAQ](https://github.com/ProfessorKaos64/RetroRig/wiki/5.-FAQ)
-* [Helping Out](https://github.com/ProfessorKaos64/RetroRig/wiki/6.-Helping-out)
-* [External Documentation](https://github.com/ProfessorKaos64/RetroRig/wiki/7.-External-Docs)
+* [Installation](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation)
+* [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration)
+* [Settings](https://github.com/ProfessorKaos64/RetroRig/wiki/Settings)
+* [Troubleshooting](https://github.com/ProfessorKaos64/RetroRig/wiki/Troubleshooting)
+* [FAQ](https://github.com/ProfessorKaos64/RetroRig/wiki/FAQ)
+* [Helping Out](https://github.com/ProfessorKaos64/RetroRig/wiki/Helping-out)
+* [External Documentation](https://github.com/ProfessorKaos64/RetroRig/wiki/External-Docs)
 
 # <a name="source-web"></a>
 ###Source website
