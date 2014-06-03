@@ -72,7 +72,7 @@ If you install the front-end GUI, be aware changes when opening up either Mupen6
 The video plugin uses was Glide, due to video issues on Ubuntu 14.04 and my hardware. Your mileage may vary.
 
 #### Gameboy Color
-
+***
 Suggested emulator: Mednafen
 Alternative emulators: Unknown
 
@@ -102,7 +102,6 @@ Alternative emulators: Unknown
 **Tips and Tricks:**
 
 #### Atari 2600
-```
 Suggested emulator: Stella  
 Alternative emulators: Unknown
 
