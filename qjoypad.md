@@ -2,12 +2,14 @@
 * [About qjoypad](#qjoypad)
 * [Setting up qjoypad](#setup)
 
-# <a name="qjoypad"></a>
+<a name="qjoypad"></a>
+***
 ### A little bit about qjoypad
 
 For the life of me, I could not get xboxdrv to map to the keyboard keys (mainly I wanted Esc), without enabling the left joystick as a mouse cursor. If any of you know possible where I could have gone wrong, please let me know. In my HTPC project prior, I actually needed that feature. Because of this, qjoypad is bolted on additionally.
 
-# <a name="setup"></a>
+<a name="setup"></a>
+***
 ### Setting up qjoypad
 Ubuntu 14.04 seems to have trouble loading the default UI of qjoypad. To get around this, run qjoypad with the “notray option”
 ````
