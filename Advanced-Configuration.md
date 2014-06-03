@@ -102,7 +102,7 @@ Alternative emulators: Unknown
 **Tips and Tricks:**
 
 #### Atari 2600
-
+```
 Suggested emulator: Stella  
 Alternative emulators: Unknown
 
