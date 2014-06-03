@@ -2,11 +2,13 @@
 * [Intro](#intro)
 * [Gamepad testing](#gamepad)
 
-# <a name="intro"></a>
+<a name="intro"></a>
+***
 ### Intro
 This section will contain guidelines for contributing code/corrections, as well as how you can help out. For now, please keep an eye on "help wanted" tags in the Issues section of the project, as well as any pull requests that are withstanding.
 
-# <a name="gamepad"></a>
+<a name="gamepad"></a>
+***
 ### Gamepad testing
 There is a large need for folks to test out other gamepads. Since there are many configuration files, I ask that you submit a tarball or zip archive of your emulator configurations via the contact page on www.libregeek.org, or note them in a pull request. 
 
