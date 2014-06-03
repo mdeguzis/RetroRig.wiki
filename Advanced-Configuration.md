@@ -29,9 +29,9 @@ A list of support and unsupport controllers can be found on the [Gamepads](https
 ###  Suggested Emulators
 
 Each one of the sections of RetroRig's default Rom Collection Browser Listings have default emulators setup. Refer to the below list for more information.
-
+***
 ####  Super Nintendo
-
+***
 Suggested emulator: ZSNES  
 Alternative emulators: SNES9X, Mednafen
 
@@ -41,8 +41,9 @@ I couldn’t seem to set Esc as the button to exit the emulator, since that is r
 The main buttons were reversed to reflect the original gamepad
 Gamepad is enabled for navigation of menu system
 
+***
 #### Nintendo Entertainment System
-
+***
 Suggested emulator: Nestopia  
 Alternative emulators: FCE Ultra, FakeNES, Mednafen
 
@@ -51,8 +52,9 @@ Alternative emulators: FCE Ultra, FakeNES, Mednafen
 The main buttons were reversed to reflect the original gamepad
 Gamepad is enabled for navigation of menu system
 
+***
 #### MAME
-
+***
 Suggested emulator: mame  
 Alternative emulators: unknown
 
@@ -60,7 +62,9 @@ Alternative emulators: unknown
 
 Gamepad is enabled for navigation of menu system. There is no quick save/load feature that I saw. Doing a save/load prompts for a slot number. You could work around this if you wish to give up a button on your gamepad to map to a number 0-9 with the qjoypad program
 
+***
 #### Nintendo 64
+***
 Suggested emulator: Mupen64Plus  
 Alternative emulators: Project64
 
@@ -71,6 +75,7 @@ There is a front end for Mupen64Plus called M64py
 If you install the front-end GUI, be aware changes when opening up either Mupen64Plus via the CLI, or M64py will overwrite each other
 The video plugin uses was Glide, due to video issues on Ubuntu 14.04 and my hardware. Your mileage may vary.
 
+***
 #### Gameboy Color
 ***
 Suggested emulator: Mednafen
@@ -78,30 +83,43 @@ Alternative emulators: Unknown
 
 **Tips and Tricks:**
 
+***
 #### Gameboy Advance
-
+***
 Suggested emulator: Mednafen
 Alternative emulators: Unknown
 
+***
 #### Sega Game Gear
+***
+
 Suggested emulator: Mednafen
 Alternative emulators: Unknown
 
 **Tips and Tricks:**
 
+***
 #### Sega Master System
+***
+
 Suggested emulator: Mednafen
 Alternative emulators: Unknown
 
 **Tips and Tricks:**
 
+***
 #### TurboGraphx 16
+***
+
 Suggested emulator: Mednafen
 Alternative emulators: Unknown
 
 **Tips and Tricks:**
 
+***
 #### Atari 2600
+***
+
 Suggested emulator: Stella  
 Alternative emulators: Unknown
 
