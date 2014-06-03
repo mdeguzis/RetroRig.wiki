@@ -1,6 +1,7 @@
 ### Table of Contents
 * [Intro](#intro)
 * [Individual Components](#components)
+* [Controller configurations](#controllers)
 * [Suggested Emulators](#emus)
 
 # <a name="intro"></a>
@@ -19,6 +20,10 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * [qjoypad](https://github.com/ProfessorKaos64/RetroRig/wiki/qjoypad)
 * [Ubuntu 14.04 LTS](releases.ubuntu.com/14.04/)
 * [jstest-gtk](https://github.com/ProfessorKaos64/RetroRig/wiki/jstest-gtk)
+
+# <a name="controllers"></a>
+### Controller configurations
+A list of support and unsupport controllers can be found on the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) wiki page, as well as documenation for configuring them.
 
 # <a name="emus"></a>
 ###  Suggested Emulators
