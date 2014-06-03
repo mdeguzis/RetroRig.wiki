@@ -5,11 +5,13 @@
 * [Suggested Emulators](#emus)
 
 <a name="intro"></a>
+***
 ###  Intro
 ***
 Many configuration files and pre-sets are setup within RetroRig. Each component above has a page for configuration details that were performed. Advanced configurations, such as overclocking, BIOS files, can be found in those components. Tweaks to RetroRig's installer, and other files will be found here.
 
 <a name="components"></a>
+***
 ### Individual components
 ***
 
@@ -24,12 +26,14 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * [jstest-gtk](https://github.com/ProfessorKaos64/RetroRig/wiki/jstest-gtk)
 
 <a name="controllers"></a>
+***
 ### Controller configurations
 ***
 
 A list of support and unsupport controllers can be found on the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) wiki page, as well as documenation for configuring them.
 
 <a name="emus"></a>
+***
 ###  Suggested Emulators
 ***
 
