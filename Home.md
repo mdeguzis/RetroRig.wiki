@@ -1,4 +1,4 @@
-### Table of Contents
+### Welcome to the RetroRig Wiki!
 * [Intro](#intro)
 * [Main Wiki Documentation](#main)
 * [Source Website](#source-web)
