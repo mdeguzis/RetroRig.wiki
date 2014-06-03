@@ -1,5 +1,6 @@
 ### Table of Contents
 * [Supported Consoles] (#consoles)
+* [Supported Gamepads] (#gamepads)
 * [Pre-requisites] (#prereq)
 * [Installation] (#install)
 * [Using VirtualBox] (#vbox)
@@ -17,6 +18,12 @@
 * Atari 2600
 * MAME
 * TurboGrafx 16 PC-Engine
+
+<a name="gamepads"></a>
+### Supported Gamepads
+* [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-Xbox-360-controller)
+
+Please refer to the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) section of the wiki for unsupported controllers and other documentation.
 
 <a name="prereq"></a>
 ### Pre-requisites:
