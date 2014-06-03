@@ -4,20 +4,30 @@
 * [Why don't I just load XBMC+RCB myself?](#whyretro)
 * [Should I use branch X over the master branch?](#branches)
 
-# <a name="unsupported"></a>
+<a name="unsupported"></a>
+***
 ### Why isn't X console supported?
+***
 There are a lot of version good reasons for this. Primary, some emulators, such as Dolphin, don't seem to allow you to "preset" you controller config within an ini file before starting (even with profiles). No text editor I tried seemed to make a difference, so it wasn't a "ASCII format" issues or some sort. It seems the only way to set the profiles, is via the GUI. Until problems like this get sorted out, or ever, I will not include the emulator by default, even though it's quite possible to use it (with a keyboard and mouse to set things to the gamepad).
 
-# <a name="features"></a>
+<a name="features"></a>
+***
 ### When will feature X come out?
+***
 Until things kinda stabilize and I can try out neat ideas to make this bigger than what it is now, features are added when time allows. You're always welcome to submit a feature request in the issues section at any time.
 
-# <a name="whyretro"></a>
+<a name="whyretro"></a>
+***
 ### Why don't I just load XBMC+RCB myself?
+***
+
 RetroRig is meat solely to provide an easy base for retro gaming to work from. Everyone has their opinion of what an ideal solution is. For some, RetroArch+Emulation Station is what they love, and for me XBMC, and the slick sorting options of Rom Collection Browser is my thing. Being able to also use XBMC for a myriad of other things is a plus for me as well. I started this for myself, so any benefit another person gets is a plus, and anyone that doesn't care for this, that is completely fine. The springboard RetroRig supplies take a lot of time and frustration out of the typical manual equation of setting this all up for yourself.
 
-# <a name="branches"></a>
+<a name="branches"></a>
+***
 ### Should I use branch X over the master branch?
+***
+
 There currently are 3 branches:
 ````
 * master - "stable" (as much as I can I suppose)
