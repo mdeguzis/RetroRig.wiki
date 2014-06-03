@@ -7,6 +7,7 @@
 * [Alternative Branches] (#branches)
 
 <a name="consoles"></a>
+***
 ### Supported Consoles
 
 * Nintendo Entertainment System
@@ -20,12 +21,14 @@
 * TurboGrafx 16 PC-Engine
 
 <a name="gamepads"></a>
+***
 ### Supported Gamepads
 * [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-Xbox-360-controller)
 
 Please refer to the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) section of the wiki for unsupported controllers and other documentation.
 
 <a name="prereq"></a>
+***
 ### Pre-requisites:
 
 You will need git and dialog to run the installer:
@@ -33,6 +36,7 @@ You will need git and dialog to run the installer:
 sudo apt-get install dialog git
 ````
 <a name="install"></a>
+***
 ### Installation
 
 RetroRig will try to install them for you (for instance, if you download the zip archive), but if you experience any issues starting the script,enusre they exist with the CLI commands 'which dialog' and 'which git" to ensure they report back.
@@ -52,7 +56,8 @@ sudo access is needed for updates, installs, and folder creation. If you wish, y
 
 You can also download a zip file or by other means on the github page.
 
-#<a name="vbox"></a>
+<a name="vbox"></a>
+***
 ### Using VirtualBox
 Using an Xbox controller (wired or wireless) is not without a few caveats with software such as VirtualBox. You do not want to select any configuration in RetroRig's installer, rather choose "(No Change) - Virtual Machines". This is important, because with a guest OS, and your PC as the host OS, you will be sharing **your** USB controller and configuration, not the one that RetroRig inserts into your init scripts.
 #### Suggested VM Settings
