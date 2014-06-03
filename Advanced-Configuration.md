@@ -4,12 +4,14 @@
 * [Controller configurations](#controllers)
 * [Suggested Emulators](#emus)
 
-# <a name="intro"></a>
+<a name="intro"></a>
 ###  Intro
+***
 Many configuration files and pre-sets are setup within RetroRig. Each component above has a page for configuration details that were performed. Advanced configurations, such as overclocking, BIOS files, can be found in those components. Tweaks to RetroRig's installer, and other files will be found here.
 
-# <a name="components"></a>
+<a name="components"></a>
 ### Individual components
+***
 
 * [XBMC](https://github.com/ProfessorKaos64/RetroRig/wiki/XBMC)
 * [ROM Collection Browser](https://github.com/ProfessorKaos64/RetroRig/wiki/ROM-Collection-Browser)
@@ -21,19 +23,22 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * [Ubuntu 14.04 LTS](releases.ubuntu.com/14.04/)
 * [jstest-gtk](https://github.com/ProfessorKaos64/RetroRig/wiki/jstest-gtk)
 
-# <a name="controllers"></a>
+<a name="controllers"></a>
 ### Controller configurations
+***
+
 A list of support and unsupport controllers can be found on the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) wiki page, as well as documenation for configuring them.
 
-# <a name="emus"></a>
+<a name="emus"></a>
 ###  Suggested Emulators
+***
 
 Each one of the sections of RetroRig's default Rom Collection Browser Listings have default emulators setup. Refer to the below list for more information.
 ***
 ####  Super Nintendo
 ***
-Suggested emulator: ZSNES  
-Alternative emulators: SNES9X, Mednafen
+Suggested emulator: ZSNES    
+Alternative emulators: SNES9X, Mednafen  
 
 **Tips and Tricks:**
 
@@ -44,8 +49,8 @@ Gamepad is enabled for navigation of menu system
 ***
 #### Nintendo Entertainment System
 ***
-Suggested emulator: Nestopia  
-Alternative emulators: FCE Ultra, FakeNES, Mednafen
+Suggested emulator: Nestopia    
+Alternative emulators: FCE Ultra, FakeNES, Mednafen  
 
 **Tips and Tricks:**
 
@@ -55,8 +60,8 @@ Gamepad is enabled for navigation of menu system
 ***
 #### MAME
 ***
-Suggested emulator: mame  
-Alternative emulators: unknown
+Suggested emulator: mame   
+Alternative emulators: unknown  
 
 **Tips and Tricks:**
 
@@ -66,7 +71,7 @@ Gamepad is enabled for navigation of menu system. There is no quick save/load fe
 #### Nintendo 64
 ***
 Suggested emulator: Mupen64Plus  
-Alternative emulators: Project64
+Alternative emulators: Project64  
 
 **Tips and Tricks:**
 
@@ -78,23 +83,23 @@ The video plugin uses was Glide, due to video issues on Ubuntu 14.04 and my hard
 ***
 #### Gameboy Color
 ***
-Suggested emulator: Mednafen
-Alternative emulators: Unknown
+Suggested emulator: Mednafen  
+Alternative emulators: Unknown  
 
 **Tips and Tricks:**
 
 ***
 #### Gameboy Advance
 ***
-Suggested emulator: Mednafen
-Alternative emulators: Unknown
+Suggested emulator: Mednafen  
+Alternative emulators: Unknown  
 
 ***
 #### Sega Game Gear
 ***
 
-Suggested emulator: Mednafen
-Alternative emulators: Unknown
+Suggested emulator: Mednafen  
+Alternative emulators: Unknown  
 
 **Tips and Tricks:**
 
@@ -102,8 +107,8 @@ Alternative emulators: Unknown
 #### Sega Master System
 ***
 
-Suggested emulator: Mednafen
-Alternative emulators: Unknown
+Suggested emulator: Mednafen  
+Alternative emulators: Unknown  
 
 **Tips and Tricks:**
 
@@ -111,8 +116,8 @@ Alternative emulators: Unknown
 #### TurboGraphx 16
 ***
 
-Suggested emulator: Mednafen
-Alternative emulators: Unknown
+Suggested emulator: Mednafen  
+Alternative emulators: Unknown  
 
 **Tips and Tricks:**
 
@@ -120,11 +125,11 @@ Alternative emulators: Unknown
 #### Atari 2600
 ***
 
-Suggested emulator: Stella  
-Alternative emulators: Unknown
+Suggested emulator: Stella    
+Alternative emulators: Unknown  
 
 **Tips and Tricks:**
 
-Gamepad is enabled for navigation of menu system
+Gamepad is enabled for navigation of menu system  
 
 
