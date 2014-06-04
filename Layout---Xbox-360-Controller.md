@@ -1,5 +1,19 @@
 ### Controller Layout: Xbox 360
 
+* [XBMC](#xbmc)
+* [MAME](#mame)
+* [Mupen64plus](#mupen64plus)
+* [Stella](#stella)
+* [Mednafen (GBC)](#medgbc)
+* [Mednafen (SNES)](#medsnes)
+* [Mednafen (NES)](#mednes)
+* [Mednafen (Sega Master System)](#medsms)
+* [Mednafen (GBA)](#medgba)
+* [Mednafen (Sega Game Gear)](#medgg)
+* [Mednafen (TurboGraphx 16)](#medtb16)
+* [Mess (Neo Geo CDZ)](#mess-neocdz)
+
+<a name="xbmc"></a>
 #### XBMC Navigation
 Due to the dpad and triggers being mapped as buttons, the entire XML keyboard mapping file had to be rewritten.
 
@@ -31,6 +45,7 @@ BigStepBack (dpad down)
 StepBack (dpad left)
 StepForward (dpad right)
 ````
+<a name="mame"></a>
 ***
 ##### MAME
 
@@ -68,6 +83,7 @@ Volume Up: Right joystick down
 Quick Save State (Left-Thumbstick click), requires slot number 0-9!
 Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
+<a name="mupen64plus"></a>
 ***
 ##### Mupen64Plus
 
@@ -86,6 +102,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
+<a name="stella"></a>
 ***
 ##### Stella
 
@@ -100,6 +117,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
+<a name="medgbc"></a>
 ***
 ##### Mednafen (GBC)
 ````
@@ -112,6 +130,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
+<a name="medsnes"></a>
 ***
 ##### Mednafen (SNES)
 ````
@@ -126,6 +145,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
+<a name="mednes"></a>
 ***
 ##### Mednafen (NES)
 ````
@@ -138,6 +158,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
+<a name="medsms"></a>
 ***
 ##### Mednafen (Sega Master System)
 ````
@@ -151,6 +172,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
+<a name="medgba"></a>
 ***
 ##### Mednafen (GBA)
 ````
@@ -163,6 +185,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
 ````
+<a name="medgg"></a>
 ***
 ##### Mednafen (Sega Game Gear)
 ````
@@ -175,6 +198,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
 ````
+<a name="medtb16"></a>
 ***
 ##### Mednafen (TurboGraphx 16)
 **Note:** This layout uses the "[PC Engine Duo Controller](http://www.libregeek.org/wp-content/uploads/2014/06/turbographx16-PC-Engine-Duo.jpg)"
@@ -193,3 +217,42 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
 ````
+<a name="mess-neocdz"></a>
+***
+##### MESS (Neo Geo CDZ)
+
+A note on player "start" buttons. There has to be some kind of limitation somewhere with a gamepad. If you're solo gaming, start will work fine, but other players have to chime in with 2,3, or 4 on the keyboard. MAME controls are very extensive, so key entry had to be cut somewhere. 
+
+Also, when asked on ROM startup to perform a "left/right", they are asking for the interface left/right, which is dpad right/left, not the joystick.
+````
+Primary Control: Joystick
+UI Navigation: Joystick
+P1-P4 Button 1 (A)
+P1-P4 Button 2 (B)
+P1-P4 Button 3 (X)
+P1-P4 Button 4 (Y)
+P1-P4 Button 5 (LB)
+P1-P4 Button 6 (RB)
+P1-P4 Start (Start)
+P1-P4 Select (Select)
+Start (Start)
+Select (Select)
+Exit (Guide)
+UI Cancel (Guide)
+UI Select (A)
+UI Page UP (LB)
+UI Page Down (RB)
+1 Player Start - (Start)
+2 Player Start - 2 
+3 Player Start - 3
+4 Player start - 4
+P1 Coin Insert: (RB)
+P2 Coin Insert 6
+P3 Coin Insert 7
+P4 Coin Insert 8
+Volume Up: Right joystick up
+Volume Up: Right joystick down
+Quick Save State (Left-Thumbstick click), requires slot number 0-9!
+Quick Load State (Right-Thumstick click), requires slot number 0-9!
+````
+***
