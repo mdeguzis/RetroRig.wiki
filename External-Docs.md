@@ -18,5 +18,6 @@
 * [Xbox 360 Controller Help](https://github.com/petrockblog/RetroPie-Setup/wiki/Setting-up-the-XBox360-controller)
 * [RetroPie wiki] (https://github.com/petrockblog/RetroPie-Setup/wiki)
 
+***
 #### Scripting Help
 * [Best practices for shell scripts (stackoverflow)](http://stackoverflow.com/questions/78497/design-patterns-or-best-practices-for-shell-scripts)
