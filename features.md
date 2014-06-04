@@ -19,6 +19,7 @@
 * Automatically start XBMC, then directly into RCB itself
 * ROM pre-loader on configuration setup
 * Logging options for install
+* Load BIOS files for emulators that require them (files themselves NOT provided!)
 * Unity configuration set during config-setup to lengthen screen timeout + remove screen lock
 * Beta branch for those wishing to see/test what I'm working on
 * Uninstall option
