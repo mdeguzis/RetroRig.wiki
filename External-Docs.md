@@ -1,17 +1,17 @@
-### Resources
+## Resources
 ***
-##### XBMC
+### XBMC
 * [Rom Collection Browser](http://code.google.com/p/romcollectionbrowser/wiki/Welcome)
 * [XBMC keyboard.xml file help](http://forum.xbmc.org/showthread.php?tid=89630)
 
 ***
-##### Emulator Documentation
+### Emulator Documentation
 * [Mupen64plus](https://github.com/mupen64plus/mupen64plus-core/wiki)  
 * [Mednafen](http://mednafen.sourceforge.net/documentation/)
 * [MAME](http://www.mamedev.org/devwiki/index.php?title=Main_Page)
 
 ***
-##### Supplemental Guides
+### Supplemental Guides
 
 * [Emulation Help (Fantasy Anime)](http://www.fantasyanime.com/emuhelp/emuhelp_zsnes.htm)
 * [MAME Help (Ubuntu wiki)](http://www.upubuntu.com/2012/10/how-to-install-mame-multiple-arcade.html)
@@ -19,5 +19,5 @@
 * [RetroPie wiki] (https://github.com/petrockblog/RetroPie-Setup/wiki)
 
 ***
-#### Scripting Help
+### Scripting Help
 * [Best practices for shell scripts (stackoverflow)](http://stackoverflow.com/questions/78497/design-patterns-or-best-practices-for-shell-scripts)
