@@ -1,5 +1,5 @@
 # Resources
-***
+
 ### XBMC
 * [Rom Collection Browser](http://code.google.com/p/romcollectionbrowser/wiki/Welcome)
 * [XBMC keyboard.xml file help](http://forum.xbmc.org/showthread.php?tid=89630)
