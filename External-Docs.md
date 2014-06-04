@@ -1,4 +1,4 @@
-## Resources
+# Resources
 ***
 ### XBMC
 * [Rom Collection Browser](http://code.google.com/p/romcollectionbrowser/wiki/Welcome)
