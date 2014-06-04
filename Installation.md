@@ -19,6 +19,7 @@
 * Atari 2600
 * MAME
 * TurboGrafx 16 PC-Engine
+* Neo Geo CDZ (US)
 
 <a name="gamepads"></a>
 ***
