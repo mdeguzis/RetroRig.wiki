@@ -15,6 +15,7 @@
 * [MAME Help (Ubuntu wiki)](http://www.upubuntu.com/2012/10/how-to-install-mame-multiple-arcade.html)
 * [Xbox 360 Controller Help](https://github.com/petrockblog/RetroPie-Setup/wiki/Setting-up-the-XBox360-controller)
 * [RetroPie wiki] (https://github.com/petrockblog/RetroPie-Setup/wiki)
+* [Working with sudo and $USER values](http://www.libregeek.org/2014/06/05/working-sudo-user-values/)
 
 ***
 ### Scripting Help
