@@ -15,10 +15,10 @@
 * [MAME Help (Ubuntu wiki)](http://www.upubuntu.com/2012/10/how-to-install-mame-multiple-arcade.html)
 * [Xbox 360 Controller Help](https://github.com/petrockblog/RetroPie-Setup/wiki/Setting-up-the-XBox360-controller)
 * [RetroPie wiki] (https://github.com/petrockblog/RetroPie-Setup/wiki)
-* [Working with sudo and $USER values](http://www.libregeek.org/2014/06/05/working-sudo-user-values/)
 
 ***
 ### Scripting Help
 * [Best practices for shell scripts (stackoverflow)](http://stackoverflow.com/questions/78497/design-patterns-or-best-practices-for-shell-scripts)
 * [Advanced Bash Shell Scripting Guide](http://www.tldp.org/LDP/abs/html/index.html)
 * [popd, pushd, dirs](http://unix.stackexchange.com/questions/77077/how-do-i-use-pushd-and-popd-commands)
+* [Working with sudo and $USER values](http://www.libregeek.org/2014/06/05/working-sudo-user-values/)
