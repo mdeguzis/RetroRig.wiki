@@ -22,3 +22,4 @@
 * [Advanced Bash Shell Scripting Guide](http://www.tldp.org/LDP/abs/html/index.html)
 * [popd, pushd, dirs](http://unix.stackexchange.com/questions/77077/how-do-i-use-pushd-and-popd-commands)
 * [Working with sudo and $USER values](http://www.libregeek.org/2014/06/05/working-sudo-user-values/)
+* [Test checks in Bash](http://wiki.bash-hackers.org/commands/classictest)
