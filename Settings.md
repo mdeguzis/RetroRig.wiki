@@ -40,11 +40,9 @@ Some emulator support custom resolutions, others only support filters/scalers/pl
 ````
 Mednafen
 Mupen64plus
-pcsx
-pcsx2
 ````
 
-**Filter/Scaler/Plugin Support ONLY**
+**Filter/Scaler/Plugin Support**
 
 ````
 Stella
