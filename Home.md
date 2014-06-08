@@ -1,3 +1,4 @@
+![alt text](http://i.imgur.com/Irgv0Fx.png "RetroRig")
 ### Welcome to the RetroRig Wiki!
 * [Intro](#intro)
 * [Main Wiki Documentation](#main)
