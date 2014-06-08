@@ -24,8 +24,11 @@ This section serves as a statement to the current preset, adjustable, and future
 * Resolution for emulators that support it
 * Gamepad selection
 * ROM loader
+* BIOS Loader
+* BIOS checker (verify integrity)
 * Change plugins/filters/scaling (in progress)
 * Enable SSH support with custom port, if desired.
+* Enabled XBMC session (unstable/beta)
 
 <a name="resolution"></a>
 ***
