@@ -137,6 +137,7 @@ Alternative emulators: Unknown
 
 You must load BIOS files for most systems. Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki entry for more. 
 
+***
 #### Commodore 64
 Suggested emulator: MESS  
 Alternative emulators: Unknown  
