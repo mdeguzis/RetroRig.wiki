@@ -7,7 +7,7 @@
 <a name="intro"></a>
 ***
 ###  Intro
-Many configuration files and pre-sets are setup within RetroRig. Each component above has a page for configuration details that were performed. Advanced configurations, such as overclocking, BIOS files, can be found in those components. Tweaks to RetroRig's installer, and other files will be found here.
+Many configuration files and pre-sets are setup within RetroRig. Each component belowhas a page for configuration details that were performed. Advanced configurations, such as overclocking, BIOS files, can be found in those pages as well. Tweaks to RetroRig's installer itself, and other settings/objects will be found here.
 
 <a name="components"></a>
 ***
@@ -22,7 +22,9 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * [qjoypad](https://github.com/ProfessorKaos64/RetroRig/wiki/qjoypad)
 * [Ubuntu 14.04 LTS](releases.ubuntu.com/14.04/)
 * [jstest-gtk](https://github.com/ProfessorKaos64/RetroRig/wiki/jstest-gtk)
-* [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS)
+* [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess)
+* [MAME](https://github.com/ProfessorKaos64/RetroRig/wiki/mame)
+
 
 <a name="controllers"></a>
 ***
