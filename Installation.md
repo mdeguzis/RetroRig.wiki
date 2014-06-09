@@ -21,6 +21,7 @@
 * MAME
 * TurboGrafx 16 PC-Engine
 * Neo Geo CDZ (US)
+* Commodore 64
 
 <a name="gamepads"></a>
 ***
