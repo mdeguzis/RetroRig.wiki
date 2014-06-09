@@ -34,7 +34,7 @@ A list of support and unsupport controllers can be found on the [Gamepads](https
 ###  Suggested Emulators
 
 Each one of the sections of RetroRig's default Rom Collection Browser Listings have default emulators setup. Refer to the below list for more information.
-***
+
 ####  Super Nintendo
 
 Suggested emulator: ZSNES    
