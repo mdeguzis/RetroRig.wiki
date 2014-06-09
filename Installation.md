@@ -96,6 +96,9 @@ Video:
 
 ##### USB
 ![alt text](http://i.imgur.com/x2dchmO.png "VirtualBox USB settings")
+* Before beginning, make sure the Xbox controller, or wireless hub is connected to your host system
+* You do **not** need to load xboxdrv or configure the gamepad, the host OS will detect the USB controller
+* RetroRigs installation contains the necessary configuration files
 * Ensure "Enable USB Controller" is selected
 * Ensure "Enable USB 2.0 (EHCI) Controller" is selected
 * **Make sure** You add your connected controller on your **host OS** to the "USB Device Filters" section. The name will appear something like:
