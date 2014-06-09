@@ -1,6 +1,8 @@
 ### Table of Contents
 * [Intro](#intro)
 * [Gamepad testing](#gamepad)
+* [Adding Emulators](#emulators)
+
 
 <a name="intro"></a>
 ***
@@ -34,5 +36,16 @@ $HOME/.mednafen/
 /usr/share/xboxdrv/ (your xboxdrv config file, if modified)
 /etc/init.d/ (your xboxdrv init script, if modified)
 ````
+<a name="emulators"></a>
+***
+### Adding Emulators
+Some internal emulators like MESS and mednafen can be adapted quite easily to add more console support than what I have preconfigured. Take a look at the other wiki docs and the script code for comments and documentation.
+
+You can also request new emulator support via an Issue ticket, or submit a pull request for code to add your own. At some point in the future I may add source-compiled versions of the emulators, so help there is also greatly appreciated.
+
+<a name="testers"></a>
+***
+### Testing, Testing, Testing!
+When writing this script, I can miss syntax errors from time to time. The install script is testing on a physical PC with integrated graphics to ensure low-end compatibility and performance. If you would like to test out beta features, there is a git branch for that as well. Reporting bugs and other mishaps greatly helps me identify them.  Be sure to include the date/time when you cloned/updated the git repo, so I can review what changes were made during that time period.
 
 -pk
