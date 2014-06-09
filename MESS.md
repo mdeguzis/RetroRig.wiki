@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About](#about)
 * [Running Games Under MESS](#games)
+* [System BIOS filers](#bios)
 * [Additional Reading](#readmore)
 
 <a name="about"></a>
@@ -13,17 +14,17 @@ This section contains any supplimental documentation for running games using the
 ### Running Games under MESS
 MESS has a full command line routine built in, if you wish to run games yourself on the command line. The basic structure goes like this:
 ````
-mess [console] [options] [path_to_game]
+mess [system] [options] [path_to_game]
 ````
 For example, say I wanted to run a Neo-Geo CDZ game:
 ````
 mess neocdz -cdrom ROMS/Neo-Geo/CDZ/AeroFighters/AeroFighters.cue
 ````
 ##### MESS console support
-Notice that the option is "CD-ROM," as well as the extension being ".cue" MESS uses "codenames" for each of the emulators it supports. It is a good idea to bookmark the [Supported MESS Consoles](http://www.progettomma.net/mess/sysset.php) page so you know the proper code names for the consoles.  Keep in mind, this information is only intended for testing purposes, as all of this is preconfigured in RetroRig for [supported consoles](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation#consoles).
+Notice that the option is "CD-ROM," as well as the extension being ".cue" MESS uses "codenames" for each of the systems it supports. It is a good idea to bookmark the [Supported MESS systems](http://www.progettomma.net/mess/sysset.php) page so you know the proper code names for the consoles.  Keep in mind, this information is only intended for testing purposes, as all of this is preconfigured in RetroRig for [supported consoles](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation#consoles).
 
 ##### MESS option flags
-Above, you can see some consoles, such as Neo-GEO CDZ, use CD-ROM files. In that particular case, a few extensions are available, but ours uses a ".cue" extension (CD ROM "cue sheet"). Most "cart-based" consoles like the Commodore64 (or if RetroRig used MESS for SNES support) will use a "-cart" option flag such as:
+Above, you can see some systems, such as Neo-GEO CDZ, use CD-ROM files. In that particular case, a few extensions are available, but ours uses a ".cue" extension (CD ROM "cue sheet"). Most "cart-based" systems like the Commodore 64 (or if RetroRig used MESS for SNES support) will use a "-cart" option flag such as:
 ````
 mess c64 -cart1 ROMs/Commodore\ 64/game.zip
 ````
@@ -37,11 +38,29 @@ Other options include:
 
 Please see the links in the [Additional Reading](#readmore) section below for more guidance.
 
+<a name="bios"></a>
+***
+### BIOS files
+A substantial portion of supported MESS systems require BIOS files to function properly. Generally this involves a zip file, created by you or someone else, that contains all the individual files needed to run the system. I will **not** provide these, as it is legally questionable. If you do possess these, you can load them with the "BIOS Loader" under the Settings Menu in RetroRig, or manually (seen below). 
+
+#### Placing the BIOS files manually
+Simply copy the zip archive into "BIOS/MESS" under the RetroRig install directory.
+
+##### Checking/Verifying the required BIOS files
+Once you have placed your BIOS archive, simply try to run a game using a system of choice. MESS will either run sucessfully, or crash and inform you what files are missing. You can verify the integrity of a BIOS archive file by running a command, such as this for Neo-Geo CDZ:
+````
+mess neocdz -verify
+````
+If the ROMset (what the BIOS files are realistically called) is OK, the output will reflect as such. If not, the same set of errors if you try to run a game without the necessary files will show. Interestingly enough, the `-verify` option can still pass if you load the correct zip file, but the [CRC](http://en.wikipedia.org/wiki/Cyclic_redundancy_check) fails. This happened to me during testing. It is a very good idea to create the archive in the same source directory as the individual BIOS files, especially if you obtained a large archive of them as the original "pack."
+
+Please see the links in the [Additional Reading](#readmore) section below for more guidance.
+
 <a name="readmore"></a>
 ***
 ### Additional Reading
 
 * [Documentation](http://www.mess.org/#documentation)
-* [Running Games](http://www.mess.org/#using_mess).
+* [Running Games](http://www.mess.org/#using_mess)
+* [BIOS Files](http://www.mess.org/#bios_handling)
 * [MESS User Manual](http://www.mess.org/howto)
 * [Supported MESS Consoles](http://www.progettomma.net/mess/sysset.php)
