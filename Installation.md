@@ -95,6 +95,7 @@ Video:
 * Disk size: 40 GB (minimum reccomended)
 
 ##### USB
+![alt text](http://i.imgur.com/x2dchmO.png "VirtualBox USB settings")
 * Ensure "Enable USB Controller" is selected
 * Ensure "Enable USB 2.0 (EHCI) Controller" is selected
 * **Make sure** You add your connected controller on your **host OS** to the "USB Device Filters" section. The name will appear something like:
