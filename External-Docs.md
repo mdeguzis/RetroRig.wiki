@@ -1,12 +1,15 @@
 ### XBMC
 * [Rom Collection Browser](http://code.google.com/p/romcollectionbrowser/wiki/Welcome)
 * [XBMC keyboard.xml file help](http://forum.xbmc.org/showthread.php?tid=89630)
+* [RetroRig's Default XBMC Skin (orig. code)](https://github.com/chrisbevan/skin.maximinimalism)
 
 ***
 ### Emulator Documentation
 * [Mupen64plus](https://github.com/mupen64plus/mupen64plus-core/wiki)  
 * [Mednafen](http://mednafen.sourceforge.net/documentation/)
 * [MAME](http://www.mamedev.org/devwiki/index.php?title=Main_Page)
+* [MESS](http://www.mess.org/)
+* [Stella](http://stella.sourceforge.net/)
 
 ***
 ### Supplemental Guides
@@ -14,7 +17,6 @@
 * [Emulation Help (Fantasy Anime)](http://www.fantasyanime.com/emuhelp/emuhelp_zsnes.htm)
 * [MAME Help (Ubuntu wiki)](http://www.upubuntu.com/2012/10/how-to-install-mame-multiple-arcade.html)
 * [Xbox 360 Controller Help](https://github.com/petrockblog/RetroPie-Setup/wiki/Setting-up-the-XBox360-controller)
-* [RetroPie wiki] (https://github.com/petrockblog/RetroPie-Setup/wiki)
 
 ***
 ### Scripting Help
