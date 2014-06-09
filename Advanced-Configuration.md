@@ -36,27 +36,38 @@ A list of support and unsupport controllers can be found on the [Gamepads](https
 
 Each one of the sections of RetroRig's default Rom Collection Browser Listings have default emulators setup. Refer to the below list for more information.
 
-####  Super Nintendo
+***
+#### Atari 2600
 
-Suggested emulator: ZSNES    
-Alternative emulators: SNES9X, Mednafen  
+Suggested emulator: Stella    
+Alternative emulators: Unknown  
 
 **Tips and Tricks:**
 
-I couldn’t seem to set Esc as the button to exit the emulator, since that is reserved in the UI for exiting a configuration screen. If you know a way around this, please let me know.
-The main buttons were reversed to reflect the original gamepad
-Gamepad is enabled for navigation of menu system
+Gamepad is enabled for navigation of menu system  
 
 ***
-#### Nintendo Entertainment System
-
-Suggested emulator: Nestopia    
-Alternative emulators: FCE Ultra, FakeNES, Mednafen  
+#### Commodore 64
+Suggested emulator: MESS  
+Alternative emulators: Unknown  
 
 **Tips and Tricks:**
 
-The main buttons were reversed to reflect the original gamepad
-Gamepad is enabled for navigation of menu system
+You must load BIOS files for most systems. Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki entry for more. 
+
+***
+#### Gameboy Color
+
+Suggested emulator: Mednafen  
+Alternative emulators: Unknown  
+
+**Tips and Tricks:**
+
+***
+#### Gameboy Advance
+
+Suggested emulator: Mednafen  
+Alternative emulators: Unknown  
 
 ***
 #### MAME
@@ -67,6 +78,15 @@ Alternative emulators: unknown
 **Tips and Tricks:**
 
 Gamepad is enabled for navigation of menu system. There is no quick save/load feature that I saw. Doing a save/load prompts for a slot number. You could work around this if you wish to give up a button on your gamepad to map to a number 0-9 with the qjoypad program
+
+***
+#### Neo-Geo CDZ
+Suggested emulator: MESS  
+Alternative emulators: Unknown  
+
+**Tips and Tricks:**
+
+You must load BIOS files for most systems. Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki entry for more. 
 
 ***
 #### Nintendo 64
@@ -82,18 +102,26 @@ If you install the front-end GUI, be aware changes when opening up either Mupen6
 The video plugin uses was Glide, due to video issues on Ubuntu 14.04 and my hardware. Your mileage may vary.
 
 ***
-#### Gameboy Color
+#### Nintendo Entertainment System
 
-Suggested emulator: Mednafen  
-Alternative emulators: Unknown  
+Suggested emulator: Nestopia    
+Alternative emulators: FCE Ultra, FakeNES, Mednafen  
 
 **Tips and Tricks:**
 
-***
-#### Gameboy Advance
+The main buttons were reversed to reflect the original gamepad
+Gamepad is enabled for navigation of menu system
 
-Suggested emulator: Mednafen  
-Alternative emulators: Unknown  
+####  Super Nintendo
+
+Suggested emulator: ZSNES    
+Alternative emulators: SNES9X, Mednafen  
+
+**Tips and Tricks:**
+
+I couldn’t seem to set Esc as the button to exit the emulator, since that is reserved in the UI for exiting a configuration screen. If you know a way around this, please let me know.
+The main buttons were reversed to reflect the original gamepad
+Gamepad is enabled for navigation of menu system
 
 ***
 #### Sega Game Gear
@@ -118,34 +146,3 @@ Suggested emulator: Mednafen
 Alternative emulators: Unknown  
 
 **Tips and Tricks:**
-
-***
-#### Atari 2600
-
-Suggested emulator: Stella    
-Alternative emulators: Unknown  
-
-**Tips and Tricks:**
-
-Gamepad is enabled for navigation of menu system  
-
-***
-#### Neo-Geo CDZ
-Suggested emulator: MESS  
-Alternative emulators: Unknown  
-
-**Tips and Tricks:**
-
-You must load BIOS files for most systems. Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki entry for more. 
-
-***
-#### Commodore 64
-Suggested emulator: MESS  
-Alternative emulators: Unknown  
-
-**Tips and Tricks:**
-
-You must load BIOS files for most systems. Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki entry for more. 
-
-
-
