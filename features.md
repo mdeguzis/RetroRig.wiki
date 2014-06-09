@@ -9,7 +9,7 @@
 ##### Main options
 
 * Auto-install software, emulator configs, and required components
-* Many supported consoles (Please see the wiki under installation)
+* Many supported consoles (Please see the wiki under [installation](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation))
 * 4-player wireless xboxdrv userland module inserted as init script
 * Preset Controller mappings for supported gamepads
 * Save state, load state, exit emulators with gamepad
