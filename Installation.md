@@ -3,6 +3,7 @@
 * [Supported Gamepads] (#gamepads)
 * [Pre-requisites] (#prereq)
 * [Installation] (#install)
+* [BIOS Files] (#bios)
 * [Using VirtualBox] (#vbox)
 * [Alternative Branches] (#branches)
 
@@ -56,6 +57,21 @@ It is a good idea to load your [ROMs](https://github.com/ProfessorKaos64/RetroRi
 sudo access is needed for updates, installs, and folder creation. If you wish, you can review the script code beforehand to see what sudo does.You can also choose to just copy configuration filesfrom each folder if you wish to just steal some notes on how to setup the emulators. Please reference the issues area on Github for current issues, or the release-roadmap for upcoming items.
 
 You can also download a zip file or by other means on the github page.
+
+<a name="bios"></a>
+### BIOS Files:
+**Please Note:**  
+The following consoles/emulators require BIOS files to function:
+
+* Neo-Geo CDZ (MESS)
+* Commodore 64 (MESS)
+
+In order to use these emulators, you must place the require zip file containing the necessary files into the BIOS/[emulator] folder" For example, for Neo-Geo CDZ, place the zip file "neocdz.zip" into the BIOS/MESS" folder. Please see external documenation section for help on naming the zip files, and caveats to watch out for. You can use the "BIOS checker" feature of the settings menu to verify any available ROM sets. 
+
+##### MESS BIOS Files:
+You may run `mess [system_name] -verify` on the command line to do the same as what the BIOS checker does internally for MESS. For example, for Neo-Geo CDZ, run `mess neocdz -verify` Take note that MESS uses a single dash mark, unlike most common Unix/Linux commands, which use two dash marks (with a single dash to separate words).
+
+If you want to know **which** BIOS files a required MESS console needs, simple try to run the game. See the [Mess](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki page for details on launching games with MESS under RetroRig.
 
 <a name="vbox"></a>
 ***
