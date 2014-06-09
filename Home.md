@@ -6,7 +6,8 @@
 
 <a name="intro"></a>
 ***
-![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "marker-icon")### Intro
+![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "marker-icon")
+### Intro
 Here you can find information on the RetroRig projects, as well as tips and tricks on getting RetroRig to work on your Ubuntu installation. Some sections may be incomplete, so please be patient. If folks are interested in contributing, please let me know!
 
 <a name="main"></a>
