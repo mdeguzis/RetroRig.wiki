@@ -60,6 +60,11 @@ You can also download a zip file or by other means on the github page.
 <a name="vbox"></a>
 ***
 ### Using VirtualBox
+**Warning!**  
+VirtualBox support exists, 
+(to an extent), but can behave erratcially with emulator speed/framerates and is not advised. I do
+hope to corrrect some of that in due time, but right now, it is more of an "extra" or a "test bed."
+
 Using an Xbox controller (wired or wireless) is not without a few caveats with software such as VirtualBox. With a guest OS, your PC will be sharing **your** USB controller. All that is needed from the host, is sharing the USB host connection. The init scripts and configurations will still work after the filter is properly addded (see USB section below).
 
 #### Suggested VM Settings
