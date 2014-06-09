@@ -9,7 +9,7 @@ Gens/Gens-GS must have a monitor resolution that is within range of your support
 
 <a name="vboxroms"></a>
 ***
-### Help! I ran out of space for ROMs!
+### (VirtualBox) Help! I ran out of space for ROMs!
 If you used a fixed disk size for your VM, and need to expand it, you must clone the disk using the Vboxmanage command (resizing fixed disks is not supported currently). Make sure you fully shutdown (do not save the state) the VM, and for safety, VirtualBox itself as well. The following syntax applies:
 
 ````
