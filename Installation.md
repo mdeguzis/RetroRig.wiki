@@ -44,12 +44,12 @@ RetroRig will try to install them for you (for instance, if you download the zip
 
 ##### To clone this repo via the CLI:
 
-git clone https://github.com/ProfessorKaos64/RetroRig
+'git clone https://github.com/ProfessorKaos64/RetroRig'
 
 ##### To install:
 ````
 cd RetroRig  
-./config-setup.sh
+sudo ./retrorig_setup.sh
 ````
 It is a good idea to load your [ROMs](https://github.com/ProfessorKaos64/RetroRig/wiki/ROMs) ahead of time. If you do not, SSH accessed can be enabled in the settings menu, or you can simply use your graphical folder browser to transfer them in the respective folder under $HOME/Games/ROMs
 
