@@ -45,6 +45,3 @@ Thank you!
 ![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "marker-icon")
 ![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "marker-icon")
 ![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "marker-icon")
-![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "marker-icon")
-![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "marker-icon")
-![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "marker-icon")
