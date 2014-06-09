@@ -43,9 +43,9 @@ sudo apt-get install dialog git figlet
 RetroRig will try to install them for you (for instance, if you download the zip archive), but if you experience any issues starting the script,enusre they exist with the CLI commands 'which dialog' and 'which git" to ensure they report back.
 
 ##### To clone this repo via the CLI:
-
-'git clone https://github.com/ProfessorKaos64/RetroRig'
-
+````
+git clone https://github.com/ProfessorKaos64/RetroRig
+````
 ##### To install:
 ````
 cd RetroRig  
