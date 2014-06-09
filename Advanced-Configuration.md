@@ -41,8 +41,7 @@ Each one of the sections of RetroRig's default Rom Collection Browser Listings h
 Suggested emulator: Stella    
 Alternative emulators: Unknown  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 Gamepad is enabled for navigation of menu system  
 
 Please see the [Stella](https://github.com/ProfessorKaos64/RetroRig/wiki/stella) wiki entry for more.
@@ -52,8 +51,7 @@ Please see the [Stella](https://github.com/ProfessorKaos64/RetroRig/wiki/stella)
 Suggested emulator: MESS  
 Alternative emulators: Unknown  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 You must load BIOS files for most systems. Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki entry for more. 
 
 Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wiki entry for more.
@@ -64,8 +62,7 @@ Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wik
 Suggested emulator: Mednafen  
 Alternative emulators: Unknown  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
 
 ***
@@ -74,6 +71,7 @@ Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/medna
 Suggested emulator: Mednafen  
 Alternative emulators: Unknown  
 
+**Tips and Tricks**  
 Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
 
 ***
@@ -82,8 +80,7 @@ Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/medna
 Suggested emulator: mame   
 Alternative emulators: unknown  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 Gamepad is enabled for navigation of menu system. There is no quick save/load feature that I saw. Doing a save/load prompts for a slot number. You could work around this if you wish to give up a button on your gamepad to map to a number 0-9 with the qjoypad program
 
 Please see the [MAME](https://github.com/ProfessorKaos64/RetroRig/wiki/mame) wiki entry for more.
@@ -93,8 +90,7 @@ Please see the [MAME](https://github.com/ProfessorKaos64/RetroRig/wiki/mame) wik
 Suggested emulator: MESS  
 Alternative emulators: Unknown  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 You must load BIOS files for most systems. Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki entry for more. 
 
 ***
@@ -103,8 +99,7 @@ You must load BIOS files for most systems. Please see the [MESS](https://github.
 Suggested emulator: Mupen64Plus  
 Alternative emulators: Project64  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 The Mupen64Plus Google code site has superb documentation. Be sure to check it out for all intensive purposes.
 There is a front end for Mupen64Plus called M64py
 If you install the front-end GUI, be aware changes when opening up either Mupen64Plus via the CLI, or M64py will overwrite each other
@@ -118,8 +113,7 @@ Please see the [Mupen64Plus](https://github.com/ProfessorKaos64/RetroRig/wiki/mu
 Suggested emulator: Nestopia    
 Alternative emulators: FCE Ultra, FakeNES, Mednafen  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 The main buttons were reversed to reflect the original gamepad
 Gamepad is enabled for navigation of menu system
 
@@ -131,8 +125,7 @@ Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/medna
 Suggested emulator: ZSNES    
 Alternative emulators: SNES9X, Mednafen  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 I couldn’t seem to set Esc as the button to exit the emulator, since that is reserved in the UI for exiting a configuration screen. If you know a way around this, please let me know.
 The main buttons were reversed to reflect the original gamepad
 Gamepad is enabled for navigation of menu system
@@ -145,8 +138,7 @@ Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/medna
 Suggested emulator: Mednafen  
 Alternative emulators: Unknown  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
 
 ***
@@ -155,8 +147,7 @@ Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/medna
 Suggested emulator: Mednafen  
 Alternative emulators: Unknown  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
 
 ***
@@ -165,6 +156,5 @@ Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/medna
 Suggested emulator: Mednafen  
 Alternative emulators: Unknown  
 
-**Tips and Tricks:**
-
+**Tips and Tricks:**  
 Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wiki entry for more.
