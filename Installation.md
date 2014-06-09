@@ -43,7 +43,7 @@ sudo apt-get install dialog git figlet
 ***
 ### Installation
 
-RetroRig will try to install them for you (for instance, if you download the zip archive), but if you experience any issues starting the script,enusre they exist with the CLI commands 'which dialog' and 'which git" to ensure they report back.
+RetroRig will try to install the pre-requisites for you (for instance, if you download the zip archive), but if you experience any issues starting the script,enusre they exist with the CLI commands 'which [pkg_name]" where [pkg_name] is the application.
 
 ##### To clone this repo via the CLI:
 ````
