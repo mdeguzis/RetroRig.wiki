@@ -60,7 +60,8 @@ You can also download a zip file or by other means on the github page.
 <a name="vbox"></a>
 ***
 ### Using VirtualBox
-Using an Xbox controller (wired or wireless) is not without a few caveats with software such as VirtualBox. You do not want to select any configuration in RetroRig's installer, rather choose "(No Change) - Virtual Machines". This is important, because with a guest OS, and your PC as the host OS, you will be sharing **your** USB controller and configuration, not the one that RetroRig inserts into your init scripts.
+Using an Xbox controller (wired or wireless) is not without a few caveats with software such as VirtualBox. With a guest OS, your PC will be sharing **your** USB controller. All that is needed from the host, is sharing the USB host connection. The init scripts and configurations will still work after the filter is properly addded (see USB section below).
+
 #### Suggested VM Settings
 Below are the suggested settings for running RetroRig under a virtual machine guest OS. If you experience any issues, be sure to submit an issue on the main github project page for RetroRig.
 ##### General
