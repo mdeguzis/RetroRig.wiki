@@ -37,7 +37,6 @@ Thank you!
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Koopa%20Shell.png "marker-icon")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Blinky.png "marker-icon")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Goomba.png "marker-icon")
-![alt text](http://www.veryicon.com/icon/64/System/Arcade%20Daze/Pooka.png "marker-icon")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Pac%20Man.png "marker-icon")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Invader%202.png "marker-icon")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Luigi.png "marker-icon")
@@ -45,3 +44,4 @@ Thank you!
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Frygar.png "marker-icon")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Super%20Mushroom.png "marker-icon")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Cherry%20Bonus.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/64/System/Arcade%20Daze/Pooka.png "marker-icon")
