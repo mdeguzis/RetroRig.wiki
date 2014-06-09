@@ -7,9 +7,13 @@
 
 <a name="xbmc"></a>
 ***
+### Why can't I have this as an XBMC addon, or keep all my configs?
+
 First, you have to understand where I came from in makin this. I took an old pc, installed, configured, testing, dreamed, and daydreamed some more...leading to this. My intention before this was just to backup my configs to git. What it turned into, was RetroRig. I have looked into XBMC addon structures, and it seems doable, but it kinda goes against the spirit of what I set out to make: an easy "jumpstart" for RetroGamers with old or unused x66_64 PC's lying around. An addon already exists, which I make use of, called Rom Collection Browser. I am merely making that, and many other components speak to eachother, and come pre-configured.
 
 Second, an attempt to "remake" RetroPie (which in spirit is what I wanted to, am doing) would also have been nice, but I chose XBMC+RCB for several reasons. ROM Collection Browser has so many things I can do, from extensive configuration, clean and comprehensive XML files, to modular design. I think RetroArch/libretro/emulation station is superb, and it is true that you can chuck your ROMs into [0-9]A-Z] subfolders, which I have done so for my hundreds of MAME titles. I just felt that RCB went above this, and handles configurations in-place very well (without having to go into an ASCII configuration file to tweak many settings). I very much appreciate and applaud the work RetroPie/RetroArch/libretro/emulationstation has done. RetroPie still lives on my main Pi to this day.
+
+As far as configs/dotfile go for the components involved, that is a bit difficult with my time/resources. I can't realistically set out to produce an "easy to setup" install script that does everything for you and not overwrite configs that it references. What I can do at the least (which I hope to do soon), is give the user the option to backup their existing configs to a tarball, which work to retore that file at some point too). Things like this are in the future, but not yet implemented. I thank you for your patience.
 
 <a name="unsupported"></a>
 ***
