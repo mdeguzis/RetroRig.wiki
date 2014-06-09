@@ -45,6 +45,8 @@ Alternative emulators: Unknown
 
 Gamepad is enabled for navigation of menu system  
 
+Please see the [Stella](https://github.com/ProfessorKaos64/RetroRig/wiki/stella) wiki entry for more.
+
 ***
 #### Commodore 64
 Suggested emulator: MESS  
@@ -54,6 +56,8 @@ Alternative emulators: Unknown
 
 You must load BIOS files for most systems. Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki entry for more. 
 
+Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wiki entry for more.
+
 ***
 #### Gameboy Color
 
@@ -62,11 +66,15 @@ Alternative emulators: Unknown
 
 **Tips and Tricks:**
 
+Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
+
 ***
 #### Gameboy Advance
 
 Suggested emulator: Mednafen  
 Alternative emulators: Unknown  
+
+Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
 
 ***
 #### MAME
@@ -77,6 +85,8 @@ Alternative emulators: unknown
 **Tips and Tricks:**
 
 Gamepad is enabled for navigation of menu system. There is no quick save/load feature that I saw. Doing a save/load prompts for a slot number. You could work around this if you wish to give up a button on your gamepad to map to a number 0-9 with the qjoypad program
+
+Please see the [MAME](https://github.com/ProfessorKaos64/RetroRig/wiki/mame) wiki entry for more.
 
 ***
 #### Neo-Geo CDZ
@@ -100,6 +110,8 @@ There is a front end for Mupen64Plus called M64py
 If you install the front-end GUI, be aware changes when opening up either Mupen64Plus via the CLI, or M64py will overwrite each other
 The video plugin uses was Glide, due to video issues on Ubuntu 14.04 and my hardware. Your mileage may vary.
 
+Please see the [Mupen64Plus](https://github.com/ProfessorKaos64/RetroRig/wiki/mupen64plus) wiki entry for more. 
+
 ***
 #### Nintendo Entertainment System
 
@@ -111,6 +123,9 @@ Alternative emulators: FCE Ultra, FakeNES, Mednafen
 The main buttons were reversed to reflect the original gamepad
 Gamepad is enabled for navigation of menu system
 
+Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
+
+***
 ####  Super Nintendo
 
 Suggested emulator: ZSNES    
@@ -122,6 +137,8 @@ I couldn’t seem to set Esc as the button to exit the emulator, since that is r
 The main buttons were reversed to reflect the original gamepad
 Gamepad is enabled for navigation of menu system
 
+Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
+
 ***
 #### Sega Game Gear
 
@@ -129,6 +146,8 @@ Suggested emulator: Mednafen
 Alternative emulators: Unknown  
 
 **Tips and Tricks:**
+
+Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
 
 ***
 #### Sega Master System
@@ -138,6 +157,8 @@ Alternative emulators: Unknown
 
 **Tips and Tricks:**
 
+Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
+
 ***
 #### TurboGraphx 16
 
@@ -145,3 +166,5 @@ Suggested emulator: Mednafen
 Alternative emulators: Unknown  
 
 **Tips and Tricks:**
+
+Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wiki entry for more.
