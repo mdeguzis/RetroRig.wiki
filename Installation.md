@@ -32,9 +32,9 @@ Please refer to the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/
 ***
 ### Pre-requisites
 
-You will need git and dialog to run the installer:
+You will need git, figlet, and dialog to run the installer (the script will try to install them for you):
 ````
-sudo apt-get install dialog git
+sudo apt-get install dialog git figlet
 ````
 <a name="install"></a>
 ***
