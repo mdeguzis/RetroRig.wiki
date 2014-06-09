@@ -36,7 +36,6 @@ A list of support and unsupport controllers can be found on the [Gamepads](https
 
 Each one of the sections of RetroRig's default Rom Collection Browser Listings have default emulators setup. Refer to the below list for more information.
 
-***
 #### Atari 2600
 
 Suggested emulator: Stella    
