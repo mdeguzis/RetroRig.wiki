@@ -27,7 +27,7 @@ The console listing below is included the default installation set of RetroRig. 
 <a name="gamepads"></a>
 ***
 ### Supported Gamepads
-* [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-Xbox-360-controller)
+* Xbox 360 Controller
 
 Please refer to the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) section of the wiki for supported and unsupported controller documentation, including button mappings and layouts for the emulators.
 
