@@ -56,6 +56,4 @@ In almost all cases, I tried to use a layout that was as true to the original ga
 <a name="layouts"></a>
 ***
 ### Controller layouts
-Please refer the list of layouts below for what buttons do what for a given controller. I broke this out to each controllers own page due to sheer size of what it was becoming.
-
-* [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout---Xbox-360-Controller)
+Please refer the layouts listing on the [gamepad](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) wiki page for what buttons do what for a given controller. I broke this out to each controllers own page due to sheer size of what it was becoming.
