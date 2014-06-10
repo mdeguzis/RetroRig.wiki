@@ -9,7 +9,7 @@
 <a name="freeze"></a>
 ***
 ### Why does the games importer freeze on first run in XBMC/RCB?
-Sometimes, ROM Collection Browser (possibly due to the preset config.xml) will seem to freeze if you try to import games on "first run" without any ROMs in [em]any[/em] of your folder(s). In this respect, it is best to choose the particular system you wish to load ROMs for on first boot if you only have 1 console type to import. If you have no ROMs whatsover, the importer will often stall.
+Sometimes, ROM Collection Browser (possibly due to the preset config.xml) will seem to freeze if you try to import games on "first run" without *any* ROMs in *any* of your folder(s). In this respect, it is best to choose the particular system you wish to load ROMs for on first boot if you only have 1 console type to import. If you have no ROMs whatsover, the importer will often stall.
 
 <a name="xbmc"></a>
 ***
