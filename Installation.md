@@ -19,8 +19,8 @@ The console listing below is included the default installation set of RetroRig. 
 * Neo Geo CDZ (US)
 * Nintendo Entertainment System
 * Nintendo 64
-* Playstation Portable (PSP)
 * Sega Master System
+* Sony Playstation Portable (PSP)
 * Super Nintendo Entertainment System
 * TurboGrafx 16 PC-Engine
 
