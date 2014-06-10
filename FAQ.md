@@ -1,9 +1,15 @@
 ### Table of contents
+* [Why does the games importer freeze on first run in XBMC/RCB?](#freeze)
 * [Why can't I have this as an XBMC addon, or keep all my configs?](#xbmc)
 * [Why isn't X console supported?] (#unsupported)
 * [When will feature X come out?](#features)
 * [Why don't I just load XBMC+RCB myself?](#whyretro)
 * [Should I use branch X over the master branch?](#branches)
+
+<a name="freeze"></a>
+***
+### Why does the games importer freeze on first run in XBMC/RCB?
+Sometimes, ROM Collection Browser (possibly due to the preset config.xml) will seem to freeze if you try to import games on "first run" without any ROMs in any of your folder(s). In this respect, it is best to choose the particular system you wish to load ROMs for on first boot if you only have 1 console type to import. If you have no ROMs whatsover, the importer will pften stall.
 
 <a name="xbmc"></a>
 ***
