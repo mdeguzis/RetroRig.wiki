@@ -12,16 +12,17 @@
 ### Supported Consoles
 The console listing below is included the default installation set of RetroRig. I realize that, over time, the list may get long enough that scrolling the systems in ROM Collection Browser will get annoying. In that light, an options menu will eventually surface for "Add Additional Emulators to RCB." I imagine this will be a checklist, where you can select whatelse to add. The current list below should reflect what I feel are a good spread of systems for most users, or by request. I am going to try and keep the list to 12 entries, with that number and set of consoles up for debate (please submit an issue ticket).
 
-* Nintendo Entertainment System
-* Super Nintendo Entertainment System
-* Nintendo 64
-* Sega Master System
+* Atari 2600
 * Game Boy Color
 * Game Boy Advance
-* Atari 2600
 * MAME
-* TurboGrafx 16 PC-Engine
 * Neo Geo CDZ (US)
+* Nintendo Entertainment System
+* Nintendo 64
+* Playstation Portable (PSP)
+* Sega Master System
+* Super Nintendo Entertainment System
+* TurboGrafx 16 PC-Engine
 
 <a name="gamepads"></a>
 ***
