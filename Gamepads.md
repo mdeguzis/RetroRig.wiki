@@ -2,6 +2,7 @@
 * [About](#about)
 * [Controllers supported by default](#supported)
 * [Unsupported controllers](#unsupported)
+* [Controller Layouts](#layouts)
 
 <a name="about"></a>
 ***
@@ -20,3 +21,7 @@ This page serves as a configuration guide for the different supported controller
 The list below is a rough overview of unsupported controllers that have been asked for, but have not yet been fully implementted. This does **not** mean documentation will not be provided, it merely means that the controller is not a selectable option during install and must be manually configured for various reasons. 
 
 * [Playstation Dualshock 3 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-PS3-controller)
+
+<a name="layouts"></a>
+***
+* [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout---Xbox-360-Controller)
