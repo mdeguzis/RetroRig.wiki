@@ -66,7 +66,6 @@ You can also download a zip file or by other means on the github page.
 The following consoles/emulators require BIOS files to function:
 
 * Neo-Geo CDZ (MESS)
-* Commodore 64 (MESS)
 
 In order to use these emulators, you must place the require zip file containing the necessary files into the BIOS/[emulator] folder" For example, for Neo-Geo CDZ, place the zip file "neocdz.zip" into the BIOS/MESS" folder. Please see external documenation section for help on naming the zip files, and caveats to watch out for. You can use the "BIOS checker" feature of the settings menu to verify any available ROM sets. 
 
