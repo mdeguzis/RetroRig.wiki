@@ -54,7 +54,9 @@ git clone https://github.com/ProfessorKaos64/RetroRig
 cd RetroRig  
 sudo ./retrorig_setup.sh
 ````
-It is a good idea to load your [ROMs](https://github.com/ProfessorKaos64/RetroRig/wiki/ROMs) ahead of time. If you do not, SSH accessed can be enabled in the settings menu, or you can simply use your graphical folder browser to transfer them in the respective folder under $HOME/Games/ROMs. **Sometimes**, ROM Collection Browser (possibly due to the preset config.xml) will seem to freeze. In this respect, it is best to choose the particular system you wish to load ROMs for on first boot if you only have 1 console type to import. If you have no ROMs whatsover, the importer will stall.
+It is a good idea to load your [ROMs](https://github.com/ProfessorKaos64/RetroRig/wiki/ROMs) ahead of time. If you do not, SSH accessed can be enabled in the settings menu, or you can simply use your graphical folder browser to transfer them in the respective folder under $HOME/Games/ROMs. 
+ 
+**Loading ROMs**, ROM Collection Browser (possibly due to the preset config.xml) will seem to freeze. In this respect, it is best to choose the particular system you wish to load ROMs for on first boot if you only have 1 console type to import. If you have no ROMs whatsover, the importer will stall.
 
 sudo access is needed for updates, installs, and folder creation. If you wish, you can review the script code beforehand to see what sudo does.You can also choose to just copy configuration filesfrom each folder if you wish to just steal some notes on how to setup the emulators. Please reference the issues area on Github for current issues, or the release-roadmap for upcoming items.
 
