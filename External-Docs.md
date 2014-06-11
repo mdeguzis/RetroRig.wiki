@@ -10,6 +10,7 @@
 * [MAME](http://www.mamedev.org/devwiki/index.php?title=Main_Page)
 * [MESS](http://www.mess.org/)
 * [Stella](http://stella.sourceforge.net/)
+* [PSP](http://www.ppsspp.org/guides.html)
 
 ***
 ### Supplemental Guides
