@@ -1,0 +1,18 @@
+### Table of Contents
+* [About](#about)
+* [Running Games Under PPSSPP](#games)
+
+<a name="about"></a>
+***
+### About
+PlayStation Portable Simulator Suitable for Playing Portably (PPSSPP) is a free PSP video game console emulator for Microsoft Windows, OS X, Linux, iOS, Android, BlackBerry 10 and Symbian with an increased focus on speed and portability. It was first released to the public on November 1, 2012, licensed under the GNU GPLv2 or later. The PPSSPP project was created by Henrik Rydgård, one of the co-founders of the Dolphin emulator.
+
+In order for this emulator to function properly, I had to integrate SDL support by compiling this from source with that component set, and a few others. No Ubuntu PPA seemed to give me this, but if I find one, or get around to making a .deb package or start a PPA, I will update the installer. Because this emulator is modular, I can literally paste the build folder on some other systems, and it functions just fine. Hats off to the developers for how they designed it.
+
+PSSPP can run your PSP games on your PC in full HD resolution, and play them on Android too. It can even upscale textures that would otherwise be too blurry as they were made for the small screen of the original PSP.
+
+<a name="games"></a>
+***
+### Running Games under PPSSPP
+
+PPSSPP (say that five times fast) launches with some parameters that are often hard to find, so I will disclose the ones I use here, in sections below, or useful ones I find as well. For the curious, you can check out the [PCMain.cpp](https://github.com/hrydgard/native/blob/master/base/PCMain.cpp#L430) (A CPP file includes the definitions from any header which it includes (because CPP and header file together become a single 'translation unit').
