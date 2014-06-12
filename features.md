@@ -1,5 +1,6 @@
 ### Table of Contents
 * [Current Feature Set](#current)
+* [Upcoming Features](#upcoming)
 * [Requesting Features](#requests)
 
 <a name="current"></a>
@@ -29,6 +30,11 @@
 * BIOS loader for emulators that require it
 * BIOS checker for existing emulators
 * Enable XBMC session to boot directly to XBMC without Unity (quicker load times)
+
+<a name="current"></a>
+***
+### Upcoming features
+* Export/Import Config files for backup purposes
 
 <a name="requests"></a>
 ***
