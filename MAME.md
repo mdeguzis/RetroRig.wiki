@@ -23,7 +23,7 @@ Within XBMC, this binary call is executed:
 ````
 All settings are up for debate, and if you have any trouble, or would like any defaults changed, please let me know via an Issue ticket.
 
-<a name="formations"></a>
+<a name="formats"></a>
 ***
 ### Current Acceptable Formats
 Currently, the following ROM sets and/or file formats are supported and accepted:
