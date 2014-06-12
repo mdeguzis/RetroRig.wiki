@@ -1,7 +1,8 @@
 ### Table of Contents
 * [About](#about)
 * [Running Games Under MESS](#games)
-* [System BIOS filers](#bios)
+* [Current Acceptable Formats](#formats)
+* [System BIOS files](#bios)
 * [Additional Reading](#readmore)
 
 <a name="about"></a>
@@ -37,6 +38,19 @@ Other options include:
 * -cdrom
 
 Please see the links in the [Additional Reading](#readmore) section below for more guidance.
+
+<a name="formats"></a>
+***
+### Current Acceptable Formats
+Currently, the following ROM sets and/or file formats are supported and accepted:
+
+##### ROM sets
+* N/A
+
+##### File Formats
+* .cue (Neo-Geo CDZ)
+
+This listing does **not** necessarily mean a file format will not work. It simply names the ROM sets and formats I have tested myself, or a contributor. Please refer to any documentation in the "Further Reading" section on this page.
 
 <a name="bios"></a>
 ***
