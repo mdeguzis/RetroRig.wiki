@@ -2,6 +2,7 @@
 * [About](#about)
 * [Running Games Under PPSSPP](#games)
 * [Default Graphics Settings](#graphics)
+* [Additional Reading](#readmore)
 
 <a name="about"></a>
 ***
@@ -46,3 +47,9 @@ By default, my implementation of PPSSPP includes these key settings:
 * Texture filtering: Auto
 
 Of course, all settings are up for debate, and if you have any trouble, or would like any defaults changed, please let me know via an Issue ticket.
+
+<a name="about"></a>
+***
+### Additional Reading
+* [Main Website](http://www.ppsspp.org/)
+* [Beginners Guide](http://forums.ppsspp.org/showthread.php?tid=5352)
