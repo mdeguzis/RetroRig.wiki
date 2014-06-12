@@ -62,14 +62,14 @@ Goals for 0.8.0 release
 * (done) Establish beta branch
 * Add PS3 Controller support (wired)
 * Provide method to add "additional emulators" over what I provide. Checklist?
-* Add additional emulator support
-	(done) GBC
-	(done) GBA 
-	(done) GBC
-	(done) TurboGraphx 16
+* Add additional emulator support  
+	(done) GBC  
+	(done) GBA   
+	(done) GBC  
+	(done) TurboGraphx 16  
 	(done) Neo-Geo CDZ  
-	(done) Sega Game Gear
-        (done) PSP
+	(done) Sega Game Gear  
+        (done) PSP  
 * Verify audio and framerate work with test PC
 * Add Artwork for MAME titles (depends on file size)
 * Investigate requested enhancements on issues page
