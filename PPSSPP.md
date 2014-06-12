@@ -22,10 +22,27 @@ Within XBMC, this binary call is executed:
 ````
 /usr/bin/PPSSPPSDL --fullscreen --escape-exit %ROM%
 ````
-This means the game launches in full-screen, and pressing the main controller button (if applicable), such as the Xbox Guide button, will exit the game. If you want to have the menu functionality back in-game, simply remove the `--escape-exit` portion from `$HOME/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml`
+This means the game launches in full-screen, and pressing the main controller button (if applicable), such as the Xbox Guide button, will exit the game. If you want to have the menu functionality back in-game, simply remove the `--escape-exit` portion from 
+````
+$HOME/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml
+````
 
 <a name="graphics"></a>
 ***
 ### Default Graphics Settings
 
-By default, 
+By default, PPSSPP has rather low graphical settings, so it can still run on crumby hardware. I have largely kept these settings to an extent. Simply run `/usr/bin/PPSSPP` and enter the Settings > Graphics menu. The best guide I have found thus far is the [Beginner's Guide](http://forums.ppsspp.org/showthread.php?tid=5352) on the PPSSPP forums. There you will find some very good recommended settings. 
+
+By default, my implementation of PPSSPP includes these key settings:
+
+* Mode: Buffered rendering
+* Frameskipping: off
+* Prevent FTP from exceeding 60: ON
+* Fullscreen: ON
+* Rendering Resolution: 1x PSP
+* Upscale level: Auto
+* Upscale type: xBRZ
+* Anisotropic filtering: OFF
+* Texture filtering: Auto
+
+Of course, all settings are up for debate, and if you have any trouble, or would like any defaults changed, please let me know via an Issue ticket.
