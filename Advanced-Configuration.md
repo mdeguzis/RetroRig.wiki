@@ -1,9 +1,9 @@
 ### Table of Contents
 * [Intro](#intro)
 * [Individual Components](#components)
+* [Backend Configurations](#backend)
 * [Controller configurations](#controllers)
 * [Suggested Emulators](#emus)
-* [Backend Configurations](#backend)
 
 <a name="intro"></a>
 ***
@@ -26,6 +26,29 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess)
 * [MAME](https://github.com/ProfessorKaos64/RetroRig/wiki/mame)
 * [PPSSPP](https://github.com/ProfessorKaos64/RetroRig/wiki/PPSSPP)
+
+<a name="backend"></a>
+***
+###  Backend configurations
+For all affected files and backend configurations, the code is commented in that spot. Most, if not all notation about this, is contained in the scriptmodules/ folder on GitHub. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes. A general summary of affected file/folder locations are as follows:
+
+##### Applications
+* $HOME/.qjoypad3
+* $HOME/.xbmc
+
+##### Emulators
+* $HOME/.config/mupen64plus
+* $HOME/.config/ppsspp
+* $HOME/.stella
+* $HOME/.mednafen
+* $HOME/.mess
+* $HOME/.mame
+
+##### System Files
+* /etc/default/xboxdrv
+* /etc/init.d/xboxdrv
+* /usr/bin/PPSSPPSDL
+* /etc/xdg/autostart/xbmc.desktop
 
 <a name="controllers"></a>
 ***
@@ -161,26 +184,3 @@ Alternative emulators: Unknown
 
 **Tips and Tricks:**  
 Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wiki entry for more.
-
-<a name="backend"></a>
-***
-###  Backend configurations
-For all affected files and backend configurations, the code is commented in that spot. Most, if not all notation about this, is contained in the scriptmodules/ folder on GitHub. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes. A general summary of affected file/folder locations are as follows:
-
-##### Applications
-* $HOME/.qjoypad3
-* $HOME/.xbmc
-
-##### Emulators
-* $HOME/.config/mupen64plus
-* $HOME/.config/ppsspp
-* $HOME/.stella
-* $HOME/.mednafen
-* $HOME/.mess
-* $HOME/.mame
-
-##### System Files
-* /etc/default/xboxdrv
-* /etc/init.d/xboxdrv
-* /usr/bin/PPSSPPSDL
-* /etc/xdg/autostart/xbmc.desktop
