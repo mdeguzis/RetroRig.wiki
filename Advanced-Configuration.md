@@ -172,13 +172,15 @@ For all affected files and backend configurations, the code is commented in that
 * $HOME/.config/ppsspp
 * $HOME/.stella
 * $HOME/.mednafen
-* $HOME/.xbmc
 * $HOME/.mess
 * $HOME/.mame
+
+##### Applications
 * $HOME/.qjoypad
+* $HOME/.xbmc
 
 ##### System Files
 * /etc/default/xboxdrv
 * /etc/init.d/xboxdrv
-* /usr/bin/PPSSPPSDL (symbolic link to install DIR)
+* /usr/bin/PPSSPPSDL
 * /etc/xdg/autostart/xbmc.desktop
