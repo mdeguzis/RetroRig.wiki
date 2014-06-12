@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About](#about)
 * [Running Games Under PPSSPP](#games)
+* [Default Graphics Settings](#graphics)
 
 <a name="about"></a>
 ***
@@ -15,4 +16,16 @@ PSSPP can run your PSP games on your PC in full HD resolution, and play them on 
 ***
 ### Running Games under PPSSPP
 
-PPSSPP (say that five times fast) launches with some parameters that are often hard to find, so I will disclose the ones I use here, in sections below, or useful ones I find as well. For the curious, you can check out the [PCMain.cpp](https://github.com/hrydgard/native/blob/master/base/PCMain.cpp#L430) (A CPP file includes the definitions from any header which it includes (because CPP and header file together become a single 'translation unit').
+PPSSPP (say that five times fast) launches with some parameters that are often hard to find, so I will disclose the ones I use here, in sections below, or useful ones I find as well. For the curious, you can check out the [PCMain.cpp](https://github.com/hrydgard/native/blob/master/base/PCMain.cpp#L430) (A CPP file includes the definitions from any header which it includes (because CPP and header file together become a single 'translation unit'). The main binary file is symlinked into a common directory under `/usr/bin/PPSSPPSDL`
+
+Within XBMC, this binary call is executed:
+````
+/usr/bin/PPSSPPSDL --fullscreen --escape-exit %ROM%
+````
+This means the game launches in full-screen, and pressing the main controller button (if applicable), such as the Xbox Guide button, will exit the game. If you want to have the menu functionality back in-game, simply remove the `--escape-exit` portion from `$HOME/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml`
+
+<a name="graphics"></a>
+***
+### Default Graphics Settings
+
+By default, 
