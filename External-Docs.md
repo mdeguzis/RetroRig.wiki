@@ -19,6 +19,7 @@
 * [MAME Help (Ubuntu wiki)](http://www.upubuntu.com/2012/10/how-to-install-mame-multiple-arcade.html)
 * [Xbox 360 Controller Help](https://github.com/petrockblog/RetroPie-Setup/wiki/Setting-up-the-XBox360-controller)
 * [PSP Beginners Guide](http://forums.ppsspp.org/showthread.php?tid=5352)
+* [PS3 Controller USB/Bluetooth](https://code.google.com/p/diyps3controller/)
 
 ***
 ### Scripting Help
