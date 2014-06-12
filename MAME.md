@@ -34,6 +34,8 @@ Currently, the following ROM sets and/or file formats are supported and accepted
 ##### File Formats
 * .zip
 
+This listing does **not** necessarily mean a file format will not work. It simply names the ROM sets and formats I have tested myself, or a contributor. Please refer to any documentation in the "Further Reading" section on this page.
+
 <a name="readmore"></a>
 ***
 ### Additional Reading
