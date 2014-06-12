@@ -51,11 +51,12 @@ This section notes some features I would like to implement. No "release date" wi
 ***
 ### Next Release Goals
 
-#####The current release is: **0.7.8**  
-#####Goals for release **0.8.0**
+#####The current release is:  
+**0.7.8**  
+#####Goals for release  
+ **0.8.0**
 
 Goals for 0.8.0 release
-----------------
 
 * (done) Uninstall option
 * (done) Establish beta branch
