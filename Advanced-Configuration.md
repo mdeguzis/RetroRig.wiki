@@ -3,6 +3,7 @@
 * [Individual Components](#components)
 * [Controller configurations](#controllers)
 * [Suggested Emulators](#emus)
+* [Backend Configurations](#backend)
 
 <a name="intro"></a>
 ***
@@ -160,3 +161,8 @@ Alternative emulators: Unknown
 
 **Tips and Tricks:**  
 Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wiki entry for more.
+
+<a name="backend"></a>
+***
+###  Backend configurations
+For all affected files and backend configurations, please see the Please see the [Under The Hood](https://github.com/ProfessorKaos64/RetroRig/wiki/Under-The-Hood) wiki entry for more. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes.
