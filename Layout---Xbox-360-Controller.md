@@ -1,9 +1,6 @@
 ### Controller Layout: Xbox 360
 
-* [XBMC](#xbmc)
 * [MAME](#mame)
-* [Mupen64plus](#mupen64plus)
-* [Stella](#stella)
 * [Mednafen (GBC)](#medgbc)
 * [Mednafen (SNES)](#medsnes)
 * [Mednafen (NES)](#mednes)
@@ -11,45 +8,17 @@
 * [Mednafen (GBA)](#medgba)
 * [Mednafen (Sega Game Gear)](#medgg)
 * [Mednafen (TurboGraphx 16)](#medtb16)
-* [Mess (Neo Geo CDZ)](#mess-neocdz)
+* [MESS (Neo Geo CDZ)](#mess-neocdz)
+* [Mupen64plus](#mupen64plus)
+* [PPSSPP](#ppsspp)
+* [Stella](#stella)
+* [XBMC](#xbmc)
 
-<a name="xbmc"></a>
-#### XBMC Navigation
-Due to the dpad and triggers being mapped as buttons, the entire XML keyboard mapping file had to be rewritten.
-
-##### General
-````
-Primary Control: Dpad
-Back (B)
-Context Menu (X)
-Full Screen, Menu on home screen (Y)
-Scroll Up (LB)
-Scroll Down (RB)
-````
-##### Media
-````
-Volume Up (Right joystick up)
-Volume Down (Right joystick down)
-Pause (A)
-Stop (B)
-Fullscreen (X)
-Skip next (Y)
-Codec Info (LB)
-Show Time (RB)
-Info (Back)
-OSD (start)
-Fast forward (RT)
-Rewind (LT)
-BigStepForward (dpad up)
-BigStepBack (dpad down)
-StepBack (dpad left)
-StepForward (dpad right)
-````
 <a name="mame"></a>
 ***
 ##### MAME
 
-A note on player "start" buttons. There has to be some kind of limitation somewhere with a gamepad. If you're solo gaming, start will work fine, but other players have to chime in with 2,3, or 4 on the keyboard. MAME controls are very extensive, so key entry had to be cut somewhere. 
+A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9.
 
 ````
 Primary Control: Joystick
@@ -82,40 +51,7 @@ Volume Up: Right joystick down
 Quick Save State (Left-Thumbstick click), requires slot number 0-9!
 Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
-<a name="mupen64plus"></a>
-***
-##### Mupen64Plus
 
-````
-Primary Control: Joystick
-Dpad enabled
-A (A)
-B (X)
-C Buttons (Right Joystick)
-L (LB)
-R (RB)
-Z Trigger (RT)
-Start (Start)
-Select (Select)
-Exit emulator (Guide)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
-````
-<a name="stella"></a>
-***
-##### Stella
-
-````
-Primary Control: Joystick
-Paddle Game Control: Joystick left/right
-Fire (A)
-Booster top trigger (B)
-Select (Start)
-Reset (Select)
-Exit emulator (Guide)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
-````
 <a name="medgbc"></a>
 ***
 ##### Mednafen (GBC)
@@ -251,3 +187,93 @@ Quick Save State (Left-Thumbstick click), requires slot number 0-9!
 Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 ***
+
+<a name="mupen64plus"></a>
+***
+##### Mupen64Plus
+
+````
+Primary Control: Joystick
+Dpad enabled
+A (A)
+B (X)
+C Buttons (Right Joystick)
+L (LB)
+R (RB)
+Z Trigger (RT)
+Start (Start)
+Select (Select)
+Exit emulator (Guide)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="ppsspp"></a>
+***
+##### PPSSPP
+
+````
+Primary Control: Joystick
+Dpad enabled
+Triangle (Y)
+Square (X)
+X (A)
+Circle (B)
+L (LB)
+R (RB)
+Fullscreen toggle (LT)
+Start (Start)
+Select (Select)
+Exit emulator (Guide)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="stella"></a>
+***
+##### Stella
+
+````
+Primary Control: Joystick
+Paddle Game Control: Joystick left/right
+Fire (A)
+Booster top trigger (B)
+Select (Start)
+Reset (Select)
+Exit emulator (Guide)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="xbmc"></a>
+#### XBMC Navigation
+Due to the dpad and triggers being mapped as buttons, the entire XML keyboard mapping file had to be rewritten.
+
+##### General
+````
+Primary Control: Dpad
+Back (B)
+Context Menu (X)
+Full Screen, Menu on home screen (Y)
+Scroll Up (LB)
+Scroll Down (RB)
+````
+##### Media
+````
+Volume Up (Right joystick up)
+Volume Down (Right joystick down)
+Pause (A)
+Stop (B)
+Fullscreen (X)
+Skip next (Y)
+Codec Info (LB)
+Show Time (RB)
+Info (Back)
+OSD (start)
+Fast forward (RT)
+Rewind (LT)
+BigStepForward (dpad up)
+BigStepBack (dpad down)
+StepBack (dpad left)
+StepForward (dpad right)
+````
