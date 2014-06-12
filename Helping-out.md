@@ -1,5 +1,6 @@
 ### Table of Contents
 * [Intro](#intro)
+* [Wiki documentation](#wiki)
 * [Gamepad testing](#gamepad)
 * [Adding Emulators](#emulators)
 * [Testing/Debugging](#testing)
@@ -8,6 +9,11 @@
 ***
 ### Intro
 This section will contain guidelines for contributing code/corrections, as well as how you can help out. For now, please keep an eye on "help wanted" tags in the Issues section of the project, as well as any pull requests that are withstanding.
+
+<a name="intro"></a>
+***
+### Wiki documentation
+If you are interested in writing documentation, just submit a contact inquiry (top right) on www.libregeek.org. I will get the email and respond as soon as I have time.  I know not many folks like writing documentation, but come on...it can be funnnnnnnnnn! heh
 
 <a name="gamepad"></a>
 ***
