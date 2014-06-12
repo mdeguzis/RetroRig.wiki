@@ -24,7 +24,7 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * [jstest-gtk](https://github.com/ProfessorKaos64/RetroRig/wiki/jstest-gtk)
 * [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess)
 * [MAME](https://github.com/ProfessorKaos64/RetroRig/wiki/mame)
-* [PPSSPP](https://github.com/ProfessorKaos64/RetroRig/wiki/ppsspp)
+* [PPSSPP](https://github.com/ProfessorKaos64/RetroRig/wiki/PPSSPP)
 
 <a name="controllers"></a>
 ***
