@@ -1,6 +1,7 @@
 ### Table of Contents
 * [Current Feature Set](#current)
-* [Upcoming Features](#upcoming)
+* [Upcoming Planned Features](#upcoming)
+* [Next Release Goals](#nextup)
 * [Requesting Features](#requests)
 
 <a name="current"></a>
@@ -33,8 +34,46 @@
 
 <a name="current"></a>
 ***
-### Upcoming features
+### Upcoming Planned Features
+This section notes some features I would like to implement. No "release date" will be given.
+
 * Export/Import Config files for backup purposes
+* Now that XBMC will get the SteamOS treatment, add 
+* Module to hook into SteamOS for ultimate awesome-sauce
+* Provide "Uninstall option" (saving configs before hand, restoring after)
+* Provide install option for alternate controllers
+* Provide video driver switcher for emulators
+* Repackage Ubuntu 14.04 LTS into a new distribution???
+* Install option to send error logs to git?
+* Install option to copy down documentation for tools and emulators?
+
+<a name="nextup"></a>
+***
+### Next Release Goals
+
+#####The current release is: **0.7.8**  
+#####Goals for release **0.8.0**
+
+Goals for 0.8.0 release
+----------------
+
+* (done) Uninstall option
+* (done) Establish beta branch
+* Add PS3 Controller support (wired)
+* Provide method to add "additional emulators" over what I provide. Checklist?
+* Add additional emulator support
+	(done) GBC
+	(done) GBA 
+	(done) GBC
+	(done) TurboGraphx 16
+	(done) Neo-Geo CDZ  
+	(done) Sega Game Gear
+        (done) PSP
+* Verify audio and framerate work with test PC
+* Add Artwork for MAME titles (depends on file size)
+* Investigate requested enhancements on issues page
+* Investigate any pull requests
+* Investigate adding RetroRig installer into XBMC to avoid exiting and launching
 
 <a name="requests"></a>
 ***
