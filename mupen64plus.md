@@ -1,6 +1,6 @@
 ### Table of Contents
 * [About Mupen64plus](#about)
-* [Running Games Under MAME](#games)
+* [Running Games Under Mupen64Plus](#games)
 * [Current Acceptable Formats](#formats)
 * [Additional Reading](#readmore)
 
