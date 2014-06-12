@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About](#about)
 * [Running Games Under PPSSPP](#games)
+* [Current Acceptable Formats](#formats)
 * [Default Graphics Settings](#graphics)
 * [Additional Reading](#readmore)
 
@@ -27,6 +28,17 @@ This means the game launches in full-screen, and pressing the main controller bu
 ````
 $HOME/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml
 ````
+
+<a name="formats"></a>
+***
+### Current Acceptable Formats
+Currently, the following ROM sets and/or file formats are supported and accepted:
+
+##### ROM sets
+* N/A
+
+##### File Formats
+* .iso
 
 <a name="graphics"></a>
 ***
