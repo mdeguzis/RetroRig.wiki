@@ -168,7 +168,7 @@ Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wik
 For all affected files and backend configurations, the code is commented in that spot. Most, if not all notation about this, is contained in the scriptmodules/ folder on GitHub. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes. A general summary of affected file/folder locations are as follows:
 
 ##### Applications
-* $HOME/.qjoypad
+* $HOME/.qjoypad3
 * $HOME/.xbmc
 
 ##### Emulators
