@@ -165,4 +165,4 @@ Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wik
 <a name="backend"></a>
 ***
 ###  Backend configurations
-For all affected files and backend configurations, please see the Please see the [Under The Hood](https://github.com/ProfessorKaos64/RetroRig/wiki/Under-The-Hood) wiki entry for more. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes.
+For all affected files and backend configurations, the code is commented in that spot. Most, if not all notation about this, is contained in the scriptmodules/ folder on GitHub. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes.
