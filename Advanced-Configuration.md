@@ -167,6 +167,10 @@ Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wik
 ###  Backend configurations
 For all affected files and backend configurations, the code is commented in that spot. Most, if not all notation about this, is contained in the scriptmodules/ folder on GitHub. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes. A general summary of affected file/folder locations are as follows:
 
+##### Applications
+* $HOME/.qjoypad
+* $HOME/.xbmc
+
 ##### Emulators
 * $HOME/.config/mupen64plus
 * $HOME/.config/ppsspp
@@ -174,10 +178,6 @@ For all affected files and backend configurations, the code is commented in that
 * $HOME/.mednafen
 * $HOME/.mess
 * $HOME/.mame
-
-##### Applications
-* $HOME/.qjoypad
-* $HOME/.xbmc
 
 ##### System Files
 * /etc/default/xboxdrv
