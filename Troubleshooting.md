@@ -1,10 +1,18 @@
 ### Table of contents
+* [Why does ROM Collection Browser freeze/stall when importing?](#rcbfreeze)
 * [Why can't I launch a Sega Genesis game?](#sega-launch)
 * [(VirtualBox) Help! I ran out of space for ROMs!](#vboxroms)
 
+<a name="rcbfreeze"></a>
+***
+###
+ROM Collection Browser (possibly due to the preset config.xml) will seem to freeze if you attempt to import games for a system that has no ROMs in it's respective folder. In this respect, it is best to choose the particular system you wish to load ROMs for that you have added only. On first boot if you only have 1 console type to import, and just some games there, import only that. If you have no ROMs whatsover in any folder, the importer will stall. In any case, how are you going to game when you have no games? I kid, I kid!
+
+I am doing my **absolute** best to find a way around this.
+
 <a name="sega-launch"></a>
 ***
-###Why can't I launch a Sega Genesis game?
+### Why can't I launch a Sega Genesis game?
 Gens/Gens-GS must have a monitor resolution that is within range of your support specifications of your monitor. For instance, using 1920x1080, when my test monitor only supports a native 1280x1024 resolution will cause the game not to launch. There is an option in the settings menu to change the resolution globally for emulators that support it. If you resolution is not listed as a preset, please use the custom option
 
 <a name="vboxroms"></a>
