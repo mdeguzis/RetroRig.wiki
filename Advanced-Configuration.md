@@ -136,7 +136,7 @@ Please see the [Mupen64Plus](https://github.com/ProfessorKaos64/RetroRig/wiki/mu
 ***
 #### Nintendo Entertainment System
 
-Suggested emulator: Nestopia    
+Suggested emulator: Mednafen    
 Alternative emulators: FCE Ultra, FakeNES, Mednafen  
 
 **Tips and Tricks:**  
@@ -148,8 +148,8 @@ Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/medna
 ***
 ####  Super Nintendo
 
-Suggested emulator: ZSNES    
-Alternative emulators: SNES9X, Mednafen  
+Suggested emulator: Mednafen    
+Alternative emulators: SNES9X, ZSNES  
 
 **Tips and Tricks:**  
 I couldn’t seem to set Esc as the button to exit the emulator, since that is reserved in the UI for exiting a configuration screen. If you know a way around this, please let me know.
