@@ -25,6 +25,7 @@
 ### Gamepad Help
 * [QtSixA](http://qtsixa.sourceforge.net/manual.pdf)
 
+***
 ### Scripting Help
 * [Best practices for shell scripts (stackoverflow)](http://stackoverflow.com/questions/78497/design-patterns-or-best-practices-for-shell-scripts)
 * [Advanced Bash Shell Scripting Guide](http://www.tldp.org/LDP/abs/html/index.html)
