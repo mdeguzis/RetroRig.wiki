@@ -21,8 +21,6 @@
 * [PSP Beginners Guide](http://forums.ppsspp.org/showthread.php?tid=5352)
 * [PS3 Controller USB/Bluetooth](https://code.google.com/p/diyps3controller/)
 
-***
-
 *** 
 ### Gamepad Help
 * [QtSixA](http://qtsixa.sourceforge.net/manual.pdf)
