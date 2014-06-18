@@ -146,12 +146,16 @@ I make daily changes to this project, so if you notice something wrong, please s
 
 You can use and play around with the other branches by "checking out" another branch like so
 ````
-git checkout vbox-beta  
+git checkout beta  
 ````
 You can check which branch you are on with:
 ````
 git status
 ````
+
+The beta branch is mainly for development purposes, and should be considered "unstable."
+
+When you "checkout" a new branch, the files in the source folder of RetroRig literally change instantly (or near instantly). It is a good idea to quit any work in progress, or text editors beforehand, but **some** will let you reload the contents just fine. As far as contributing goes, you can always submit a pull request on the GitHub page or learn more about contributing from GitHub themselves [here](https://help.github.com/articles/fork-a-repo). A cheat sheet can be found at this [PDF link](https://github.com/github/training-materials/blob/master/downloads/github-git-cheat-sheet.pdf?raw=true). 
 
 The vbox-beta branch is a bit unstable and some emulators don't work quite right. I may have to adjust, note down certain video driver needs (despite using guest-additions). There is also some quirks with using a controller which is shared over from the host OS (that was fixed with a workaround). The beta will remain vbox free in the configuration script, and master will not contain any vbox support until it is stable in vbox-beta. And no, I will never give up! haha. I enjoy a good problem to tackle.  
 
