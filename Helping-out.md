@@ -60,11 +60,11 @@ When writing this script, I can miss syntax errors from time to time. The instal
 ### Using the alternative git branches
 
 I make daily changes to this project, so if you notice something wrong, please submit an issue. 
-
+````
 * master - "stable" (as much as I can I suppose)
 * beta - "test bed" for changes to merge into master
 * vbox-beta - branch for beta vbox implementation
-
+````
 The beta branch is mainly for development purposes, and should be considered "unstable."
 
 When you "checkout" a new branch, the files in the source folder of RetroRig literally change instantly (or near instantly). It is a good idea to quit any work in progress, or text editors beforehand, but **some** will let you reload the contents just fine. As far as contributing goes, you can always submit a pull request on the GitHub page or learn more about contributing from GitHub themselves [here](https://help.github.com/articles/fork-a-repo). A cheat sheet can be found at this [PDF link](https://github.com/github/training-materials/blob/master/downloads/github-git-cheat-sheet.pdf?raw=true). 
