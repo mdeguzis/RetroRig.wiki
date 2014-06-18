@@ -21,7 +21,7 @@
 
 *** 
 ### Gamepad Help
-* [QtSixA](http://qtsixa.sourceforge.net/manual.pdf)
+* [QtSixA Manual](http://qtsixa.sourceforge.net/manual.pdf)
 * [PS3 Controller USB/Bluetooth](https://code.google.com/p/diyps3controller/)
 * [Xbox 360 Controller Help](https://github.com/petrockblog/RetroPie-Setup/wiki/Setting-up-the-XBox360-controller)
 
