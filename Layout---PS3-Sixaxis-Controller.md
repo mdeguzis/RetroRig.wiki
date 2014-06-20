@@ -140,17 +140,17 @@ Quick Load State (Right-Thumstick click)
 ##### Mednafen (TurboGraphx 16)
 **Note:** This layout uses the "[PC Engine Duo Controller](http://www.libregeek.org/wp-content/uploads/2014/06/turbographx16-PC-Engine-Duo.jpg)"
 ````
-Primary Control: Joystick
-Mode Select (Dpad Up)
+Primary Control: Dpad
+Mode Select (Joystick-Left Up)
 Run (Start)
 Select (Select)
-I (B)
-II (A)
-III (X)
-IV (LB)
-V (Y)
-VI (RB)
-Exit emulator (Guide)  
+I (○ Circle )
+II (× Cross )
+III (□ Square)
+IV (L1)
+V (△ Triangle )
+VI (R1)
+Exit emulator (PS Button)  
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
 ````
