@@ -164,29 +164,23 @@ Also, when asked on ROM startup to perform a "left/right", they are asking for t
 ````
 Primary Control: Joystick
 UI Navigation: Joystick
-P1-P4 Start (Start)
-P1-P4 Select (Select)
-P1-P4 Button 1 (A)
-P1-P4 Button 2 (B)
-P1-P4 Button 3 (X)
-P1-P4 Button 4 (Y)
-P1-P4 Exit (Guide)
-UI Cancel (Guide)
-UI Select (A)
-UI Page UP (LB)
-UI Page Down (RB)
+P1-P2 Start (Start)
+P1-P2 Select (Select)
+P1-P2 Button 1 (× Cross)
+P1-P2 Button 2 (○ Circle)
+P1-P2 Button 3 (□ Square)
+P1-P2 Button 4 (△ Triangle)
+P1-P2 Exit (Guide)
+UI Cancel (PS Button)
+UI Select (× Cross)
+UI Page UP (L1)
+UI Page Down (R1)
 1 Player Start (Start)
 2 Player Start (Start) 
-3 Player Start (Start)
-4 Player start (Start)
-P1 Coin Insert (RB)
-P2 Coin Insert (RB)
-P3 Coin Insert (RB)
-P4 Coin Insert (RB)
 Volume Up: Right joystick up
 Volume Up: Right joystick down
-Quick Save State (Left-Thumbstick click), requires slot number 0-9!
-Quick Load State (Right-Thumstick click), requires slot number 0-9!
+Save State (Left-Thumbstick click), requires slot number 0-9!
+Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 ***
 
