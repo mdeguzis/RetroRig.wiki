@@ -57,11 +57,11 @@ Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ##### Mednafen (GBC)
 ````
 Primary Control: Dpad
-A (B)
-B (A)
+A (× cross)
+B (○ circle)
 Start (Start)
 Select (Select)
-Exit emulator (Guide)
+Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
@@ -70,13 +70,13 @@ Quick Load State (Right-Thumstick click)
 ##### Mednafen (SNES)
 ````
 Primary Control: Joystick
-A (B)
-B (A)
-X (Y)
-Y (X)
+A (○ circle)
+B (× cross)
+X (□ square)
+Y (△ triangle)
 Start (Start)
 Select (Select)
-Exit emulator (Guide)
+Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
@@ -85,11 +85,11 @@ Quick Load State (Right-Thumstick click)
 ##### Mednafen (NES)
 ````
 Primary Control: Joystick
-A (B)
-B (A)
+A (○ circle)
+B (× cross)
 Start (Start)
 Select (Select)
-Exit emulator (Guide)
+Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
