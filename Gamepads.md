@@ -14,7 +14,7 @@ This page serves as a configuration guide for the different supported controller
 ### Controllers supported by default
 
 * [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-Xbox-360-controller)
-* [Playstation DualShock 3 Controller](https://github.com/ProfessorKaos64/wiki/Setting-up-the-PS3-controller)
+* [Playstation DualShock 3 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-PS3-controller)
 
 <a name="unsupported"></a>
 ***
@@ -27,3 +27,4 @@ The list below is a rough overview of unsupported controllers that have been ask
 ***
 ### Gamepad Button Mappings/Layouts
 * [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout---Xbox-360-Controller)
+* [Playstation 3 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout---PS3-Sixaxis-Controller)
