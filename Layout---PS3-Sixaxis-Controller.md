@@ -19,16 +19,15 @@
 ##### MAME
 
 A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9.
-
 ````
 Primary Control: Joystick
 UI Navigation: Joystick
-P1-P4 Button 1 (A)
-P1-P4 Button 2 (B)
-P1-P4 Button 3 (X)
-P1-P4 Button 4 (Y)
-P1-P4 Button 5 (LB)
-P1-P4 Button 6 (RB)
+P1-P4 Button 1 (× cross)
+P1-P4 Button 2 (○ circle)
+P1-P4 Button 3 (× cross)
+P1-P4 Button 4 (△ triangle)
+P1-P4 Button 5 (L1)
+P1-P4 Button 6 (R1)
 P1-P4 Start (Start)
 P1-P4 Select (Select)
 Start (Start)
@@ -42,10 +41,10 @@ UI Page Down (RB)
 2 Player Start (Start)
 3 Player Start (Start)
 4 Player start (Start)
-P1 Coin Insert (RB)
-P2 Coin Insert (RB)
-P3 Coin Insert (RB)
-P4 Coin Insert (RB)
+P1 Coin Insert (R1)
+P2 Coin Insert (R1)
+P3 Coin Insert (R1)
+P4 Coin Insert (R1)
 Volume Up: Right joystick up
 Volume Up: Right joystick down
 Quick Save State (Left-Thumbstick click), requires slot number 0-9!
@@ -248,26 +247,26 @@ Due to the dpad and triggers being mapped as buttons, the entire XML keyboard ma
 ##### General
 ````
 Primary Control: Dpad
-Back (B)
-Context Menu (X)
-Full Screen, Menu on home screen (Y)
-Scroll Up (LB)
-Scroll Down (RB)
+Back (○ circle)
+Context Menu (□ square)
+Full Screen, Menu on home screen (△ triangle)
+Scroll Up (L1)
+Scroll Down (R1)
 ````
 ##### Media
 ````
 Volume Up (Right joystick up)
 Volume Down (Right joystick down)
-Pause (A)
-Stop (B)
-Fullscreen (X)
-Skip next (Y)
-Codec Info (LB)
-Show Time (RB)
-Info (Back)
-OSD (start)
-Fast forward (RT)
-Rewind (LT)
+Pause (× cross)
+Stop (○ circle)
+Fullscreen (□ square)
+Skip next (△ triangle)
+Codec Info (L1)
+Show Time (R1)
+Info (Select)
+OSD (Start)
+Fast forward (R2)
+Rewind (L2)
 BigStepForward (dpad up)
 BigStepBack (dpad down)
 StepBack (dpad left)
