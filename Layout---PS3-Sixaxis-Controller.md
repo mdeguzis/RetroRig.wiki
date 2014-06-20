@@ -69,7 +69,7 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### Mednafen (SNES)
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 A (○ circle)
 B (× cross)
 X (□ square)
@@ -84,7 +84,7 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### Mednafen (NES)
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 A (○ circle)
 B (× cross)
 Start (Start)
@@ -97,13 +97,13 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### Mednafen (Sega Master System)
 ````
-Primary Control: Joystick
-A (B)
-B (X)
-C (A)
+Primary Control: Dpad
+A (○ circle)
+B (□ square)
+C (× cross)
 Start (Start)
 Select (Select)
-Exit emulator (Guide)
+Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
@@ -112,11 +112,13 @@ Quick Load State (Right-Thumstick click)
 ##### Mednafen (GBA)
 ````
 Primary Control: Joystick  
-A (B)  
-B (A)  
+A (○ circle)
+B (× cross)
+Shoulder L (L1)
+Shoulder R (R1)
 Start (Start)  
 Select (Select)  
-Exit emulator (Guide)  
+Exit emulator (PS Button)  
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
 ````
@@ -125,11 +127,11 @@ Quick Load State (Right-Thumstick click)
 ##### Mednafen (Sega Game Gear)
 ````
 Primary Control: Joystick
-Button 1 (A)  
+Button 1 (× cross)
+Button 2 (○ circle)
 Button 2 (B)  
-Start (Start)  
-Select (Select)  
-Exit emulator (Guide)  
+Start (Start)   
+Exit emulator (PS Button)  
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
 ````
