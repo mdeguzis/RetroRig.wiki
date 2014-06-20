@@ -197,15 +197,15 @@ Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 Primary Control: Joystick
 Dpad enabled
-A (A)
-B (X)
+A (× cross)
+B (□ square)
 C Buttons (Right Joystick)
-L (LB)
-R (RB)
-Z Trigger (RT)
+L (L2)
+R (R2)
+Z Trigger (R1)
 Start (Start)
 Select (Select)
-Exit emulator (Guide)
+Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
