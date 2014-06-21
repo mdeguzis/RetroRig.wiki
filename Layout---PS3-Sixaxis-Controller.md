@@ -227,15 +227,14 @@ Quick Load State (Right-Thumstick click)
 <a name="stella"></a>
 ***
 ##### Stella
-
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 Paddle Game Control: Joystick left/right
-Fire (A)
-Booster top trigger (B)
+Fire (× cross)
+Booster top trigger (○ circle)
 Select (Start)
 Reset (Select)
-Exit emulator (Guide)
+Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
