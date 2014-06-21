@@ -1,7 +1,15 @@
 ### Table of contents
+* [Why do I lose control of XBMC if my PS3 controller turns off?](#ps3xbmc)
 * [Why does ROM Collection Browser freeze/stall when importing?](#rcbfreeze)
 * [Why can't I launch a Sega Genesis game?](#sega-launch)
 * [(VirtualBox) Help! I ran out of space for ROMs!](#vboxroms)
+http://trac.xbmc.org/ticket/14956
+
+<a name="ps3xbmc"></a>
+***
+### Why do I lose control of XBMC if my PS3 controller turns off?
+
+This currently only applies to users of the beta branch. There is a bug in XBMC with controller hotplugging. Since the Xbox 360 wireless hub keeps the sync alive with its USB hub, there is no issue there. However, PS3 controllers will go to "sleep" and lose control of XBMC. This is a known [bug](Why do I lose control of XBMC if my PS3 controller turns off?) with XBMC at the moment, as of 20140621)
 
 <a name="rcbfreeze"></a>
 ***
