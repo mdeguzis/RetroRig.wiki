@@ -12,7 +12,6 @@
 
 * Auto-install software, emulator configs, and required components
 * Many supported consoles (Please see the wiki under [installation](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation))
-* 4-player wireless xboxdrv userland module inserted as init script
 * Preset Controller mappings for supported gamepads
 * Save state, load state, exit emulators with gamepad
 * A cobbled together "first run" state of RCB with a blank games database and pre-set configs
