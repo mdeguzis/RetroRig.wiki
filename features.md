@@ -57,8 +57,8 @@ Goals for 0.8.0 release
 
 * (done) Uninstall option
 * (done) Establish beta branch
-* Add PS3 Controller support (wired)
-* Provide method to add "additional emulators" over what I provide. Checklist?
+* Add PS3 Controller support (wireless and wired)
+* Provide method to add "additional emulators" over what I provide. Checklist? (**moving to release 0.8.2**)
 * Add additional emulator support  
 	(done) GBC  
 	(done) GBA   
@@ -67,8 +67,8 @@ Goals for 0.8.0 release
 	(done) Neo-Geo CDZ  
 	(done) Sega Game Gear  
         (done) PSP  
-* Verify audio and framerate work with test PC
-* Add Artwork for MAME titles (depends on file size)
+* (done) Verify audio and framerate work with test PC
+* Add Artwork for MAME titles (likely github or torrent file for download) 
 * Investigate requested enhancements on issues page
 * Investigate any pull requests
 * Investigate adding RetroRig installer into XBMC to avoid exiting and launching
