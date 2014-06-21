@@ -206,20 +206,20 @@ Quick Load State (Right-Thumstick click)
 <a name="ppsspp"></a>
 ***
 ##### PPSSPP
-
+× cross, ○ circle, △ triangle , □ square,
 ````
 Primary Control: Joystick
 Dpad enabled
-Triangle (Y)
-Square (X)
-X (A)
-Circle (B)
-L (LB)
-R (RB)
-Fullscreen toggle (LT)
+△ triangle (△ triangle)
+□ square (□ square)
+× cross (× cross)
+○ circle (○ circle)
+L (L1)
+R (RR)
+Fullscreen toggle (R2)
 Start (Start)
 Select (Select)
-Exit emulator (Guide)
+Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
