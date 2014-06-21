@@ -14,7 +14,7 @@ This page serves as a configuration guide for the different supported controller
 ### Controllers supported by default
 
 * [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-Xbox-360-controller)
-* [Playstation DualShock 3 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-PS3-controller)
+* [Playstation DualShock 3 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Setting-up-the-PS3-controller) (beta only!)
 
 <a name="unsupported"></a>
 ***
