@@ -15,7 +15,7 @@ This section will contain guidelines for contributing code/corrections, as well 
 <a name="irc"></a>
 ***
 ### IRC Channel
-Many times, the easiest way to ask a simple question or collaborate is to join the #retrorig-dev IRC channel on freenode.net. Instructions for joining IRC channels and such can be found [here](http://www.irchelp.org/irchelp/new2irc.html). Please ask any questions via the contact page on www.libregeek.org
+Many times, the easiest way to ask a simple question or collaborate is to join the **#retrorig-dev** IRC channel on freenode.net. Instructions for joining IRC channels and such can be found [here](http://www.irchelp.org/irchelp/new2irc.html). Please ask any questions via the contact page on www.libregeek.org
 
 Basically, once you have an IRC client installed (you should register your nick, but its not required for this channel), simple type /join #retrorig-dev under the freenode.net channel. Typically, you can edit which networks auto-join (such as freenode) in your IRC client.
 
