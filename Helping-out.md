@@ -12,7 +12,7 @@
 ### Intro
 This section will contain guidelines for contributing code/corrections, as well as how you can help out. For now, please keep an eye on "help wanted" tags in the Issues section of the project, as well as any pull requests that are withstanding.
 
-<a name="intro"></a>
+<a name="irc"></a>
 ***
 ### IRC Channel
 Many times, the easiest way to ask a simple question or collaborate is to join the #retrorig-dev IRC channel on freenode.net. Instructions for joining IRC channels and such can be found [here](http://www.irchelp.org/irchelp/new2irc.html). Please ask any questions via the contact page on www.libregeek.org
