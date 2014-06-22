@@ -1,5 +1,6 @@
 ### Table of Contents
 * [Intro](#intro)
+* [IRC Channel](#irc)
 * [Wiki documentation](#wiki)
 * [Gamepad testing](#gamepad)
 * [Adding Emulators](#emulators)
@@ -12,6 +13,13 @@
 This section will contain guidelines for contributing code/corrections, as well as how you can help out. For now, please keep an eye on "help wanted" tags in the Issues section of the project, as well as any pull requests that are withstanding.
 
 <a name="intro"></a>
+***
+### IRC Channel
+Many times, the easiest way to ask a simple question or collaborate is to join the #retrorig-dev IRC channel on freenode.net. Instructions for joining IRC channels and such can be found [here](http://www.irchelp.org/irchelp/new2irc.html). Please ask any questions via the contact page on www.libregeek.org
+
+Basically, once you have an IRC client installed (you should register your nick, but its not required for this channel), simple type /join #retrorig-dev under the freenode.net channel. Typically, you can edit which networks auto-join (such as freenode) in your IRC client.
+
+<a name="wiki"></a>
 ***
 ### Wiki documentation
 If you are interested in writing documentation, just submit a contact inquiry (top right) on www.libregeek.org. I will get the email and respond as soon as I have time.  I know not many folks like writing documentation, but come on...it can be funnnnnnnnnn! heh
