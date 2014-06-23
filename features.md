@@ -42,7 +42,7 @@ This section notes some features I would like to implement. No "release date" wi
 * Confirm support under patched XBMC for other controllers
 * Add notice/option to download and place MAME artwork from EmuMovies service.
 * Export/Import Config files for backup purposes 
-    *(replaced by appending old folder configs with .old)
+** (replaced by appending old folder configs with .old)
 * Now that XBMC will get the SteamOS treatment, add 
 * Module to hook into SteamOS for ultimate awesome-sauce
 * Provide video driver switcher for emulators
