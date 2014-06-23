@@ -34,17 +34,21 @@
 <a name="current"></a>
 ***
 ### Upcoming Planned Features
-This section notes some features I would like to implement. No "release date" will be given.
+This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
-* (**new**) Add notice/option to download and place MAME artwork from EmuMovies service.
+* Automatically setup ROM folders with samba/guest access
+* Gather more minions and awesome people :)
+* Add Steam launcher to RetorRig's XBMC shortcuts list
+* Confirm support under patched XBMC for other controllers
+* Add notice/option to download and place MAME artwork from EmuMovies service.
 * Export/Import Config files for backup purposes (replaced by appending old folder configs with .old)
 * Now that XBMC will get the SteamOS treatment, add 
 * Module to hook into SteamOS for ultimate awesome-sauce
-* Provide "Uninstall option" (saving configs before hand, restoring after)
 * Provide video driver switcher for emulators
 * Repackage Ubuntu 14.04 LTS into a new distribution???
 * Install option to send error logs to git?
 * Install option to copy down documentation for tools and emulators?
+* Allow control of RetroRig script in XBMC with gamepad? Possible?
 
 <a name="nextup"></a>
 ***
@@ -57,8 +61,9 @@ Goals for 0.8.0 release
 
 * (done) Uninstall option
 * (done) Establish beta branch
-* Add PS3 Controller support (wireless and wired)
-* Provide method to add "additional emulators" over what I provide. Checklist? (**moving to release 0.8.2**)
+* (done) Maintain patched version of XBMC with hotplugging gamepad support (thanks JC!)
+* Add PS3 Controller support (wireless and wired, nearing completion)
+* Provide method to add "additional emulators" over what I provide. Checklist? (**pushed to release 0.8.2**)
 * Add additional emulator support  
 	(done) GBC  
 	(done) GBA   
@@ -68,10 +73,9 @@ Goals for 0.8.0 release
 	(done) Sega Game Gear  
         (done) PSP  
 * (done) Verify audio and framerate work with test PC
-* Add Artwork for MAME titles (likely github or torrent file for download) 
+* Add Artwork for MAME titles (likely github or torrent file for download) (**pushed to release 0.8.2**)
 * Investigate requested enhancements on issues page
 * Investigate any pull requests
-* Investigate adding RetroRig installer into XBMC to avoid exiting and launching
 
 <a name="requests"></a>
 ***
