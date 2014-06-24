@@ -29,7 +29,7 @@
 * Enable SSH support with custom port selection
 * BIOS loader for emulators that require it
 * BIOS checker for existing emulators
-* Enable XBMC session to boot directly to XBMC without Unity (quicker load times)
+* Enable XBMC session to boot directly to XBMC without Unity (beta, unstable)
 
 <a name="current"></a>
 ***
