@@ -66,7 +66,7 @@ Goals for 0.8.0 release
 * (done) Establish beta branch
 * (done) Maintain patched version of XBMC with hotplugging gamepad support  
   (thanks JC!)
-* Add PS3 Controller support (wireless and wired, nearing completion)
+* Add PS3 Controller support (wireless done, wired being confirmed)
 * Provide method to add "additional emulators" over what I provide. Checklist?  
   (**pushed to release 0.8.2**)
 * Add additional emulator support  
