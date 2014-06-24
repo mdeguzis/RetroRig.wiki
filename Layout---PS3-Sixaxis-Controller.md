@@ -18,19 +18,21 @@
 ***
 ##### MAME
 
-A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9.
+A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PSE P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls
 ````
 Primary Control: Joystick
 UI Navigation: Joystick
-P1-P4 Button 1 (× cross)
-P1-P4 Button 2 (○ circle)
-P1-P4 Button 3 (× cross)
-P1-P4 Button 4 (△ triangle)
-P1-P4 Button 5 (L1)
-P1-P4 Button 6 (R1)
-P1-P4 Start (Start)
-P1-P4 Select (Select)
-Start (Start)
+Config Menu, in game (R2)
+Pause Game (L2)
+P1 Button 1 (× cross)
+P1 Button 2 (○ circle)
+P1 Button 3 (× cross)
+P1 Button 4 (△ triangle)
+P1 Button 5 (L1)
+P1 Button 6 (R1)
+P1 Start (Start)
+P1 Select (Select)
+Pause (Start)
 Select (Select)
 Exit (Guide)
 UI Cancel (Guide)
