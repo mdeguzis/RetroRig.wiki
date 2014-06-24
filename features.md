@@ -36,7 +36,7 @@
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
-* Move retrorig's XBMC implementation to it's own dotfile, such as .retrorig, instead of changing .xbmc
+* Move retrorig's XBMC implementation to it's own dotfile, such as .retrorig, instead of changing .xbmc (#31)
 * Import/Export configurations manually for emulators and such (in progress)
 * Keyboard support if folks want it? Intended for gamepads, but why not? Would need demand
 * Automatically setup ROM folders with samba/guest access
