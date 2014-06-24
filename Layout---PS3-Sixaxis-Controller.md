@@ -18,7 +18,7 @@
 ***
 ##### MAME
 
-A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PSE P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls
+A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls
 ````
 Primary Control: Joystick
 UI Navigation: Joystick
@@ -159,19 +159,18 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### MESS (Neo Geo CDZ)
 
-A note on player "start" buttons. There has to be some kind of limitation somewhere with a gamepad. If you're solo gaming, start will work fine, but other players have to chime in with 2,3, or 4 on the keyboard. MAME controls are very extensive, so key entry had to be cut somewhere. 
+A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls.
 
-Also, when asked on ROM startup to perform a "left/right", they are asking for the interface left/right, which is dpad right/left, not the joystick.
 ````
 Primary Control: Joystick
 UI Navigation: Joystick
-P1-P2 Start (Start)
-P1-P2 Select (Select)
-P1-P2 Button 1 (× Cross)
-P1-P2 Button 2 (○ Circle)
-P1-P2 Button 3 (□ Square)
-P1-P2 Button 4 (△ Triangle)
-P1-P2 Exit (Guide)
+P1 Start (Start)
+P1 Select (Select)
+P1 Button 1 (× Cross)
+P1 Button 2 (○ Circle)
+P1 Button 3 (□ Square)
+P1 Button 4 (△ Triangle)
+P1 Exit (Guide)
 UI Cancel (PS Button)
 UI Select (× Cross)
 UI Page UP (L1)
