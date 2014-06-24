@@ -18,7 +18,7 @@
 ***
 ##### MAME
 
-A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls
+A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
 ````
 Primary Control: Joystick
 UI Navigation: Joystick
@@ -159,11 +159,12 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### MESS (Neo Geo CDZ)
 
-A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls.
+A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
 
 ````
 Primary Control: Joystick
-UI Navigation: Joystick
+Config Menu, in game (R2)
+Pause Game (L2)
 P1 Start (Start)
 P1 Select (Select)
 P1 Button 1 (× Cross)
@@ -171,6 +172,7 @@ P1 Button 2 (○ Circle)
 P1 Button 3 (□ Square)
 P1 Button 4 (△ Triangle)
 P1 Exit (Guide)
+UI Navigation: Joystick
 UI Cancel (PS Button)
 UI Select (× Cross)
 UI Page UP (L1)
