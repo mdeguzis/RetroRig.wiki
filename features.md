@@ -36,6 +36,8 @@
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
+* Import/Export configurations manually for emulators and such (in progress)
+* Keyboard support if folks want it? Intended for gamepads, but why not? Would need demand
 * Automatically setup ROM folders with samba/guest access
 * Gather more minions and awesome people :)
 * Add Steam launcher to RetorRig's XBMC shortcuts list
@@ -43,8 +45,7 @@ This section notes some features I would like to implement. No "release date" wi
 * Add notice/option to download and place MAME artwork from EmuMovies service.
 * Export/Import Config files for backup purposes  
   (replaced by appending old folder configs with .old)
-* Now that XBMC will get the SteamOS treatment, add 
-* Module to hook into SteamOS for ultimate awesome-sauce
+* Now that XBMC will get the SteamOS treatment, add module to hook into SteamOS for ultimate awesome-sauce
 * Provide video driver switcher for emulators
 * Repackage Ubuntu 14.04 LTS into a new distribution???
 * Install option to send error logs to git?
