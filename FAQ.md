@@ -30,7 +30,7 @@ The xbmc log shows that what is essentially "stalling" the import, is the offlin
 18:08:21 T:140051900004096  NOTICE: RCB_WARNING: game Calipso was found in parsed results but not in your rom collection.
 18:08:21 T:140051900004096  NOTICE: RCB_INFO: searching for Key: calorie
 18:08:21 T:140051900004096  NOTICE: RCB_WARNING: game Calorie Kun vs Moguranian was found in parsed results but not in your rom collection.
-
+````
 If this happens to you, try importing games other than MAME. If it is MAME, just sit tight, and it will come back to life in about 5-7 minutes. I am [working on fix](https://code.google.com/p/romcollectionbrowser/issues/detail?can=4&start=0&num=100&q=&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary%20Modified&groupby=&sort=&id=175) for this with the RCB dev.
 
 <a name="xbmc"></a>
