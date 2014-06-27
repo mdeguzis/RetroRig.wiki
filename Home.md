@@ -9,7 +9,7 @@
 ### Intro  
 Here you can find information on the RetroRig projects, as well as tips and tricks on getting RetroRig to work on your Ubuntu installation. Some sections may be incomplete, so please be patient. If folks are interested in contributing, please let me know!
 
-Many times, the easiest way to ask a simple question or collaborate is to join the #retrorig-dev IRC channel on irc.freenode. You can also ask any general questions via the contact page on www.libregeek.org
+Many times, the easiest way to ask a simple question or collaborate is to join the `#retrorig-dev` IRC channel on irc.freenode. You can also ask any general questions via the contact page on www.libregeek.org
 
 <a name="main"></a>
 ***
