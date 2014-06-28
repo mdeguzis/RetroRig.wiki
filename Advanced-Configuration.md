@@ -177,6 +177,15 @@ Alternative emulators: Unknown
 Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
 
 ***
+#### Sega Genesis
+
+Suggested emulator: Mednafen  
+Alternative emulators: Unknown  
+
+**Tips and Tricks:**  
+Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
+
+***
 #### TurboGraphx 16
 
 Suggested emulator: Mednafen  
