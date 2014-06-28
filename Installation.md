@@ -20,6 +20,7 @@ The console listing below is included the default installation set of RetroRig. 
 * Nintendo Entertainment System
 * Nintendo 64
 * Sega Master System
+* Sega Genesis
 * Sony Playstation Portable (PSP)
 * Super Nintendo Entertainment System
 * TurboGrafx 16 PC-Engine
