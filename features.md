@@ -41,7 +41,6 @@ This section notes some features I would like to implement. No "release date" wi
 * Keyboard support if folks want it? Intended for gamepads, but why not? Would need demand
 * Automatically setup ROM folders with samba/guest access
 * Gather more minions and awesome people :)
-* Add Steam launcher to RetorRig's XBMC shortcuts list
 * Confirm support under patched XBMC for other controllers
 * Add notice/option to download and place MAME artwork from EmuMovies service.
 * Export/Import Config files for backup purposes  
@@ -62,6 +61,8 @@ Goals for release **0.8.0**
 
 Goals for 0.8.0 release
 
+* (done) Add Steam launcher to RetorRig's home screen 
+  (You must configure Steam to launch in Big Picture Mode outside of RetroRig).
 * (done) Uninstall option
 * (done) Establish beta branch
 * (done) Maintain patched version of XBMC with hotplugging gamepad support  
