@@ -26,7 +26,7 @@ RetroRig makes use of two files to enable controller support
 
 ##### The /etc/default/xboxdrv file*   
 This file dictates the number of controllers and attaches them to the xboxdrv service in sequence. Up to four controllers are supported.
-````
+```
 # How many Controllers? (support up to 4 Controllers)
 CONTROLLER_NUM=4
 
@@ -42,10 +42,10 @@ case $CONTROLLER_NUM in
     *) CONTROLLER="incorrect amount of controller specified"
     ;;
 esac
-````
+```
 
 ##### The xboxdrv service
-````
+```
 #! /bin/bash
 ### BEGIN INIT INFO
 # Provides:          xbox-controller
@@ -140,4 +140,4 @@ case "$1" in
     exit 3
     ;;
 esac
-````
+```
