@@ -49,9 +49,20 @@ For all affected files and backend configurations, the code is commented in that
 * /etc/default/xboxdrv
 * /etc/init.d/xboxdrv
 * /etc/init.d/rescan
-* /usr/bin/PPSSPPSDL
 
-For all other files, please refer to the code or contact the developers.
+##### The startXBMC.sh program script
+The RetroRig.desktop link effectively launches the `/usr/share/applications/startXBMC.sh` script. Within this script is a few custom lines to call XBMC for RetroRig using the patched xbmc-bin we use for this project.
+
+###### Rescan service
+The rescan service sits underneath RetroRig and monitors for gamepad/controller disconnects. If it detects a disconnect, it restarts the `gp_autodetect_xbmc.sh` helper script. The helper scripts duty is to inform XBMC of controller changes, tripping custom code within XBMC to restart the controller (effectively adding "hotplugging" support). This service is always on.
+
+This is comprised of:
+* startXBMC.sh: `/usr/share/applications/startXBMC.sh`
+* gp_autodetect_xbmc.sh: `/usr/share/applications/gp_autodetecct_xbmc.sh`
+* rescan (service): `/etc/init.d/rescan`
+
+##### xboxdrv
+Please see the [xboxdrv](https://github.com/ProfessorKaos64/RetroRig/wiki/xboxdrv) wiki entry.
 
 <a name="lang"></a>
 ***
