@@ -36,6 +36,7 @@
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
+* Update Rom Collection Browser with Staging/Master (if ready) skin changes for Maximinimalism
 * Add Steam launcher to RetorRig's home screen (Steam doesn't like my gamepad configs, needs testing)
 * Move retrorig's XBMC implementation to it's own dotfile, such as .retrorig, instead of changing .xbmc (#31)
 * Import/Export configurations manually for emulators and such (in progress)
