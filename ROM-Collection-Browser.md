@@ -1,12 +1,23 @@
 ### Table of Contents
 * [About ROM Collection Browser](#about)
-* [Formats](#formats)
 * [Using Rom Collection Browser](#using)
+* [Formats](#formats)
 
 <a name="about"></a>
 ***
 ###  About ROM Collection Browser
 With this XBMC addon you can browse and launch emulator roms and standalone games (Windows, Linux, Mac and Xbox). It will scrape game info and artwork from various online sources or imports local available game descriptions, images and videos. RCB can also parse simple text and xml files with additional game information like genre, publisher, developer, release year, etc. 
+
+<a name="about"></a>
+***
+###  Using ROM Collection Browser
+
+Using RCB is quite easy. Refer to the [gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) section for the layout of the controller you are using. Most of it is self explanatory, but here are some hints:
+
+**The Context Menu**  
+The context button (X on the 360 controller or □ square on PS3) will bring up a list of things you can do with RCB. From here you can import games or scrape the game systems for artwork, as well as define favorite games you can easily launch from the fly-in search menu (by pressing left) There are other advanced settings here, which are best left to the developer page below.
+
+For all other information, please see the [RCB Google Code](https://code.google.com/p/romcollectionbrowser/) page.
 
 <name="formats"></a>
 ***
