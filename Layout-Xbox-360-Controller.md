@@ -4,6 +4,7 @@
 * [Mednafen (GBC)](#medgbc)
 * [Mednafen (SNES)](#medsnes)
 * [Mednafen (NES)](#mednes)
+* [Mednafen (Sega Genesis)](#medgen)
 * [Mednafen (Sega Master System)](#medsms)
 * [Mednafen (GBA)](#medgba)
 * [Mednafen (Sega Game Gear)](#medgg)
@@ -58,7 +59,7 @@ Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ***
 ##### Mednafen (GBC)
 ````
-Primary Control: Dpad
+Primary Control: Joystick
 A (B)
 B (A)
 Start (Start)
@@ -95,16 +96,31 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
+<a name="medgen"></a>
+***
+##### Mednafen (Sega Genesis)
+````
+Primary Control: Joystick
+A (A)
+B (A)
+C (B)
+X (LT)
+Y (Y)
+Z (RT)
+Start (Start)
+Select (Select)
+Exit emulator (Guide)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
 <a name="medsms"></a>
 ***
 ##### Mednafen (Sega Master System)
 ````
 Primary Control: Joystick
-A (B)
-B (X)
-C (A)
-Start (Start)
-Select (Select)
+1/Start/Fire (A)
+2 (B)
+Pause (Start)
 Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
