@@ -204,4 +204,4 @@ Suggested emulator: Mednafen
 Alternative emulators: Unknown  
 
 **Tips and Tricks:**  
-Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wiki entry for more.
+Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
