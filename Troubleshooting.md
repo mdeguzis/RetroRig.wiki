@@ -10,8 +10,10 @@ http://trac.xbmc.org/ticket/14956
 <a name="artwork"></a>
 ***
 ### Why is the artwork missing for console X?
+**MAME**  
 For MAME games, the artwork files are way too huge. At some point I **may** place the artwork archive into a torrent file, but I am not sure about the legality of such a thing. 
 
+**Game Boy Advance**
 For GBA games, the images pulled down from the online scrapers seem to be corrupted. You can manually replace the photo in the `Arwork/GBA` folder, but the easiest workaround for now, is use the "giantbomb.com" scraper when importing your GBA games. To do this, hit the switch to "Change scrapers for this run" when importing **GBA games** (you don't need to do this for all games, and it may mess other games up). Change Scraper 1 to "giantbomb.com." This is a known issue and submitted to the RCB dev under [Issue 176](https://code.google.com/p/romcollectionbrowser/issues/detail?can=2&start=0&num=100&q=&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary%20Modified&groupby=&sort=&id=176) 
 
 <a name="ps3xbmc"></a>
