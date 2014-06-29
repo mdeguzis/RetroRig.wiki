@@ -13,7 +13,6 @@ With this XBMC addon you can browse and launch emulator roms and standalone game
 ### Formats
 RCB accepts many formats for emulators, as well as many launch flags and options. Below is how RetroRig currently has these setup:
 
-***
 #### Atari 2600
 Emulator in use: Stella  
 Emulator parameters: %ROM%    
