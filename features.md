@@ -66,7 +66,7 @@ Goals for 0.8.0 release
 * (done) Establish beta branch
 * (done) Maintain patched version of XBMC with hotplugging gamepad support  
   (thanks JC!)
-* Add PS3 Controller support (wireless done, wired being confirmed)
+* (done) Add PS3 Controller support (bluetooth)
 * Provide method to add "additional emulators" over what I provide. Checklist?  
   (**pushed to release 0.8.2**)
 * Add additional emulator support  
@@ -77,11 +77,12 @@ Goals for 0.8.0 release
 	(done) Neo-Geo CDZ  
 	(done) Sega Game Gear  
         (done) PSP  
+        (done) Sega Genesis
 * (done) Verify audio and framerate work with test PC
 * Add Artwork for MAME titles (likely github or torrent file for download)  
   (**pushed to release 0.8.2**)
-* Investigate requested enhancements on issues page
-* Investigate any pull requests
+* (done) Investigate requested enhancements on issues page
+* (done) Investigate any pull requests
 
 <a name="requests"></a>
 ***
