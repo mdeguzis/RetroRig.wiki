@@ -48,8 +48,10 @@ For all affected files and backend configurations, the code is commented in that
 ##### System Files
 * /etc/default/xboxdrv
 * /etc/init.d/xboxdrv
+* /etc/init.d/rescan
 * /usr/bin/PPSSPPSDL
-* /etc/xdg/autostart/xbmc.desktop
+
+For all other files, please refer to the code or contact the developers.
 
 <a name="lang"></a>
 ***
