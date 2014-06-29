@@ -104,7 +104,7 @@ Alternative emulators: Unknown
 Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
 
 ***
-#### Gameboy Advance
+#### Game boy Advance
 
 Suggested emulator: Mednafen  
 Alternative emulators: Unknown  
