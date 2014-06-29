@@ -112,7 +112,7 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### Mednafen (GBA)
 ````
-Primary Control: Joystick  
+Primary Control: Dpad  
 A (○ circle)
 B (× cross)
 Shoulder L (L1)
@@ -127,7 +127,7 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### Mednafen (Sega Game Gear)
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 Button 1 (× cross)
 Button 2 (○ circle)
 Button 2 (B)  
@@ -142,7 +142,7 @@ Quick Load State (Right-Thumstick click)
 **Note:** This layout uses the "[PC Engine Duo Controller](http://www.libregeek.org/wp-content/uploads/2014/06/turbographx16-PC-Engine-Duo.jpg)"
 ````
 Primary Control: Joystick
-Mode Select (Dpad Up)
+Mode Select (L2)
 Run (Start)
 Select (Select)
 I (○ Circle )
@@ -189,7 +189,6 @@ Load State (Right-Thumstick click), requires slot number 0-9!
 <a name="mupen64plus"></a>
 ***
 ##### Mupen64Plus
-
 ````
 Primary Control: Joystick
 Dpad enabled
@@ -198,7 +197,7 @@ B (□ square)
 C Buttons (Right Joystick)
 L (L2)
 R (R2)
-Z Trigger (R1)
+Z Trigger (R2)
 Start (Start)
 Select (Select)
 Exit emulator (PS Button)
