@@ -8,8 +8,11 @@
 ***
 ### Current feature set
 
-##### Main options
+##### Main features
 
+* Hotplugging support in XBMC for support controllers
+* Patched XBMC version with improved logging when running RetroRig
+* Additional logging
 * Auto-install software, emulator configs, and required components
 * Many supported consoles (Please see the wiki under [installation](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation))
 * Preset Controller mappings for supported gamepads
@@ -59,32 +62,12 @@ This section notes some features I would like to implement. No "release date" wi
 ***
 ### Next Release Goals
 
-The current release is: **0.7.9**  
-Goals for release **0.8.0**
+The current release is: **0.8.0**  
+Goals for release **0.8.2**
 
 Goals for 0.8.0 release
 
-* (done) Uninstall option
-* (done) Establish beta branch
-* (done) Maintain patched version of XBMC with hotplugging gamepad support  
-  (thanks JC!)
-* (done) Add PS3 Controller support (bluetooth)
-* Provide method to add "additional emulators" over what I provide. Checklist?  
-  (**pushed to release 0.8.2**)
-* Add additional emulator support  
-	(done) GBC  
-	(done) GBA   
-	(done) GBC  
-	(done) TurboGraphx 16  
-	(done) Neo-Geo CDZ  
-	(done) Sega Game Gear  
-        (done) PSP  
-        (done) Sega Genesis
-* (done) Verify audio and framerate work with test PC
-* Add Artwork for MAME titles (likely github or torrent file for download)  
-  (**pushed to release 0.8.2**)
-* (done) Investigate requested enhancements on issues page
-* (done) Investigate any pull requests
+* Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
 
 <a name="requests"></a>
 ***
