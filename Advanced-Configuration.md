@@ -2,6 +2,7 @@
 * [Intro](#intro)
 * [Individual Components](#components)
 * [Backend Configurations](#backend)
+* [Language support for local folders](#lang)
 * [Controller configurations](#controllers)
 * [Suggested Emulators](#emus)
 
@@ -49,6 +50,25 @@ For all affected files and backend configurations, the code is commented in that
 * /etc/init.d/xboxdrv
 * /usr/bin/PPSSPPSDL
 * /etc/xdg/autostart/xbmc.desktop
+
+<a name="lang"></a>
+***
+### Language support for local folders
+RetroRig makes some changes and additions to local folders, such as the users' desktop icons. In other languages, these are obviously different. To combat this, RetroRig uses the XDG variables that allow this to be possible:
+
+**Here's what folders are specific:**
+
+cat ~/.config/user-dirs.dirs:
+
+    XDG_DESKTOP_DIR="$HOME/Schreibtisch"
+    XDG_DOWNLOAD_DIR="$HOME/Downloads"
+    XDG_TEMPLATES_DIR="$HOME/Vorlagen"
+    XDG_PUBLICSHARE_DIR="$HOME/Öffentlich"
+    XDG_DOCUMENTS_DIR="$HOME/Dokumente"
+    XDG_MUSIC_DIR="$HOME/Musik"
+    XDG_PICTURES_DIR="$HOME/Bilder"
+    XDG_VIDEOS_DIR="$HOME/Videos"
+
 
 <a name="controllers"></a>
 ***
