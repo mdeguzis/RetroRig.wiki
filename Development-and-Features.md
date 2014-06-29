@@ -1,8 +1,29 @@
 ### Table of Contents
+* [Development Cycle](#dev)
 * [Current Feature Set](#current)
 * [Upcoming Planned Features](#upcoming)
 * [Next Release Goals](#nextup)
 * [Requesting Features](#requests)
+
+<a name="current"></a>
+***
+### Development Cycle
+Generally speaking "unstable" release marks are odd numbers, "stable" release marks are well...stable. The master branch is considered the most stable, but beta versions that feel "comfortable" can have these version numbers too.
+
+**Version notation:**    
+[0.0.0], denoting [milestone.subrelease.fixes]
+
+For the time being, the RetroRig development phases fall into place as follows:
+* Release goal items and features are worked into the beta branch
+* Implementation and testing occurs on the beta branch until ProfessorKaos is satisfied :)
+* Pull requests and Issue tickets are addressed as best possible
+* Future release goals are considered within reason
+* Beta is testing on fresh hardware, with minimal attention to VM's (unsupported)
+* Beta is merged into Master Branch on github, aka "release day"
+* The following week is "wiki week" :)
+* Any user issues are addressed with special attention over the 2 weeks following release day, aka "user feedback phase"
+* Beta development resumes heavy work the week after the "user feedback phase"
+* The amount of time from the first step to the last above is not fixed.
 
 <a name="current"></a>
 ***
