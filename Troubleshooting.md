@@ -1,9 +1,18 @@
 ### Table of contents
+* [Why is the artwork missing for console X?](#artwork)
+* [Why does the games importer freeze on first run in XBMC/RCB?](#freeze)
 * [Why do I lose control of XBMC if my PS3 controller turns off?](#ps3xbmc)
 * [Why does ROM Collection Browser freeze/stall when importing?](#rcbfreeze)
 * [Why can't I launch a Sega Genesis game?](#sega-launch)
 * [(VirtualBox) Help! I ran out of space for ROMs!](#vboxroms)
 http://trac.xbmc.org/ticket/14956
+
+<a name="artwork"></a>
+***
+### Why is the artwork missing for console X?
+For MAME games, the artwork files are way too huge. At some point I **may** place the artwork archive into a torrent file, but I am not sure about the legality of such a thing. 
+
+For GBA games, the images pulled down from the online scrapers seem to be corrupted. You can manually replace the photo in the `Arwork/GBA` folder, but the easiest workaround for now, is use the "giantbomb.com" scraper when importing your GBA games. To do this, hit the switch to "Change scrapers for this run" when importing **GBA games** (you don't need to do this for all games, and it may mess other games up). Change Scraper 1 to "giantbomb.com." This is a known issue and submitted to the RCB dev under [Issue 176](https://code.google.com/p/romcollectionbrowser/issues/detail?can=2&start=0&num=100&q=&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary%20Modified&groupby=&sort=&id=176) 
 
 <a name="ps3xbmc"></a>
 ***
