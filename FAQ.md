@@ -1,37 +1,9 @@
 ### Table of contents
-* [Why does the games importer freeze on first run in XBMC/RCB?](#freeze)
 * [Why can't I have this as an XBMC addon, or keep all my configs?](#xbmc)
 * [Why isn't X console supported?] (#unsupported)
 * [When will feature X come out?](#features)
 * [Why don't I just load XBMC+RCB myself?](#whyretro)
 * [Should I use branch X over the master branch?](#branches)
-
-<a name="freeze"></a>
-***
-### Why does the games importer freeze on first run in XBMC/RCB?
-Sometimes, ROM Collection Browser (possibly due to the preset config.xml) will seem to freeze if you try to import games on "first run" without *any* ROMs in *any* of your folder(s). In this respect, it is best to choose the particular system you wish to load ROMs for on first boot if you only have 1 console type to import. If you have no ROMs whatsover, the importer will often stall.
-
-I found out why this happens:
-
-The xbmc log shows that what is essentially "stalling" the import, is the offline MAME parser:
-````
-18:08:21 T:140051900004096  NOTICE: RCB_WARNING: game Cadash was found in parsed results but not in your rom collection.
-18:08:21 T:140051900004096  NOTICE: RCB_INFO: searching for Key: dino
-18:08:21 T:140051900004096  NOTICE: RCB_WARNING: game Cadillacs and Dinosaurs was found in parsed results but not in your rom collection.
-18:08:21 T:140051900004096  NOTICE: RCB_INFO: searching for Key: dinoj
-18:08:21 T:140051900004096  NOTICE: RCB_WARNING: game Cadillacs Kyouryuu Shin Seiki was found in parsed results but not in your rom collection.
-18:08:21 T:140051900004096  NOTICE: RCB_INFO: searching for Key: calibr50
-18:08:21 T:140051900004096  NOTICE: RCB_WARNING: game Cal. 50 - Caliber Fifty was found in parsed results but not in your rom collection.
-18:08:21 T:140051900004096  NOTICE: RCB_INFO: searching for Key: calchase
-18:08:21 T:140051900004096  NOTICE: RCB_WARNING: game California Chase was found in parsed results but not in your rom collection.
-18:08:21 T:140051900004096  NOTICE: RCB_INFO: searching for Key: calspeed
-18:08:21 T:140051900004096  NOTICE: RCB_WARNING: game California Speed was found in parsed results but not in your rom collection.
-18:08:21 T:140051900004096  NOTICE: RCB_INFO: searching for Key: calipso
-18:08:21 T:140051900004096  NOTICE: RCB_WARNING: game Calipso was found in parsed results but not in your rom collection.
-18:08:21 T:140051900004096  NOTICE: RCB_INFO: searching for Key: calorie
-18:08:21 T:140051900004096  NOTICE: RCB_WARNING: game Calorie Kun vs Moguranian was found in parsed results but not in your rom collection.
-````
-If this happens to you, try importing games other than MAME. If it is MAME, just sit tight, and it will come back to life in about 5-7 minutes. I am [working on fix](https://code.google.com/p/romcollectionbrowser/issues/detail?can=4&start=0&num=100&q=&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary%20Modified&groupby=&sort=&id=175) for this with the RCB dev.
 
 <a name="xbmc"></a>
 ***
