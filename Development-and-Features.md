@@ -5,7 +5,7 @@
 * [Next Release Goals](#nextup)
 * [Requesting Features](#requests)
 
-<a name="current"></a>
+<a name="dev"></a>
 ***
 ### Development Cycle
 Generally speaking "unstable" release marks are odd numbers, "stable" release marks are well...stable. The master branch is considered the most stable, but beta versions that feel "comfortable" can have these version numbers too.
