@@ -69,7 +69,7 @@ Please see the [xboxdrv](https://github.com/ProfessorKaos64/RetroRig/wiki/xboxdr
 ### Language support for local folders
 RetroRig makes some changes and additions to local folders, such as the users' desktop icons. In other languages, these are obviously different. To combat this, RetroRig uses the XDG variables that allow this to be possible:
 
-**Here's what folders are specific:**
+**Here's what folders are specific (example German set):**
 
 cat ~/.config/user-dirs.dirs:
 
