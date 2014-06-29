@@ -61,7 +61,7 @@ Goals for release **0.8.0**
 
 Goals for 0.8.0 release
 
-* (done) Add Steam launcher to RetorRig's home screen 
+* (done) Add Steam launcher to RetorRig's home screen   
   (You must configure Steam to launch in Big Picture Mode outside of RetroRig).
 * (done) Uninstall option
 * (done) Establish beta branch
