@@ -95,16 +95,6 @@ Gamepad is enabled for navigation of menu system
 Please see the [Stella](https://github.com/ProfessorKaos64/RetroRig/wiki/stella) wiki entry for more.
 
 ***
-#### Commodore 64
-Suggested emulator: MESS  
-Alternative emulators: Unknown  
-
-**Tips and Tricks:**  
-You must load BIOS files for most systems. Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki entry for more. 
-
-Please see the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess) wiki entry for more.
-
-***
 #### Gameboy Color
 
 Suggested emulator: Mednafen  
