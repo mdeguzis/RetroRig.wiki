@@ -20,9 +20,9 @@ For the time being, the RetroRig development phases fall into place as follows:
 * Future release goals are considered within reason
 * Beta is testing on fresh hardware, with minimal attention to VM's (unsupported)
 * Beta is merged into Master Branch on github, aka "release day"
-* The following week is "wiki week" :)
-* Any user issues are addressed with special attention over the 2 weeks following release day, aka "user feedback phase"
-* Beta development resumes heavy work the week after the "user feedback phase"
+* Wiki is updated
+* Any user issues are addressed
+* Beta development resumes work
 * The amount of time from the first step to the last above is not fixed.
 
 <a name="current"></a>
