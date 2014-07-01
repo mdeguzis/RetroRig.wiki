@@ -3,6 +3,7 @@
 * [Running Games Under PPSSPP](#games)
 * [Current Acceptable Formats](#formats)
 * [Default Graphics Settings](#graphics)
+* [Current Bugs/Troubleshooting](#bugs)
 * [Additional Reading](#readmore)
 
 <a name="about"></a>
@@ -59,6 +60,14 @@ By default, my implementation of PPSSPP includes these key settings:
 * Texture filtering: Auto
 
 Of course, all settings are up for debate, and if you have any trouble, or would like any defaults changed, please let me know via an Issue ticket.
+
+<a name="bugs"></a>
+***
+### Current Bugs/Troubleshooting
+Below is a listing of current bugs, quirks, or otherwise odd issues that currently affect the current PSP emulator (PPSSPP). Please submit an issue ticket if your problem falls outside of what is listed here.
+
+##### PPSSPP interface button mappings reported incorrectly
+There is a rather odd bug in the current build RetroRig uses for its PSP emulator (PPSSPP v.0.9.8-1406-gd040b98). Controls are reported incorrectly in the settings screen but function fine if you launch and play a game. This is all well and good within RetroRig when you are just playing a game, but if you wish to exit RetroRig and configure anything, you must use the mouse, as PPSSPP interprets the incorrect mapps, rather than their actual event code you pressed prior.
 
 <a name="readmore"></a>
 ***
