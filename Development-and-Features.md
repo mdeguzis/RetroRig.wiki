@@ -66,6 +66,7 @@ Goals for 0.8.2 release
 * Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
 * New xbmc version based on fernetMenta/xbmc
 * XBMC version based on fernetMenta/xbmc
+* backup/restore old configuration folders
 
 <a name="current"></a>
 ***
