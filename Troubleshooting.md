@@ -47,7 +47,7 @@ test      1621  0.0  0.0   4444   652 ?        S    05:44   0:00 /bin/sh /usr/bi
 test      2002  2.1  3.5 1504168 72308 ?       Sl   05:44   0:03 /usr/lib/xbmc/xbmc.bin
 test      3976  0.0  0.0  15944   920 pts/0    S+   05:47   0:00 grep --color=auto xbmc
 ````
-Substitute the number of the PID that xbmc.bin is contained. In my example above, that would be ***2002**
+Substitute the number of the PID that xbmc.bin is contained. In my example above, that would be **2002**
 
 OR
 
