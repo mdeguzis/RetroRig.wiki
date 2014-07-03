@@ -3,7 +3,6 @@
 * [Help! XBMC freezes on start start/exit!](#freeze)
 * [Why can't I launch a Sega Genesis game?](#sega-launch)
 * [(VirtualBox) Help! I ran out of space for ROMs!](#vboxroms)
-http://trac.xbmc.org/ticket/14956
 
 <a name="artwork"></a>
 ***
