@@ -1,8 +1,6 @@
 ### Table of contents
 * [Why is the artwork missing for console X?](#artwork)
-* [Why does the games importer freeze on first run in XBMC/RCB?](#freeze)
-* [Why do I lose control of XBMC if my PS3 controller turns off?](#ps3xbmc)
-* [Why does ROM Collection Browser freeze/stall when importing?](#rcbfreeze)
+* [Help! XBMC freezes on start exit!](#freeze)
 * [Why can't I launch a Sega Genesis game?](#sega-launch)
 * [(VirtualBox) Help! I ran out of space for ROMs!](#vboxroms)
 http://trac.xbmc.org/ticket/14956
@@ -25,18 +23,33 @@ gameplay
 **Game Boy Advance**  
 For GBA games, the images pulled down from the online scrapers seem to be corrupted. You can manually replace the photo in the `Arwork/GBA` folder, but the easiest workaround for now, is use the "giantbomb.com" scraper when importing your GBA games. To do this, hit the switch to "Change scrapers for this run" when importing **GBA games** (you don't need to do this for all games, and it may mess other games up). Change Scraper 1 to "giantbomb.com." This is a known issue and submitted to the RCB dev under [Issue 176](https://code.google.com/p/romcollectionbrowser/issues/detail?can=2&start=0&num=100&q=&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary%20Modified&groupby=&sort=&id=176) 
 
-<a name="ps3xbmc"></a>
+<a name="freeze"></a>
 ***
-### Why do I lose control of XBMC if my PS3 controller turns off?
+This is a known issue (see #45) with RetroRig. Myself and JC (a contributor to the project) are working actively to try and fix this annoying issue. It seems to be a skin issue, but we cannot rule that out. Performing a reboot, or killing the process, and finally restarting RetroRig solves the issue. What is happening is when XBMC loads or unloads the skin, or an image resource, it hangs
 
-This currently only applies to users of the beta branch. There is a bug in XBMC with controller hotplugging. Since the Xbox 360 wireless hub keeps the sync alive with its USB hub, there is no issue there. However, PS3 controllers will go to "sleep" and lose control of XBMC. This is a known [bug](Why do I lose control of XBMC if my PS3 controller turns off?) with XBMC at the moment, as of 20140621)
+**Switch to another TTY line**
+* Press `CTRL`+`ALT`+`F2` to switch to another virtual TTY line
+* Login with your username and password you chose
 
-<a name="rcbfreeze"></a>
-***
-### Why does ROM Collection Browser freeze/stall when importing?
-ROM Collection Browser (possibly due to the preset config.xml) will seem to freeze if you attempt to import games for a system that has no ROMs in it's respective folder. In this respect, it is best to choose the particular system you wish to load ROMs for that you have added only. On first boot if you only have 1 console type to import, and just some games there, import only that. If you have no ROMs whatsover in any folder, the importer will stall. In any case, how are you going to game when you have no games? I kid, I kid!
+**Kill XBMC**
+````
+ps -aux | grep xbmc
+kill -9 ####
+````
+Example output:
+````
+test@test-pc:~$ ps -aux | grep xbmc
+root       970  0.0  0.0  17972  1512 ?        S    05:44   0:00 /bin/bash /usr/share/applications/gp_autodetect_xbmc.sh
+test      1621  0.0  0.0   4444   652 ?        S    05:44   0:00 /bin/sh /usr/bin/xbmc
+test      2002  2.1  3.5 1504168 72308 ?       Sl   05:44   0:03 /usr/lib/xbmc/xbmc.bin
+test      3976  0.0  0.0  15944   920 pts/0    S+   05:47   0:00 grep --color=auto xbmc
+````
+Substitute the number of the PID that xbmc.bin is contained. In my example above, that would be ***2002**
 
-I am doing my **absolute** best to find a way around this.
+OR
+
+**Reboot**
+`sudo reboot`
 
 <a name="sega-launch"></a>
 ***
