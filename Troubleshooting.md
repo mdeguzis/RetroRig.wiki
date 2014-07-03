@@ -27,6 +27,9 @@ For GBA games, the images pulled down from the online scrapers seem to be corrup
 ### Help! XBMC freezes on start/exit!
 This is a known issue (see #45) with RetroRig. The hang on startup is not immediate until you try and press the _play button_. Myself and JC (a contributor to the project) are working actively to try and fix this annoying issue. It seems to be a skin issue, but we cannot rule that out. Performing a reboot, or killing the process, and finally restarting RetroRig solves the issue. What is happening is when XBMC loads or unloads the skin, or an image resource, it hangs.
 
+**First and foremost**  
+Try to exit RetroRig/XBMC normally and restart RetroRig from the desktop or Unity taskbar.
+
 **Switch to another TTY line**
 * Press `CTRL`+`ALT`+`F2` to switch to another virtual TTY line
 * Login with your username and password you chose
