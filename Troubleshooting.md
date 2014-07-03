@@ -1,6 +1,6 @@
 ### Table of contents
 * [Why is the artwork missing for console X?](#artwork)
-* [Help! XBMC freezes on start exit!](#freeze)
+* [Help! XBMC freezes on start startup/exit!](#freeze)
 * [Why can't I launch a Sega Genesis game?](#sega-launch)
 * [(VirtualBox) Help! I ran out of space for ROMs!](#vboxroms)
 http://trac.xbmc.org/ticket/14956
@@ -25,7 +25,8 @@ For GBA games, the images pulled down from the online scrapers seem to be corrup
 
 <a name="freeze"></a>
 ***
-This is a known issue (see #45) with RetroRig. Myself and JC (a contributor to the project) are working actively to try and fix this annoying issue. It seems to be a skin issue, but we cannot rule that out. Performing a reboot, or killing the process, and finally restarting RetroRig solves the issue. What is happening is when XBMC loads or unloads the skin, or an image resource, it hangs
+### Help! XBMC freezes on start exit!
+This is a known issue (see #45) with RetroRig. The hang on startup is not immediate until you try and press the play button.Myself and JC (a contributor to the project) are working actively to try and fix this annoying issue. It seems to be a skin issue, but we cannot rule that out. Performing a reboot, or killing the process, and finally restarting RetroRig solves the issue. What is happening is when XBMC loads or unloads the skin, or an image resource, it hangs.
 
 **Switch to another TTY line**
 * Press `CTRL`+`ALT`+`F2` to switch to another virtual TTY line
@@ -50,6 +51,9 @@ OR
 
 **Reboot**
 `sudo reboot`
+
+Thank you immensely for your patience.  
+**-pk**
 
 <a name="sega-launch"></a>
 ***
