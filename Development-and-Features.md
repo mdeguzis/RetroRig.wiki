@@ -58,7 +58,7 @@ For the time being, the RetroRig development phases fall into place as follows:
 
 <a name="beta"></a>
 ***
-### Additional Beta only features
+### Additional Beta-only features
 These features are currently being tested or are in development. Some features may be dropped or help for future revisions, while successful features below will be merged into the master/stable branch of RetroRig. These are net set in stone.
 
 * (**In testing**) New xbmc version based on fernetMenta/xbmc
