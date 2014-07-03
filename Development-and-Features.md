@@ -1,8 +1,8 @@
 ### Table of Contents
 * [Development Cycle](#dev)
 * [Current Feature Set](#current)
-* [Upcoming Planned Features](#upcoming)
 * [Next Release Goals](#nextup)
+* [Upcoming Planned Features](#upcoming)
 * [Requesting Features](#requests)
 
 <a name="dev"></a>
@@ -54,6 +54,19 @@ For the time being, the RetroRig development phases fall into place as follows:
 * BIOS checker for existing emulators
 * Enable XBMC session to boot directly to XBMC without Unity (beta, unstable)
 
+<a name="nextup"></a>
+***
+### Next Release Goals
+
+The current release is: **0.8.0**    
+Goals for release **0.8.2**  
+
+Goals for 0.8.2 release
+
+* Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
+* New xbmc version based on fernetMenta/xbmc
+* XBMC version based on fernetMenta/xbmc
+
 <a name="current"></a>
 ***
 ### Upcoming Planned Features
@@ -78,19 +91,6 @@ This section notes some features I would like to implement. No "release date" wi
 * Install option to send error logs to git?
 * Install option to copy down documentation for tools and emulators?
 * Allow control of RetroRig script in XBMC with gamepad? Possible?
-
-<a name="nextup"></a>
-***
-### Next Release Goals
-
-The current release is: **0.8.0**  
-Goals for release **0.8.2**
-
-Goals for 0.8.2 release
-
-* Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
-* New xbmc version based on fernetMenta/xbmc
-* XBMC version based on fernetMenta/xbmc
 
 <a name="requests"></a>
 ***
