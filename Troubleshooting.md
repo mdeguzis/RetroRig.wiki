@@ -52,7 +52,10 @@ OR
 **Reboot**
 `sudo reboot`
 
-Thank you immensely for your patience.  
+**Switch back to XBMC if you did not reboot**
+* Press `CTRL`+`ALT`+`F7` to return to the default Unity session
+
+Thank you **immensely** for your patience.  
 **-pk**
 
 <a name="sega-launch"></a>
