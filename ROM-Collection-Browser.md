@@ -34,14 +34,14 @@ Notes:
 #### Game Boy Color  
 Emulator in use: mednafen  
 Emulator parameters: %ROM%      
-Accepted formats for ROMs: *.zip  
+Accepted formats for ROMs: *.zip,*.gbc  
 Notes:  
 
 ***
 #### Game Boy Advance  
 Emulator in use: mednafen  
 Emulator parameters: %ROM%      
-Accepted formats for ROMs: *.gba   
+Accepted formats for ROMs: *.zip,*.gba   
 Notes:   
 
 ***
@@ -62,47 +62,47 @@ Notes: Requires BIOS files be placed under RetroRig/BIOS/MESS
 #### Nintendo 64
 Emulator in use: mupen64plus  
 Emulator parameters: %ROM%   
-Accepted formats for ROMs: *.v64, *.z64   
+Accepted formats for ROMs: *.v64,*.z64   
 Notes:   
 
 ***
 #### Nintendo Entainment System
 Emulator in use: mednafen  
 Emulator parameters: %ROM%  
-Accepted formats for ROMs: *.nes  
+Accepted formats for ROMs: *.zip,*.nes  
 Notes:   
 
 ***
 #### Super Nintendo Entertainment System
 Emulator in use: mednafen  
 Emulator parameters: %ROM%   
-Accepted formats for ROMs: *.smc  
+Accepted formats for ROMs: *zip,*.smc
 Notes:  
 
 ***
 #### Sega Game Gear
 Emulator in use: mednafen  
 Emulator parameters: %ROM%   
-Accepted formats for ROMs: *.zip  
+Accepted formats for ROMs: *.zip,*.gg
 Notes:  
 
 ***
 #### Sega Master System
 Emulator in use: mednafen  
 Emulator parameters: %ROM%   
-Accepted formats for ROMs: *.zip  
+Accepted formats for ROMs: *.zip,*.sms
 Notes:  
 
 ***
 #### Sega Genesis
 Emulator in use: mednafen  
 Emulator parameters: %ROM%   
-Accepted formats for ROMs: *.bin   
+Accepted formats for ROMs: *.zip,*.bin   
 Notes:  
 
 ***
 #### Turbographx 16
 Emulator in use: mednafen  
 Emulator parameters: %ROM%   
-Accepted formats for ROMs: *.zip  
+Accepted formats for ROMs: *.zip ,*.PCE 
 Notes:  
