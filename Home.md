@@ -16,7 +16,7 @@ Many times, the easiest way to ask a simple question or collaborate is to join t
 ### Wiki main documentation list
 
 * [Installation](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation)
-* [Current Feature List](https://github.com/ProfessorKaos64/RetroRig/wiki/Features)
+* [Current Feature List](https://github.com/ProfessorKaos64/RetroRig/wiki/Development-and-Features)
 * [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration)
 * [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components)
 * [Settings](https://github.com/ProfessorKaos64/RetroRig/wiki/Settings)
