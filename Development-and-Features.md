@@ -1,7 +1,6 @@
 ### Table of Contents
 * [Development Cycle](#dev)
 * [Current Feature Set](#current)
-* [Current Beta Features](#beta)
 * [Upcoming Planned Features](#upcoming)
 * [Next Release Goals](#nextup)
 * [Requesting Features](#requests)
@@ -55,15 +54,6 @@ For the time being, the RetroRig development phases fall into place as follows:
 * BIOS checker for existing emulators
 * Enable XBMC session to boot directly to XBMC without Unity (beta, unstable)
 
-
-<a name="beta"></a>
-***
-### Additional Beta-only features
-These features are currently being tested or are in development. Some features may be dropped or help for future revisions, while successful features below will be merged into the master/stable branch of RetroRig. These are net set in stone.
-
-* (**In testing**) New xbmc version based on fernetMenta/xbmc
-* (**In-Progress**) Dual-head monitor/display support for XBMC (avoids stretching across displays).
-
 <a name="current"></a>
 ***
 ### Upcoming Planned Features
@@ -98,7 +88,9 @@ Goals for release **0.8.2**
 Goals for 0.8.2 release
 
 * Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
+* New xbmc version based on fernetMenta/xbmc
 * XBMC version based on fernetMenta/xbmc
+* Dual-head monitor/display support for XBMC (avoids stretching across displays).
 
 <a name="requests"></a>
 ***
