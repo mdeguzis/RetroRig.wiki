@@ -96,9 +96,10 @@ This section notes some features I would like to implement. No "release date" wi
 The current release is: **0.8.0**  
 Goals for release **0.8.2**
 
-Goals for 0.8.0 release
+Goals for 0.8.2 release
 
 * Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
+* XBMC version based on fernetMenta/xbmc
 
 <a name="requests"></a>
 ***
