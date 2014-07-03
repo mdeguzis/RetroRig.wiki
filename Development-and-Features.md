@@ -59,6 +59,7 @@ For the time being, the RetroRig development phases fall into place as follows:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
+* Dual-head monitor/display support for XBMC (avoids stretching across displays).
 * Update RCB with Staging/Master (if ready) skin changes for Maximinimalism  
   (You can see a preview of what that may look like [here](http://i.imgur.com/SbJwh4I.png))
 * Add Steam launcher to RetorRig's home screen (Steam doesn't like my gamepad configs, needs testing)
@@ -90,7 +91,6 @@ Goals for 0.8.2 release
 * Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
 * New xbmc version based on fernetMenta/xbmc
 * XBMC version based on fernetMenta/xbmc
-* Dual-head monitor/display support for XBMC (avoids stretching across displays).
 
 <a name="requests"></a>
 ***
