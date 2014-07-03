@@ -63,6 +63,7 @@ Goals for release **0.8.2**
 
 Goals for 0.8.2 release
 
+* Settings toggle to enable beta
 * Add quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
 * Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
 * New xbmc version based on fernetMenta/xbmc
