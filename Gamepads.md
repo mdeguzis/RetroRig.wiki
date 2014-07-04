@@ -26,5 +26,5 @@ The list below is a rough overview of unsupported controllers that have been ask
 <a name="layouts"></a>
 ***
 ### Gamepad Button Mappings/Layouts
-* [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout---Xbox-360-Controller)
+* [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout-Xbox-360-Controller)
 * [Playstation 3 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout-PS3-Sixaxis-Controller)
