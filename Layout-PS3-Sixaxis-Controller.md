@@ -5,6 +5,7 @@
 * [Mednafen (SNES)](#medsnes)
 * [Mednafen (NES)](#mednes)
 * [Mednafen (Sega Master System)](#medsms)
+* [Mednafen (Sega Genesis)](#medgen)
 * [Mednafen (GBA)](#medgba)
 * [Mednafen (Sega Game Gear)](#medgg)
 * [Mednafen (TurboGraphx 16)](#medtb16)
@@ -108,6 +109,25 @@ Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
+<a name="medgen"></a>
+***
+##### Mednafen (Sega Genesis System)
+````
+Primary Control: Dpad
+A (○ circle)
+B (× cross)
+C (□ square)
+X (L1)
+Y (△ Triangle)
+Z (R1)
+Mode (L2)
+Start (Start)
+Select (Select)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
 <a name="medgba"></a>
 ***
 ##### Mednafen (GBA)
@@ -149,7 +169,7 @@ I (○ Circle )
 II (× Cross )
 III (□ Square)
 IV (L1)
-V (△ Triangle )
+V (△ Triangle)
 VI (R1)
 Exit emulator (PS Button)  
 Quick Save State (Left-Thumbstick click)  
