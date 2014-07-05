@@ -225,7 +225,6 @@ Quick Load State (Right-Thumstick click)
 <a name="ppsspp"></a>
 ***
 ##### PPSSPP
-× cross, ○ circle, △ triangle , □ square,
 ````
 Primary Control: Joystick
 Dpad enabled
