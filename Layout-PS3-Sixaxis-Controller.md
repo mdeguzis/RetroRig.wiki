@@ -59,8 +59,8 @@ Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ##### Mednafen (GBC)
 ````
 Primary Control: Dpad
-A (× cross)
-B (○ circle)
+B (× cross)
+A (○ circle)
 Start (Start)
 Select (Select)
 Exit emulator (PS Button)
