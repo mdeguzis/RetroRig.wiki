@@ -148,7 +148,6 @@ Quick Load State (Right-Thumstick click)
 Primary Control: Dpad
 Button 1 (× cross)
 Button 2 (○ circle)
-Button 2 (B)  
 Start (Start)   
 Exit emulator (PS Button)  
 Quick Save State (Left-Thumbstick click)  
