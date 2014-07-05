@@ -5,6 +5,7 @@
 * [Gamepad testing](#gamepad)
 * [Adding Emulators](#emulators)
 * [Testing/Debugging](#testing)
+* [Standard test checklist](#checklist)
 * [Using the alternative git branches](#branches)
 
 <a name="intro"></a>
@@ -62,6 +63,11 @@ You can also request new emulator support via an Issue ticket, or submit a pull 
 ***
 ### Testing, Testing, Testing!
 When writing this script, I can miss syntax errors from time to time. The install script is testing on a physical PC with integrated graphics to ensure low-end compatibility and performance. If you would like to test out beta features, there is a git branch for that as well. Reporting bugs and other mishaps greatly helps me identify them.  Be sure to include the date/time when you cloned/updated the git repo, so I can review what changes were made during that time period.
+
+<a name="checklist"</a>
+***
+### Standard test checklist
+It suggested you try to go over any large pull requests or features changes with the [Standard Checklist](https://github.com/ProfessorKaos64/RetroRig/supplimental/standard_test_checklist.txt) in the supplemental folder. This checklist is not mandatory, but saves me time and headaches if things break (I break things too, no worries). Any suggestions of corrections should be addressed to the developer team in the AUTHORS.md file.
 
 <a name="branches"></a>
 ***
