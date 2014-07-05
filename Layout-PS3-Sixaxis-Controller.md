@@ -158,7 +158,7 @@ Quick Load State (Right-Thumstick click)
 ##### Mednafen (TurboGraphx 16)
 **Note:** This layout uses the "[PC Engine Duo Controller](http://www.libregeek.org/wp-content/uploads/2014/06/turbographx16-PC-Engine-Duo.jpg)"
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 Mode Select (L2)
 Run (Start)
 Select (Select)
