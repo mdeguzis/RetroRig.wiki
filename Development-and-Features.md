@@ -63,13 +63,14 @@ Goals for release **0.8.2**
 
 Goals for 0.8.2 release
 
-* PS3 USB Controller support (possible with upgrade to Ubuntu kernel 3.14)
-* Settings toggle to enable beta
-* Add quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
+* (done) PS3 USB Controller support
+* (done) Add quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
 * Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
-* New xbmc version based on fernetMenta/xbmc
-* XBMC version based on fernetMenta/xbmc
-* backup/restore old configuration folders
+* (done) New XBMC version based on fernetMenta/xbmc
+* (done) Dual-head support with new XBMC version
+* (done) Establish testing checklist
+* (testing phase) Correct XBMC stalling on startup/exit, and by extension, starting RCB 
+* (done) Backup/restore old configuration folders
 
 <a name="current"></a>
 ***
