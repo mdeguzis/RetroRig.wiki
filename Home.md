@@ -13,7 +13,7 @@ Many times, the easiest way to ask a simple question or collaborate is to join t
 * The contact page on www.libregeek.org
 * The [RetroRig forum](http://www.libregeek.org/forum/) section of LibreGeek's forums
 * Submitting an issue on Github
-* The many social media connections available on my [Main Website](http://www.libregeek.com), and the forum listed above. 
+* The many social media connections available on my [Main Website](http://www.libregeek.org), and the forum listed above. 
 
 <a name="main"></a>
 ***
