@@ -62,7 +62,7 @@ Notes: Requires BIOS files be placed under RetroRig/BIOS/MESS
 #### Nintendo 64
 Emulator in use: mupen64plus  
 Emulator parameters: %ROM%   
-Accepted formats for ROMs: *.v64,*.z64   
+Accepted formats for ROMs: *.v64,*.z64,*.zip 
 Notes:   
 
 ***
