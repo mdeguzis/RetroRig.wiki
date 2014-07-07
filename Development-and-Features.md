@@ -59,13 +59,13 @@ For the time being, the RetroRig development phases fall into place as follows:
 ### Next Release Goals
 
 The current release is: **0.8.0**    
-Goals for release **0.8.2**  
+Goals for release **0.8.4**  
 
-Goals for 0.8.2 release
+Goals for 0.8.4 release
 
 * (done) PS3 USB Controller support
 * (done) Add quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
-* Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
+* (testing phase) Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
 * (done) New XBMC version based on fernetMenta/xbmc
 * (done) Dual-head support with new XBMC version
 * (done) Establish testing checklist
