@@ -59,7 +59,7 @@ For the time being, the RetroRig development phases fall into place as follows:
 ### Next Release Goals
 
 The current release is: **0.8.0**    
-Goals for release **0.8.4**  
+Next release is: **0.8.6**    
 
 Goals for 0.8.4 release
 
