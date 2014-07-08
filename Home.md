@@ -1,6 +1,6 @@
 ![alt text](http://i.imgur.com/Irgv0Fx.png "RetroRig")
 ![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "Thank")
-![alt text](http://files.softicons.com/download/game-icons/super-mario-blocks-icons-by-dannysp/png/48/Question%20Block.png" "You")
+![alt text](http://files.softicons.com/download/game-icons/super-mario-blocks-icons-by-dannysp/png/48/Question%20Block.png "You")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Koopa%20Shell.png "Mario")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Blinky.png "But")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Goomba.png "Our")
@@ -9,8 +9,8 @@
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Luigi.png "In")
 ![alt text](http://files.softicons.com/download/game-icons/super-mario-icons-by-sandro-pereira/png/48/Retro%20Coin.png "Another")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Frygar.png "Castle")
-![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Super%20Mushroom.png Thank")
-![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Cherry%20Bonus.png you")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Super%20Mushroom.png "Thank")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Cherry%20Bonus.png "you")
 ![alt text](http://www.veryicon.com/icon/64/System/Arcade%20Daze/Pooka.png "for playing!")
 
 ### Welcome to the RetroRig Wiki!
