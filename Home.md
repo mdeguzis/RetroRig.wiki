@@ -1,4 +1,18 @@
 ![alt text](http://i.imgur.com/Irgv0Fx.png "RetroRig")
+![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "marker-icon")
+![alt text](http://files.softicons.com/download/game-icons/super-mario-blocks-icons-by-dannysp/png/48/Question%20Block.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Koopa%20Shell.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Blinky.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Goomba.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Pac%20Man.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Invader%202.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Luigi.png "marker-icon")
+![alt text](http://files.softicons.com/download/game-icons/super-mario-icons-by-sandro-pereira/png/48/Retro%20Coin.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Frygar.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Super%20Mushroom.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Cherry%20Bonus.png "marker-icon")
+![alt text](http://www.veryicon.com/icon/64/System/Arcade%20Daze/Pooka.png "marker-icon")
+
 ### Welcome to the RetroRig Wiki!
 * [Intro](#intro)
 * [Main Wiki Documentation](#main)
