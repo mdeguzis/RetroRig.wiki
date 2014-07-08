@@ -7,7 +7,7 @@
 <a name="intro"></a>
 ***
 ### Intro  
-Here you can find information on the RetroRig projects, as well as tips and tricks on getting RetroRig to work on your Ubuntu installation. Some sections may be incomplete, so please be patient. If folks are interested in contributing, please let me know!
+Here you can find information on the RetroRig projects, as well as tips and tricks on getting RetroRig to work on your Ubuntu installation. Some sections may be incomplete, so please be patient. If folks are interested in contributing, please let me know! You can also click [here](https://github.com/ProfessorKaos64/RetroRig/blob/master/README.md) for a direct link to the README.md file in the git repository.
 
 Many times, the easiest way to ask a simple question or collaborate is to join the `#retrorig-dev` IRC channel on `irc.freenode.net`. There are also these options:
 * The contact page on www.libregeek.org
