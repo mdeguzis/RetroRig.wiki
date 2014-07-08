@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About XBMC](#about)
 * [How RetroRig treats XBMC](#retroxbmc)
+* [The XBMC binaries](#binaries)
 
 # <a name="about"></a>
 ###  About XBMC
@@ -10,10 +11,19 @@ XBMC is a free and open source media player developed by the XBMC Foundation, a 
 ###  How RetroRig treats XBMC
 This section will expand greatly in due time, as it is the most involved and complex piece of RetroRig. I will briefly go over these pieces in summary for now, with code examples and more detailed information to follow when we are less busy with development (at a high pace right now).
 
-##### The XBMC binaries
+##### The General process
 The general overview of how RetroRig functions is laid out as so:
 * A patched/custom versin of XBMC is built and placed
 * A desktop launcher contains an execution of `/usr/share/applications/startXBMC.sh`, the main script
 * `startXBMC.sh` starts `xbmc-retroig` as well as monitors our XBMC version for status changes and debug information
 * `xbmc-retrorig` kicks off as our main XBMC piece, settings custom code for our own dotfile and handling debug information for RetroRig by way of the built-in XBMC logging functions
 * While our patched version of XBMC is running, a helper script called `gp_autodetect` sits in the background, interfacing with XBMC when a controller is connected/disconnected, so that users can still use XBMC if their controller "goes to sleep."
+
+# <a name="binaries"></a>
+###  The XBMC binaries
+A lot of work has and is being put into modifying XBMC for the needs of RetroRig (a log of credit must go to JC, a fellow contributor). In the beginning, XBMC was used in a plain since, but since then, patching has brought in the following features by way of repacking the Deb packages:
+* **Patch level 1** brought in gamepad hotplugging support , plus some version outputs.
+* **Patch level 2** brought changes from the github repo xbmc/fernetMenta, with the same changes as in patch level 1.
+* **Patch level 3** is much more complex, but in summary for now, brings dual-head support, SDL2 changes, fixes for exiting/starting XBMC and more.
+
+In due time, more will be explained here, but you can checkout some of the XBMC build scripts in the `supplimental/` folder of the repository.
