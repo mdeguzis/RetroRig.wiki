@@ -56,7 +56,7 @@ Thank you!
 ![alt text](http://files.softicons.com/download/game-icons/super-mario-blocks-icons-by-dannysp/png/48/Question%20Block.png "are")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Koopa%20Shell.png "you")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Blinky.png "still")
-![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Goomba.png reading")
+![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Goomba.png "reading")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Pac%20Man.png "this?")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Invader%202.png "Don't")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Luigi.png "You")
