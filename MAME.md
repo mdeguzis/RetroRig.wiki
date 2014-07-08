@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About](#about)
 * [Running Games Under MAME](#games)
+* [RetroRig settings for MAME](#settings)
 * [Additional Reading](#readmore)
 
 <a name="about"></a>
@@ -30,6 +31,14 @@ Within XBMC, this binary call is executed:
 ````
 /usr/games/mame %ROM%
 ````
+
+<a name="settings"></a>
+***
+### RetroRig settings for MAME
+RetroRig does the following general settings changes
+* Preset controls for P1-P4
+* ini file locates predefined for ROM sets
+
 All settings are up for debate, and if you have any trouble, or would like any defaults changed, please let me know via an Issue ticket.
 
 <a name="readmore"></a>
