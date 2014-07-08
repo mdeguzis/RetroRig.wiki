@@ -1,7 +1,6 @@
 ### Table of Contents
 * [About](#about)
 * [Running Games Under PPSSPP](#games)
-* [Current Acceptable Formats](#formats)
 * [Default Graphics Settings](#graphics)
 * [Current Bugs/Troubleshooting](#bugs)
 * [Additional Reading](#readmore)
@@ -30,17 +29,6 @@ This means the game launches in full-screen, and pressing the main controller bu
 $HOME/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml
 ````
 
-<a name="formats"></a>
-***
-### Current Acceptable Formats
-Currently, the following ROM sets and/or file formats are supported and accepted:
-
-##### ROM sets
-* N/A
-
-##### File Formats
-* .iso
-
 <a name="graphics"></a>
 ***
 ### Default Graphics Settings
@@ -67,7 +55,9 @@ Of course, all settings are up for debate, and if you have any trouble, or would
 Below is a listing of current bugs, quirks, or otherwise odd issues that currently affect the current PSP emulator (PPSSPP). Please submit an issue ticket if your problem falls outside of what is listed here.
 
 ##### PPSSPP interface button mappings reported incorrectly
-There is a rather odd bug in the current build RetroRig uses for its PSP emulator (PPSSPP v.0.9.8-1406-gd040b98). Controls are reported incorrectly in the settings screen but function fine if you launch and play a game. This is all well and good within RetroRig when you are just playing a game, but if you wish to exit RetroRig and configure anything, you must use the mouse, as PPSSPP interprets the incorrect mapps, rather than their actual event code you pressed prior.
+There is a rather odd bug in the current build RetroRig uses for its PSP emulator (PPSSPP v.0.9.8-1406-gd040b98). PS3 DS3 Sixaxis (USB) Controls are reported incorrectly in the settings screen but function fine if you launch and play a game. This is all well and good within RetroRig when you are just playing a game, but if you wish to exit RetroRig and configure anything, you must use the mouse, as PPSSPP interprets the incorrect mappings, rather than their actual event code you pressed prior. 
+
+This is a reported issue that you can track on [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp/issues/6473)
 
 <a name="readmore"></a>
 ***
