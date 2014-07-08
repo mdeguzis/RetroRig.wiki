@@ -1,5 +1,5 @@
 ![alt text](http://i.imgur.com/Irgv0Fx.png "RetroRig")
-![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png" "Thank")
+![alt text](http://findicons.com/files/icons/2297/super_mario/48/retro_mushroom_super_3.png "Thank")
 ![alt text](http://files.softicons.com/download/game-icons/super-mario-blocks-icons-by-dannysp/png/48/Question%20Block.png" "You")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Koopa%20Shell.png "Mario")
 ![alt text](http://www.veryicon.com/icon/48/System/Arcade%20Daze/Blinky.png "But")
