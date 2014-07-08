@@ -44,7 +44,7 @@ Please see the links in the [Additional Reading](#readmore) section below for mo
 A substantial portion of supported MESS systems require BIOS files to function properly. Generally this involves a zip file, created by you or someone else, that contains all the individual files needed to run the system. I will **not** provide these, as it is legally questionable. If you do possess these, you can load them with the "BIOS Loader" under the Settings Menu in RetroRig, or manually (seen below). 
 
 #### Placing the BIOS files manually
-Simply copy the zip archive into "BIOS/MESS" under the RetroRig install directory.
+Simply copy the zip archive into `BIOS/MESS` directory under the RetroRig install directory. You can also place these files into the sytem folder, such as under `RetroRig/ROMs/Neo-Geo/CDZ`
 
 ##### Checking/Verifying the required BIOS files
 Once you have placed your BIOS archive, simply try to run a game using a system of choice. MESS will either run sucessfully, or crash and inform you what files are missing. You can verify the integrity of a BIOS archive file by running a command, such as this for Neo-Geo CDZ:
