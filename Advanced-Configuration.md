@@ -9,10 +9,9 @@
 <a name="intro"></a>
 ***
 ###  Intro
-Many configuration files and pre-sets are setup within RetroRig. Each component belowhas a page for configuration details that were performed. Advanced configurations, such as overclocking, BIOS files, can be found in those pages as well. Tweaks to RetroRig's installer itself, and other settings/objects will be found here.
+Many configuration files and pre-sets are setup within RetroRig. Each component below has a page for configuration details that were performed. Advanced configurations, such as overclocking, BIOS files, can be found in those pages as well. Tweaks to RetroRig's installer itself, and other settings/objects will be found here.  For those seeking that more in-depth information, click on any one of the sub-pages in the following list.
 
 <a name="components"></a>
-***
 ### Individual components
 
 * [XBMC](https://github.com/ProfessorKaos64/RetroRig/wiki/XBMC)
