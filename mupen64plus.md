@@ -1,7 +1,6 @@
 ### Table of Contents
 * [About Mupen64plus](#about)
 * [Running Games Under Mupen64Plus](#games)
-* [Current Acceptable Formats](#formats)
 * [Additional Reading](#readmore)
 
 <a name="about"></a>
@@ -21,20 +20,6 @@ Within XBMC, this binary call is executed:
 /usr/games/mupen64plus %ROM%
 ````
 All settings are up for debate, and if you have any trouble, or would like any defaults changed, please let me know via an Issue ticket.
-
-<a name="formats"></a>
-***
-### Current Acceptable Formats
-Currently, the following ROM sets and/or file formats are supported and accepted:
-
-##### ROM sets
-* N/A
-
-##### File Formats
-* .v64
-* .z64
-
-This listing does **not** necessarily mean a file format will not work. It simply names the ROM sets and formats I have tested myself, or a contributor. Please refer to any documentation in the "Further Reading" section on this page.
 
 <a name="readmore"></a>
 ***
