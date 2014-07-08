@@ -30,9 +30,14 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 <a name="backend"></a>
 ***
 ###  Backend configurations
-For all affected files and backend configurations, the code is commented in that spot. Most, if not all notation about this, is contained in the scriptmodules/ folder on GitHub. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes. A general summary of affected file/folder locations are as follows:
+For all affected files and backend configurations, the code is commented in that spot. Most, if not all notation about this, is contained in the scriptmodules/ folder on GitHub. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes. The beta branch currently **switches to its own dotfile** (`.retrorig`), so this list will change soon. A general summary of affected file/folder locations are as follows:
 
-##### Applications
+#### Application files
+* /usr/share/applications/startXBMC.sh
+* /usr/share/applications/RetroRig.desktop
+* /usr/share/applications/gp_autodetect.sh 
+
+##### Application configuration files
 * $HOME/.qjoypad3
 * $HOME/.xbmc
 
@@ -48,20 +53,7 @@ For all affected files and backend configurations, the code is commented in that
 * /etc/default/xboxdrv
 * /etc/init.d/xboxdrv
 * /etc/init.d/rescan
-
-##### The startXBMC.sh program script
-The RetroRig.desktop link effectively launches the `/usr/share/applications/startXBMC.sh` script. Within this script is a few custom lines to call XBMC for RetroRig using the patched xbmc-bin we use for this project.
-
-##### Rescan service
-The rescan service sits underneath RetroRig and monitors for gamepad/controller disconnects. If it detects a disconnect, it restarts the `gp_autodetect_xbmc.sh` helper script. The helper scripts duty is to inform XBMC of controller changes, tripping custom code within XBMC to restart the controller (effectively adding "hotplugging" support). This service is always on.
-
-This is comprised of:
-* startXBMC.sh: `/usr/share/applications/startXBMC.sh`
-* gp_autodetect_xbmc.sh: `/usr/share/applications/gp_autodetecct_xbmc.sh`
-* rescan (service): `/etc/init.d/rescan`
-
-##### xboxdrv
-Please see the [xboxdrv](https://github.com/ProfessorKaos64/RetroRig/wiki/xboxdrv) wiki entry.
+* /usr/bin/xbmc-retrorig (**beta**)
 
 <a name="lang"></a>
 ***
