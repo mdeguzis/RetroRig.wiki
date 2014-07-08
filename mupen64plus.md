@@ -1,5 +1,7 @@
 ### Table of Contents
 * [About Mupen64plus](#about)
+* [Plugin configurations](#plugins)
+* [Other configuration modifications](#other)
 * [Running Games Under Mupen64Plus](#games)
 * [Additional Reading](#readmore)
 
@@ -10,7 +12,28 @@
 Mupen64Plus, Originally Mupen64-64bit, created by Richard42, is a fork of Mupen64, An N64 emulator created by Hacktarux. Mupen64-64bit was started sometime after the first release of a quick attempt to port Mupen64 to x86_64/AMD64/EM64T was released. 
 Mupen64Plus is Open Source, as it is required as a derivative of the GPLv2 software, Mupen64 . All source code to all plug-ins are redistributed under the license they were originally redistributed under. The latest snapshot of source is publicly available via offsite SVN under a special user
 
-a name="games"></a>
+<a name="plugins"></a>
+***
+### Plugin configurations
+Below is a summary of the current plugins I make use of. This list is not absolute and is subject to change
+* **Video Plugin**: mupen64plus-video-glide64
+* **Audio Plugin**: default (mupen64plus-audio-sdl.so)
+* **Input Plugin**: default (mupen64plus-input-sdl.so)
+* **RSP Plugin**: default (mupen64plus-rsp-hle.so)
+
+<a name="other"></a>
+***
+### Other configuration modifiations
+I also change the following in the config file:
+* Save state / load state to gamepad controls
+* Exit button to gamepad controls
+* Other normal button mapps for controllers
+* Fullscreen video turned on
+* Screen width / length for fullscreen video
+
+I do not currently use the Rice video plugin, due to it being broken on Ubuntu 14.04 LTS at least. If I find a compatible version of this module for RetroRig, I would love to use it, since it adds a lot of very nice configuration options. Please submit an inquiry on the Conact page at [libregeek.org](http://www.libregeek.org) if you have had sucess under this distribution and this plugin.
+
+<a name="games"></a>
 ***
 ### Running Games under Mupen64Plus
 Games run pretty effortlessly under the current implementation in Ubuntu 14.04 LTS
