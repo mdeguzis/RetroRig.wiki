@@ -16,7 +16,7 @@ The first public MAME release (0.1) was on February 5, 1997, by Nicola Salmoria.
 
 Games run pretty effortlessly under the current implementation in Ubuntu 14.04 LTS. Some games will require you place the require ROM files (which most may refer to as the cabinet's BIOS) into one of two locations:
 
-`RetroRig/ROMs/MAME`
+`RetroRig/ROMs/MAME`  
 **or**  
 `RetroRig/BIOS/MAME`
 
