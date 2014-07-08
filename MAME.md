@@ -1,7 +1,6 @@
 ### Table of Contents
 * [About](#about)
 * [Running Games Under MAME](#games)
-* [Current Acceptable Formats](#formats)
 * [Additional Reading](#readmore)
 
 <a name="about"></a>
@@ -15,26 +14,23 @@ The first public MAME release (0.1) was on February 5, 1997, by Nicola Salmoria.
 ***
 ### Running Games under MAME
 
-Games run pretty effortlessly under the current implementation in Ubuntu 14.04 LTS
+Games run pretty effortlessly under the current implementation in Ubuntu 14.04 LTS. Some games will require you place the require ROM files (which most may refer to as the cabinet's BIOS) into one of two locations:
+
+`RetroRig/ROMs/MAME`
+**or**  
+`RetroRig/BIOS/MAME`
+
+Many games that are in a zip format contain the necessary ROM/BIOS files in them (especially if you usesd the MAME4ALL ROM-set), but many still need their respective files. You can check that files are required by exiting RetroRig and inputting this on the terminal, substituting `Your_Game` with the title of the file/game you have:
+
+`mame Your_Game.zip`
+
+The terminal window will push back with what file(s) are missing or launch the game correctly. If you are missing a file or two, you can open the zip file with the "Archive Manager" Ubuntu has pre-installed, and copy in the files you need. You shouldn't need to create a new .zip archive. For more, please see the [MAME website](mamedev.org/).
 
 Within XBMC, this binary call is executed:
 ````
 /usr/games/mame %ROM%
 ````
 All settings are up for debate, and if you have any trouble, or would like any defaults changed, please let me know via an Issue ticket.
-
-<a name="formats"></a>
-***
-### Current Acceptable Formats
-Currently, the following ROM sets and/or file formats are supported and accepted:
-
-##### ROM sets
-* MAME4ALL
-
-##### File Formats
-* .zip
-
-This listing does **not** necessarily mean a file format will not work. It simply names the ROM sets and formats I have tested myself, or a contributor. Please refer to any documentation in the "Further Reading" section on this page.
 
 <a name="readmore"></a>
 ***
