@@ -19,7 +19,7 @@ Here you can find a current list of the individual components used for RetroRig.
 * [Stella](https://github.com/ProfessorKaos64/RetroRig/wiki/stella)
 * [xboxdrv](https://github.com/ProfessorKaos64/RetroRig/wiki/xboxdrv)
 * [qjoypad](https://github.com/ProfessorKaos64/RetroRig/wiki/qjoypad)
-* [Ubuntu 14.04 LTS](releases.ubuntu.com/14.04/)
+* [Ubuntu 14.04 LTS](releases.ubuntu.com/14.04/)(soon to use Linux kernel 3.14)
 * [jstest-gtk](https://github.com/ProfessorKaos64/RetroRig/wiki/jstest-gtk)
 * [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess)
 * [MAME](https://github.com/ProfessorKaos64/RetroRig/wiki/mame)
