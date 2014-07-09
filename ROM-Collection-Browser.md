@@ -88,7 +88,7 @@ Automatically starts video playback when launching the info window if a video is
 * **useFoldernameAsGamename**  
 Pretty much as described
 * **maxFolderDepth**  
-Default is 99. If you really have a game nested in more than 99 folders, Jay-Z is most likely not one of them.
+Default is 99. If you really have a game nested in more than 99 folders, Jay-Z is most likely the least of your problems.
 * **doNotExtractZipFiles**  
 This is normally false, but if you wish, you can make this true so you keep zipped files inttact
 * **diskPrefix**  
