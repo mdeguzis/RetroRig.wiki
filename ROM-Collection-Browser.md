@@ -56,6 +56,50 @@ This is typically handled by the emulator but can be changed.
 * **mediaPath type**  
 These sections denote where box art and other marquee/graphical images can/will be stored for a given game system.
 
+#### Other parameters:
+````
+<useEmuSolo>False</useEmuSolo>
+<usePopen>False</usePopen>
+<ignoreOnScan>False</ignoreOnScan>
+<allowUpdate>True</allowUpdate>
+<autoplayVideoMain>True</autoplayVideoMain>
+<autoplayVideoInfo>True</autoplayVideoInfo>
+<useFoldernameAsGamename>False</useFoldernameAsGamename>
+<maxFolderDepth>99</maxFolderDepth>
+<doNotExtractZipFiles>False</doNotExtractZipFiles>
+<diskPrefix>_Disk</diskPrefix>
+<imagePlacingMain>gameinfobig</imagePlacingMain>
+<imagePlacingInfo>gameinfosmall</imagePlacingInfo>
+<scraper name="thegamesdb.net" replaceKeyString="" replaceValueString="" />
+<scraper name="archive.vg" replaceKeyString="" replaceValueString="" />
+<scraper name="mobygames.com" replaceKeyString="" replaceValueString="" />
+##### Code explanation
+* **useEmuSolo**  
+Solo mode means that RCB tries to quit XBMC before it launches the emulator
+* **usePopen**  
+Popen is just another way to launch emulators from XBMC. If you have trouble with launching emulators from RCB it is worth to try if this option helps to solve your issues. 
+* **allowUpdate**  
+If set to "False" RCB won't update your already imported game descriptions. All additional files (e.g. screenshots) will be imported if not already in database. 
+* **autoplayVideo**  
+Automatically starts video playback while browsing the game list if a video is available for the selected game. Read this guide to learn how to add videos to your Rom Collection. 
+* **autoplayVideoInfo**  
+Automatically starts video playback when launching the info window if a video is available for the selected game. Read this guide to learn how to add videos to your Rom Collection. 
+* **useFoldernameAsGamename**  
+Pretty much as described
+* **maxFolderDepth**  
+Default is 99. If you really have a game nested in more than 99 folders, Jay-Z is most likely not one of them.
+* **doNotExtractZipFiles**  
+This is normally false, but if you wish, you can make this true so you keep zipped files inttact
+* **diskPrefix**  
+I am not entirely sure what this is for.
+* **imagePlacingMain**  
+With the image placing options you can select which image types are shown in which image controls. Note that not all RCB skins fully support image placing. Atm only the default Confluence skin has full image placing support. 
+* **imagePlacingInfo**  
+Same as above, but a secondary area to change the layout.
+* **scraper name**  
+Here you can change the order of the scrapers or delete the ones already made. This mainly is for ordering, as you cannot just substitute a website name here.
+````
+
 <name="formats"></a>
 ***
 ### Formats
