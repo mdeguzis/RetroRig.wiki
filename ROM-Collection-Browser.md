@@ -25,21 +25,21 @@ For all other information, please see the [RCB Google Code](https://code.google.
 ### Manaully editing RCB
 
 ```
-    <RomCollection id="11" name="MAME">
-      <useBuiltinEmulator>False</useBuiltinEmulator>
-      <gameclient />
-      <emulatorCmd>/usr/games/mame</emulatorCmd>
-      <emulatorParams>"%ROM%"</emulatorParams>
-      <romPath>/home/test/RetroRig/ROMs/MAME/*.zip</romPath>
-      <saveStatePath />
-      <saveStateParams />
-      <mediaPath type="boxfront">/home/test/RetroRig/Artwork/MAME/boxfront/%GAME%.*</mediaPath>
-      <mediaPath type="title">/home/test/RetroRig/Artwork/MAME/title/%GAME%.*</mediaPath>
-      <mediaPath type="gameplay">/home/test/RetroRig/Artwork/MAME/gameplay/%GAME%.*</mediaPath>
-      <mediaPath type="action">/home/test/RetroRig/Artwork/MAME/action/%GAME%.*</mediaPath>
-      <mediaPath type="marquee">/home/test/RetroRig/Artwork/MAME/marquee/%GAME%.*</mediaPath>
-      <mediaPath type="romcollection">/home/test/RetroRig/Artwork/MAME/RCB/%ROMCOLLECTION%.*</mediaPath>
-      <mediaPath type="cabinet">/home/test/RetroRig/Artwork/MAME/cabinet/%GAME%.*</mediaPath>
+<RomCollection id="11" name="MAME">
+  <useBuiltinEmulator>False</useBuiltinEmulator>
+  <gameclient />
+  <emulatorCmd>/usr/games/mame</emulatorCmd>
+  <emulatorParams>"%ROM%"</emulatorParams>
+  <romPath>/home/test/RetroRig/ROMs/MAME/*.zip</romPath>
+  <saveStatePath />
+  <saveStateParams />
+  <mediaPath type="boxfront">/home/test/RetroRig/Artwork/MAME/boxfront/%GAME%.*</mediaPath>
+  <mediaPath type="title">/home/test/RetroRig/Artwork/MAME/title/%GAME%.*</mediaPath>
+  <mediaPath type="gameplay">/home/test/RetroRig/Artwork/MAME/gameplay/%GAME%.*</mediaPath>
+  <mediaPath type="action">/home/test/RetroRig/Artwork/MAME/action/%GAME%.*</mediaPath>
+  <mediaPath type="marquee">/home/test/RetroRig/Artwork/MAME/marquee/%GAME%.*</mediaPath>
+  <mediaPath type="romcollection">/home/test/RetroRig/Artwork/MAME/RCB/%ROMCOLLECTION%.*</mediaPath>
+  <mediaPath type="cabinet">/home/test/RetroRig/Artwork/MAME/cabinet/%GAME%.*</mediaPath>
 ```
 In the example above, you will see a common block of XML you can alter for ROM Collection Browser, if you should want to use other emulators. Much of this and other information can be found on the [RCB Main Website](http://code.google.com/p/romcollectionbrowser/). 
 * **useBuiltinEmulator** : RCB Can use built in emulators, but honestly, I've never tried them extensively.
