@@ -30,7 +30,7 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 
 <a name="misc-components"></a>
 ***
-### Individual components
+### Miscellaneous components
 * [Desktop Shortcuts](https://github.com/ProfessorKaos64/RetroRig/wiki/desktop_shortcuts)
 
 <a name="backend"></a>
