@@ -12,9 +12,10 @@ This section services to describe the desktop shortcut structure and how scripts
 ###  Background information
 Unity sets the icon one of two ways:
 
-•You launch the process with the launcher itself, in which case it's easy for it to determine the icon. This usually even works correctly for launcher scripts, which is good because they generally involve child processes.
-•You launch the process from the command-line, in which case it determines the icon from the database it constructs of the launcher files (looks for the executable name).
-So, there are probably a couple ways to solve the problem. The complicated solution is likely to make sure that it considers xbmc to be a child of your application (How are you launching the child process?). The easy solution would be to add to the system an additional launcher that is just for xbmc (without your project), that way when the process launches then Unity will look it up in the database and see which icon to use.
+* It could launch the process with the launcher itself, in which case it's easy for it to determine the icon. This usually even works correctly for launcher scripts, which is good because they generally involve child processes.
+* You could launch the process from the command-line, in which case it determines the icon from the database it constructs of the launcher files (looks for the executable name).
+
+Solutions involve making sure that it considers xbmc to be a child of the application (How are you launching the child process?). The easy solution would be to add to the system an additional launcher that is just for xbmc (without your project), that way when the process launches then Unity will look it up in the database and see which icon to use.
 
 
 
