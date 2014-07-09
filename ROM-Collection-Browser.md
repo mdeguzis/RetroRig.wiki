@@ -50,7 +50,7 @@ This is where you can subsite the command of you emulator you would want to use.
 * **emulatorParams**  
 Here you can specify command line parameters, such as `--fullscreen --escape-exit "%ROM%"` for PPSSPP.
 * **romPath**  
-I do not reccomend changing this, as this is pre-set to the root install directory, but you can change your ROM path here.
+This pre-set to the root install directory, but you can change your ROM path here. Notice the ending `*.zip` line. This tells RCB what formats are accetpable to import. Each `<romPath></romPath>` should be on a sepearte line. If you were to type the formats `*.zip,*.bin` in the RCB gui, it woud show two lines, rather than one in the example.
 * **saveStatePath**  
 This is typically handled by the emulator but can be changed.
 * **mediaPath type**  
