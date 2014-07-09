@@ -1,6 +1,7 @@
 ### Table of Contents
 * [Intro](#intro)
 * [Individual Components](#components)
+* [Miscellaneous Components](#misc-components)
 * [Backend Configurations](#backend)
 * [Language support for local folders](#lang)
 * [Controller configurations](#controllers)
@@ -26,6 +27,11 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess)
 * [MAME](https://github.com/ProfessorKaos64/RetroRig/wiki/mame)
 * [PPSSPP](https://github.com/ProfessorKaos64/RetroRig/wiki/PPSSPP)
+
+<a name="misc-components"></a>
+***
+### Individual components
+* [Desktop Shortcuts](https://github.com/ProfessorKaos64/RetroRig/wiki/desktop_shortcuts)
 
 <a name="backend"></a>
 ***
