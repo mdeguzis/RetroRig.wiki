@@ -43,12 +43,18 @@ For all other information, please see the [RCB Google Code](https://code.google.
 ```
 ##### Code explanation
 In the example above, you will see a common block of XML you can alter for ROM Collection Browser, if you should want to use other emulators. Much of this and other information can be found on the [RCB Main Website](http://code.google.com/p/romcollectionbrowser/). 
-* **useBuiltinEmulator** : RCB Can use built in emulators, but honestly, I've never tried them extensively.
-* **emulatorCmd** : This is where you can subsite the command of you emulator you would want to use. To find out the path, type `which zsnes`, for ZSNES, as an example. Substitue your own emulator name of course.
-* **emulatorParams** : Here you can specify command line parameters, such as `--fullscreen --escape-exit "%ROM%"` for PPSSPP.
-* **romPath** : I do not reccomend changing this, as this is pre-set to the root install directory, but you can change your ROM path here.
-* **saveStatePath** This is typically handled by the emulator but can be changed.
-* **mediaPath type** These sections denote where box art and other marquee/graphical images can/will be stored for a given game system.
+* **useBuiltinEmulator**  
+RCB Can use built in emulators, but honestly, I've never tried them extensively.
+* **emulatorCmd**   
+This is where you can subsite the command of you emulator you would want to use. To find out the path, type `which zsnes`, for ZSNES, as an example. Substitue your own emulator name of course.
+* **emulatorParams**  
+Here you can specify command line parameters, such as `--fullscreen --escape-exit "%ROM%"` for PPSSPP.
+* **romPath**  
+I do not reccomend changing this, as this is pre-set to the root install directory, but you can change your ROM path here.
+* **saveStatePath**  
+This is typically handled by the emulator but can be changed.
+* **mediaPath type**  
+These sections denote where box art and other marquee/graphical images can/will be stored for a given game system.
 
 <name="formats"></a>
 ***
