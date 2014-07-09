@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About ROM Collection Browser](#about)
 * [Using Rom Collection Browser](#using)
+* [Manually editing RCB](#manual)
 * [Formats](#formats)
 
 <a name="about"></a>
@@ -18,6 +19,35 @@ Using RCB is quite easy. Refer to the [gamepads](https://github.com/ProfessorKao
 The context button (X on the 360 controller or □ square on PS3) will bring up a list of things you can do with RCB. From here you can import games or scrape the game systems for artwork, as well as define favorite games you can easily launch from the fly-in search menu (by pressing left) There are other advanced settings here, which are best left to the developer page below.
 
 For all other information, please see the [RCB Google Code](https://code.google.com/p/romcollectionbrowser/) page.
+
+<name="manual"></a>
+***
+### Manaully editing RCB
+
+```
+    <RomCollection id="11" name="MAME">
+      <useBuiltinEmulator>False</useBuiltinEmulator>
+      <gameclient />
+      <emulatorCmd>/usr/games/mame</emulatorCmd>
+      <emulatorParams>"%ROM%"</emulatorParams>
+      <romPath>/home/test/RetroRig/ROMs/MAME/*.zip</romPath>
+      <saveStatePath />
+      <saveStateParams />
+      <mediaPath type="boxfront">/home/test/RetroRig/Artwork/MAME/boxfront/%GAME%.*</mediaPath>
+      <mediaPath type="title">/home/test/RetroRig/Artwork/MAME/title/%GAME%.*</mediaPath>
+      <mediaPath type="gameplay">/home/test/RetroRig/Artwork/MAME/gameplay/%GAME%.*</mediaPath>
+      <mediaPath type="action">/home/test/RetroRig/Artwork/MAME/action/%GAME%.*</mediaPath>
+      <mediaPath type="marquee">/home/test/RetroRig/Artwork/MAME/marquee/%GAME%.*</mediaPath>
+      <mediaPath type="romcollection">/home/test/RetroRig/Artwork/MAME/RCB/%ROMCOLLECTION%.*</mediaPath>
+      <mediaPath type="cabinet">/home/test/RetroRig/Artwork/MAME/cabinet/%GAME%.*</mediaPath>
+```
+In the example above, you will see a common block of XML you can alter for ROM Collection Browser, if you should want to use other emulators. Much of this and other information can be found on the [RCB Main Website](http://code.google.com/p/romcollectionbrowser/). 
+* **useBuiltinEmulator** : RCB Can use built in emulators, but honestly, I've never tried them extensively.
+* **emulatorCmd** : This is where you can subsite the command of you emulator you would want to use. To find out the path, type `which zsnes`, for ZSNES, as an example. Substitue your own emulator name of course.
+* **emulatorParams** : Here you can specify command line parameters, such as `--fullscreen --escape-exit "%ROM%"` for PPSSPP.
+* **romPath** : I do not reccomend changing this, as this is pre-set to the root install directory, but you can change your ROM path here.
+* **saveStatePath** This is typically handled by the emulator but can be changed.
+* **mediaPath type** These sections denote where box art and other marquee/graphical images can/will be stored for a given game system.
 
 <name="formats"></a>
 ***
