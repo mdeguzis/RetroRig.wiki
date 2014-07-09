@@ -73,6 +73,7 @@ These sections denote where box art and other marquee/graphical images can/will 
 <scraper name="thegamesdb.net" replaceKeyString="" replaceValueString="" />
 <scraper name="archive.vg" replaceKeyString="" replaceValueString="" />
 <scraper name="mobygames.com" replaceKeyString="" replaceValueString="" />
+````
 ##### Code explanation
 * **useEmuSolo**  
 Solo mode means that RCB tries to quit XBMC before it launches the emulator
@@ -98,7 +99,6 @@ With the image placing options you can select which image types are shown in whi
 Same as above, but a secondary area to change the layout.
 * **scraper name**  
 Here you can change the order of the scrapers or delete the ones already made. This mainly is for ordering, as you cannot just substitute a website name here.
-````
 
 <name="formats"></a>
 ***
