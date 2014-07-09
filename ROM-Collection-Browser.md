@@ -41,6 +41,7 @@ For all other information, please see the [RCB Google Code](https://code.google.
   <mediaPath type="romcollection">/home/test/RetroRig/Artwork/MAME/RCB/%ROMCOLLECTION%.*</mediaPath>
   <mediaPath type="cabinet">/home/test/RetroRig/Artwork/MAME/cabinet/%GAME%.*</mediaPath>
 ```
+##### Code explanation
 In the example above, you will see a common block of XML you can alter for ROM Collection Browser, if you should want to use other emulators. Much of this and other information can be found on the [RCB Main Website](http://code.google.com/p/romcollectionbrowser/). 
 * **useBuiltinEmulator** : RCB Can use built in emulators, but honestly, I've never tried them extensively.
 * **emulatorCmd** : This is where you can subsite the command of you emulator you would want to use. To find out the path, type `which zsnes`, for ZSNES, as an example. Substitue your own emulator name of course.
