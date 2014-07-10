@@ -40,11 +40,9 @@ For the time being, the RetroRig development phases fall into place as follows:
 * A cobbled together "first run" state of RCB with a blank games database and pre-set configs
 * Functions to update git repo, emulator binaries, upgrade system and more
 * MAME offline scrapper system built in (artwork almost ready)
-* Automatically start XBMC, then directly into RCB itself (see below for xbmc session)
+* Automatically start XBMC, then with custom home screen
 * Logging options for install
 * Unity configuration set during config-setup to lengthen screen timeout + remove screen lock
-* Beta branch for those wishing to see/test what I'm working on
-* Uninstall option
 
 ##### Settings features
 * Load ROMs
@@ -64,7 +62,6 @@ Next release is: **0.9.1**
 
 Goals for 0.9.1 release:
 
-* Establish Ubuntu PPA
 * (done) PS3 USB Controller support
 * (done) samba share for remote ROMs folder access
 * (done) Add quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
@@ -80,23 +77,17 @@ Goals for 0.9.1 release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
-* Dual-head monitor/display support for XBMC (avoids stretching across displays).
+* Establish Ubuntu PPA for XBMC custom package, at a minimum
 * Update RCB with Staging/Master (if ready) skin changes for Maximinimalism  
   (You can see a preview of what that may look like [here](http://i.imgur.com/SbJwh4I.png))
 * Add Steam launcher to RetorRig's home screen (Steam doesn't like my gamepad configs, needs testing)
-* Move retrorig's XBMC implementation to it's own dotfile, such as .retrorig, instead of changing .xbmc (#31)
-* Import/Export configurations manually for emulators and such (in progress)
 * Keyboard support if folks want it? Intended for gamepads, but why not? Would need demand
-* Automatically setup ROM folders with samba/guest access
 * Gather more minions and awesome people :)
-* Confirm support under patched XBMC for other controllers
 * Add notice/option to download and place MAME artwork from EmuMovies service.
-* Export/Import Config files for backup purposes  
-  (replaced by appending old folder configs with .old)
 * Now that XBMC will get the SteamOS treatment, add module to hook into SteamOS for ultimate awesome-sauce
 * Provide video driver switcher for emulators
 * Repackage Ubuntu 14.04 LTS into a new distribution???
-* Install option to send error logs to git?
+* Install option to send error logs libreek/developers?
 * Install option to copy down documentation for tools and emulators?
 * Allow control of RetroRig script in XBMC with gamepad? Possible?
 
