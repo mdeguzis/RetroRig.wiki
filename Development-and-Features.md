@@ -63,6 +63,7 @@ Next release is: **0.8.6**
 
 Goals for 0.8.4 release
 
+* Establish Ubuntu PPA
 * (done) PS3 USB Controller support
 * (done) samba share for remote ROMs folder access
 * (done) Add quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
