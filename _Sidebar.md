@@ -14,7 +14,7 @@
 * [Upcoming Features](https://github.com/ProfessorKaos64/RetroRig/wiki/Development-and-Features#upcoming)
 
 #### External Links
-* [LibreGeek]((http://libregeek.org)
+* [LibreGeek](http://libregeek.org)
 * [Forums](http://libregeek.org/forum/)
 * [IRC](https://github.com/ProfessorKaos64/RetroRig/wiki/Helping-out#irc)
 * [Facebook](https://www.facebook.com/libregeek?filter=3)
