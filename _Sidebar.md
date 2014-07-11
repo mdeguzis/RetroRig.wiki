@@ -1,7 +1,7 @@
 [Back to Home](https://github.com/ProfessorKaos64/RetroRig/wiki) 
 ##### Main Documentation List
 * [Installation](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation)
-* [Current Feature List](https://github.com/ProfessorKaos64/RetroRig/wiki/Development-and-Features)
+* [Development and Features](https://github.com/ProfessorKaos64/RetroRig/wiki/Development-and-Features)
 * [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration)
 * [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components)
 * [Settings](https://github.com/ProfessorKaos64/RetroRig/wiki/Settings)
