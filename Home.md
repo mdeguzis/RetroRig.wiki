@@ -15,7 +15,6 @@
 
 ### Welcome to the RetroRig Wiki!
 * [Intro](#intro)
-* [Main Wiki Documentation](#main)
 * [Source Website](#source-web)
 
 <a name="intro"></a>
@@ -28,20 +27,6 @@ Many times, the easiest way to ask a simple question or collaborate is to join t
 * The [RetroRig forum](http://www.libregeek.org/forum/) section of LibreGeek's forums
 * Submitting an issue on Github
 * The many social media connections available on my [Main Website](http://www.libregeek.org), and the forum listed above. 
-
-<a name="main"></a>
-***
-### Wiki main documentation list
-
-* [Installation](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation)
-* [Current Feature List](https://github.com/ProfessorKaos64/RetroRig/wiki/Development-and-Features)
-* [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration)
-* [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components)
-* [Settings](https://github.com/ProfessorKaos64/RetroRig/wiki/Settings)
-* [Troubleshooting](https://github.com/ProfessorKaos64/RetroRig/wiki/Troubleshooting)
-* [FAQ](https://github.com/ProfessorKaos64/RetroRig/wiki/FAQ)
-* [Helping Out](https://github.com/ProfessorKaos64/RetroRig/wiki/Helping-out)
-* [External Documentation](https://github.com/ProfessorKaos64/RetroRig/wiki/External-Docs)
 
 <a name="source-web"></a>
 ***
