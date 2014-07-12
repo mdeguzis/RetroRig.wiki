@@ -57,6 +57,13 @@ $HOME/.mednafen/
 ### Adding Emulators
 Some internal emulators like MESS and mednafen can be adapted quite easily to add more console support than what I have preconfigured. Take a look at the other wiki docs and the script code for comments and documentation.
 
+**Some of the biggest things that I consider for inclusion for an emulator by default**:
+* Is the emulator gamepad friendly?
+* Does the emulator have an editable configuration file?
+* Is the configuration file portable and extensible for multiple controllers?
+* Does the emulator support command line options (for RCB), and are they sufficient?
+* What are the system requirements? Can this emulator run on low to medium hardware?
+
 You can also request new emulator support via an Issue ticket, or submit a pull request for code to add your own. At some point in the future I may add source-compiled versions of the emulators, so help there is also greatly appreciated.
 
 <a name="testing"></a>
