@@ -101,7 +101,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="medpsx"></a>
 ***
-##### Mednafen (PSX)
+##### Mednafen (PSX) (_Beta ONLY!!!_)
 **DualShock Controller Notes:**
 Mednafen does not officially support save or laod states, and also, due to the Dualshock analog configuration using those stick button presses, this function is disabled. The PS button still exits the game as expected.
 
