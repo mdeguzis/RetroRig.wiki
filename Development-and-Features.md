@@ -62,6 +62,7 @@ Next release is: **0.9.1**
 
 Goals for 0.9.1 release:
 
+* (in progress) Add PSX/PS1 Support
 * (done) PS3 USB Controller support
 * (done) samba share for remote ROMs folder access
 * (done) Add quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
