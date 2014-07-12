@@ -3,7 +3,7 @@
 * [IRC Channel](#irc)
 * [Wiki documentation](#wiki)
 * [Gamepad testing](#gamepad)
-* [Adding Emulators](#emulators)
+* [Adding/Testing Emulators](#emulators)
 * [Testing/Debugging](#testing)
 * [Standard test checklist](#checklist)
 * [Using the alternative git branches](#branches)
@@ -54,7 +54,7 @@ $HOME/.mednafen/
 ````
 <a name="emulators"></a>
 ***
-### Adding Emulators
+### Adding/Testing Emulators
 Some internal emulators like MESS and mednafen can be adapted quite easily to add more console support than what I have preconfigured. Take a look at the other wiki docs and the script code for comments and documentation.
 
 **Some of the biggest things that I consider for inclusion for an emulator by default**:
@@ -63,6 +63,8 @@ Some internal emulators like MESS and mednafen can be adapted quite easily to ad
 * Is the configuration file portable and extensible for multiple controllers?
 * Does the emulator support command line options (for RCB), and are they sufficient?
 * What are the system requirements? Can this emulator run on low to medium hardware?
+
+One of the best resources at the moment to get a jump start on support and/or testing of an emulator, is the [XBMC Advanced Launcher](http://www.gwenael.org/xbmc/index.php?title=Main_Page) wiki page. While RetroRig does not largely use Advance Launcher, the wiki contains valuable information on emulator support, and command line options. There, you can also get an idea if Linux support is available.
 
 You can also request new emulator support via an Issue ticket, or submit a pull request for code to add your own. At some point in the future I may add source-compiled versions of the emulators, so help there is also greatly appreciated.
 
