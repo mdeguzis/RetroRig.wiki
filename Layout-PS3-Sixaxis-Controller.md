@@ -4,7 +4,7 @@
 * [Mednafen (GBA)](#medgba)
 * [Mednafen (GBC)](#medgbc)
 * [Mednafen (NES)](#mednes)
-* [Mednafen (PSX)](#medpsx)
+* [Mednafen (PSX)](#medpsx) (Beta ONLY!!!)
 * [Mednafen (Sega Game Gear)](#medgg)
 * [Mednafen (Sega Genesis)](#medgen)
 * [Mednafen (Sega Master System)](#medsms)
