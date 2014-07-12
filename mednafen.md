@@ -27,9 +27,11 @@ The PSX support (BETA only at the moment) requires you to place the correct BIOS
 The only [acceptable rename](http://mednafen.sourceforge.net/documentation/psx.html#Section_firmware_bios) is noted below:
 
 **scph5500.bin**  
-SCPH-5500 BIOS image. Required for Japan-region games.
+SCPH-5500 BIOS image. Required for Japan-region games.  
+
 **scph5501.bin**  
 SCPH-5501 BIOS image. Required for North America/US-region games. Reportedly the same as the SCPH-7003 BIOS image.
+
 **scph5502.bin**  
 SCPH-5502 BIOS image. Required for Europe-region games.
 
