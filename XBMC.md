@@ -2,6 +2,7 @@
 * [About XBMC](#about)
 * [How RetroRig treats XBMC](#retroxbmc)
 * [The XBMC binaries](#binaries)
+* [Changes to XBMC source code](#sourecode)
 
 # <a name="about"></a>
 ###  About XBMC
@@ -27,3 +28,13 @@ A lot of work has and is being put into modifying XBMC for the needs of RetroRig
 * **Patch level 3** is much more complex, but in summary for now, brings dual-head support, SDL2 changes, fixes for exiting/starting XBMC and more.
 
 In due time, more will be explained here, but you can checkout some of the XBMC build scripts in the `supplimental/` folder of the repository.
+
+# <a name="sourecode"></a>
+###  Changes to XBMC source code
+The RetroRig project makes several code changes to XBMC to avoid a few scenarios
+* Hanging on startup/exit
+* Hanging on starting RCB
+* Hotplugging support for controllers
+* Dual-Screen support
+
+Much of what is currently done can be found the current [Debugging file-set](http://www.libregeek.org/RetroRig/xbmc/debuggingXBMC_20140705/). In the future, this and more may be subject to change.
