@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About Mednafen](#about)
 * [Pre-configured changes for RetroRig](#preconfig)
+* [BIOS Files](#bios)
 * [SDL2 Support](#sdl2)
 
 # <a name="about"></a>
@@ -18,6 +19,21 @@ This section will expand in the future, but I will briefly go over what I change
 * Save state and load state to button mapping on gamepad
 * Exit via Esc (normal operation, but done with gamepad)
 * OpenGL video scalers and shaders configured for best results (always changing). Most use 'ipsharpner` and `hq2x`
+
+# <a name="bios"></a>
+###  BIOS Files
+The PSX support (BETA only at the moment) requires you to place the correct BIOS image files in the correct location. This location is currently set in the mednafen configuration file as `RetroRig/BIOS/Mednafen`. DO NOT rename other revisions/regions of the BIOS to match the expected filenames, or you'll likely cause emulation glitches.
+
+The only [acceptable rename](http://mednafen.sourceforge.net/documentation/psx.html#Section_firmware_bios) is noted below:
+
+**scph5500.bin**  
+SCPH-5500 BIOS image. Required for Japan-region games.
+**scph5501.bin**  
+SCPH-5501 BIOS image. Required for North America/US-region games. Reportedly the same as the SCPH-7003 BIOS image.
+**scph5502.bin**  
+SCPH-5502 BIOS image. Required for Europe-region games.
+
+The filenames listed below are per default psx.bios_* settings. 
 
 # <a name="sdl2"></a>
 ###  SDL2 Support
