@@ -1,13 +1,14 @@
 ### Controller Layout: Playstation 3 Sixaxis Controller
 
 * [MAME](#mame)
-* [Mednafen (GBC)](#medgbc)
-* [Mednafen (SNES)](#medsnes)
-* [Mednafen (NES)](#mednes)
-* [Mednafen (Sega Master System)](#medsms)
-* [Mednafen (Sega Genesis)](#medgen)
 * [Mednafen (GBA)](#medgba)
+* [Mednafen (GBC)](#medgbc)
+* [Mednafen (NES)](#mednes)
+* [Mednafen (PSX)](#medpsx)
 * [Mednafen (Sega Game Gear)](#medgg)
+* [Mednafen (Sega Genesis)](#medgen)
+* [Mednafen (Sega Master System)](#medsms)
+* [Mednafen (SNES)](#medsnes)
 * [Mednafen (TurboGraphx 16)](#medtb16)
 * [MESS (Neo Geo CDZ)](#mess-neocdz)
 * [Mupen64plus](#mupen64plus)
@@ -67,21 +68,23 @@ Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
-<a name="medsnes"></a>
+
+<a name="medgba"></a>
 ***
-##### Mednafen (SNES)
+##### Mednafen (GBA)
 ````
-Primary Control: Dpad
+Primary Control: Dpad  
 A (○ circle)
 B (× cross)
-X (□ square)
-Y (△ triangle)
-Start (Start)
-Select (Select)
-Exit emulator (PS Button)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
+Shoulder L (L1)
+Shoulder R (R1)
+Start (Start)  
+Select (Select)  
+Exit emulator (PS Button)  
+Quick Save State (Left-Thumbstick click)  
+Quick Load State (Right-Thumstick click)  
 ````
+
 <a name="mednes"></a>
 ***
 ##### Mednafen (NES)
@@ -95,18 +98,42 @@ Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
-<a name="medsms"></a>
+
+<a name="medpsx"></a>
 ***
-##### Mednafen (Sega Master System)
+##### Mednafen (PSX)
+**DualShock Controller Notes:**
+Mednafen does not officially support save or laod states, and also, due to the Dualshock analog configuration using those stick button presses, this function is disabled. The PS button still exits the game as expected.
+
+To swap between the digital pad and the Dualshock analog mode, You have to use a combination of buttons to toggle it instead. When Select, Start, and all four shoulder buttons are held down for about 1 second, the mode will toggle. Games that support the DualShock configuration from the start, should* default already to the correct mode. If not, you can try to toggle to it.
+````
+Primary Control: DualShock Analog / Digital Pad
+△ triangle (△ triangle)
+□ square (□ square)
+× cross (× cross)
+○ circle (○ circle)
+L1 (L1)
+R2 (RR)
+L2 (L2)
+R2 (R2)
+Start (Start)
+Select (Select)
+Exit emulator (PS Button)
+````
+
+<a name="medgg"></a>
+***
+##### Mednafen (Sega Game Gear)
 ````
 Primary Control: Dpad
-Fire 1/Start (× cross)
-B (○ circle)
-Pause (Start)
-Exit emulator (PS Button)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
+Button 1 (× cross)
+Button 2 (○ circle)
+Start (Start)   
+Exit emulator (PS Button)  
+Quick Save State (Left-Thumbstick click)  
+Quick Load State (Right-Thumstick click)  
 ````
+
 <a name="medgen"></a>
 ***
 ##### Mednafen (Sega Genesis System)
@@ -126,33 +153,35 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
-<a name="medgba"></a>
+<a name="medsms"></a>
 ***
-##### Mednafen (GBA)
-````
-Primary Control: Dpad  
-A (○ circle)
-B (× cross)
-Shoulder L (L1)
-Shoulder R (R1)
-Start (Start)  
-Select (Select)  
-Exit emulator (PS Button)  
-Quick Save State (Left-Thumbstick click)  
-Quick Load State (Right-Thumstick click)  
-````
-<a name="medgg"></a>
-***
-##### Mednafen (Sega Game Gear)
+##### Mednafen (Sega Master System)
 ````
 Primary Control: Dpad
-Button 1 (× cross)
-Button 2 (○ circle)
-Start (Start)   
-Exit emulator (PS Button)  
-Quick Save State (Left-Thumbstick click)  
-Quick Load State (Right-Thumstick click)  
+Fire 1/Start (× cross)
+B (○ circle)
+Pause (Start)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
+
+<a name="medsnes"></a>
+***
+##### Mednafen (SNES)
+````
+Primary Control: Dpad
+A (○ circle)
+B (× cross)
+X (□ square)
+Y (△ triangle)
+Start (Start)
+Select (Select)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
 <a name="medtb16"></a>
 ***
 ##### Mednafen (TurboGraphx 16)
