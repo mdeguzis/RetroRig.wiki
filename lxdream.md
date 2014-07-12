@@ -23,8 +23,8 @@ Below is a rough guide of how I installed this on Ubuntu 14.04 LTS. The emulator
 
 ````
 sudo apt-get install -y libesd0-dev libaudiofile-dbg
+sudo dpkg -i --ignore-depends=libaduiofile0 <FILE>
 cd /usr/lib/x86_64-linux-gnu/
 sudo ln -s libaudiofile.so libaudiofile.so.0
-sudo dpkg -i --ignore-depends=libaduiofile0 <FILE>
 ````
 With <FILE> being the .deb package name.
