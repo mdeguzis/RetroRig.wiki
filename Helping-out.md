@@ -68,6 +68,7 @@ One of the best resources at the moment to get a jump start on support and/or te
 
 You can also request new emulator support via an Issue ticket, or submit a pull request for code to add your own. At some point in the future I may add source-compiled versions of the emulators, so help there is also greatly appreciated.
 
+**Emulators in progress/testing/**  
 For a list of emulators that have been looked at previously, and their current problems, please see the links below:
 * [lxdream](https://github.com/ProfessorKaos64/RetroRig/wiki/lxdream)
 
