@@ -153,6 +153,21 @@ Emulator parameters: %ROM%
 Accepted formats for ROMs: *.zip,*.nes  
 Notes:   
 
+
+***
+#### Playstation Portable (PSP)
+Emulator in use: PPSSPP  
+Emulator parameters: --fullscreen --escape-exit "%ROM%
+Accepted formats for ROMs: *.iso
+Notes:   
+
+***
+#### PSX / Playstation 1 (PSX/PS1)
+Emulator in use: mednafen  
+Emulator parameters: %ROM%
+Accepted formats for ROMs: *.cue
+Notes: You must specify .toc or .cue (with .bin or .img) file, if you use .bin directly, it will recognize how genesis/megadrive rom.   
+
 ***
 #### Super Nintendo Entertainment System
 Emulator in use: mednafen  
