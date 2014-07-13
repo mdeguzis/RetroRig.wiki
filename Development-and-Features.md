@@ -70,8 +70,8 @@ Goals for 0.9.1 release:
 * (done) New XBMC version based on fernetMenta/xbmc
 * (done) Dual-head support with new XBMC version
 * (done) Establish testing checklist
-* (done) Correct XBMC stalling on exit  
-  (For possibly **next release**... - Startup/play button testing/fixes)
+* (done) Correct XBMC stalling on start/exit  
+* (done) Correct play button not working
 * (done) Backup/restore old configuration folders
 
 <a name="current"></a>
