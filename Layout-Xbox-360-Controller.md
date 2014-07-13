@@ -108,11 +108,10 @@ To swap between the digital pad and the Dualshock analog mode, You have to use a
 
 ````
 Primary Control: DualShock Analog / Digital Pad
-Dpad enabled
-Triangle (Y)
-Square (X)
-X (A)
-Circle (B)
+△ triangle (Y)
+□ square (X)
+× cross (A)
+○ circle (B) 
 L1 (LB)
 R1 (RB)
 L2 (LT)
