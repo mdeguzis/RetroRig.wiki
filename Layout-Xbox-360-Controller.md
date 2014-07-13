@@ -1,16 +1,17 @@
 ### Controller Layout: Xbox 360
 
 * [MAME](#mame)
+* [Mednafen (GBA)](#medgba)
 * [Mednafen (GBC)](#medgbc)
-* [Mednafen (SNES)](#medsnes)
 * [Mednafen (NES)](#mednes)
+* [Mednafen (PSX)](#medpsx) (Beta ONLY!!!)
+* [Mednafen (Sega Game Gear)](#medgg)
 * [Mednafen (Sega Genesis)](#medgen)
 * [Mednafen (Sega Master System)](#medsms)
-* [Mednafen (GBA)](#medgba)
-* [Mednafen (Sega Game Gear)](#medgg)
+* [Mednafen (SNES)](#medsnes)
 * [Mednafen (TurboGraphx 16)](#medtb16)
-* [MESS (Neo Geo CDZ)](#mess-neocdz)
 * [Mupen64plus](#mupen64plus)
+* [MESS (Neo Geo CDZ)](#mess-neocdz)
 * [PPSSPP](#ppsspp)
 * [Stella](#stella)
 * [XBMC](#xbmc)
@@ -55,6 +56,20 @@ Quick Save State (Left-Thumbstick click), requires slot number 0-9!
 Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 
+<a name="medgba"></a>
+***
+##### Mednafen (GBA)
+````
+Primary Control: Joystick  
+A (B)  
+B (A)  
+Start (Start)  
+Select (Select)  
+Exit emulator (Guide)  
+Quick Save State (Left-Thumbstick click)  
+Quick Load State (Right-Thumstick click)  
+````
+
 <a name="medgbc"></a>
 ***
 ##### Mednafen (GBC)
@@ -68,21 +83,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
-<a name="medsnes"></a>
-***
-##### Mednafen (SNES)
-````
-Primary Control: Joystick
-A (B)
-B (A)
-X (Y)
-Y (X)
-Start (Start)
-Select (Select)
-Exit emulator (Guide)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
-````
+
 <a name="mednes"></a>
 ***
 ##### Mednafen (NES)
@@ -96,6 +97,47 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
+
+<a name="medpsx"></a>
+***
+##### Mednafen (PSX) (_Beta ONLY!!!_)
+**DualShock Controller Notes:**
+Mednafen does not officially support save or laod states, and also, due to the Dualshock analog configuration using those stick button presses, this function is disabled. The PS button still exits the game as expected.
+
+To swap between the digital pad and the Dualshock analog mode, You have to use a combination of buttons to toggle it instead. When Select, Start, and all four shoulder buttons are held down for about 1 second, the mode will toggle. Games that support the DualShock configuration from the start, should* default already to the correct mode. If not, you can try to toggle to it.
+
+````
+Primary Control: DualShock Analog / Digital Pad
+Dpad enabled
+Triangle (Y)
+Square (X)
+X (A)
+Circle (B)
+L1 (LB)
+R1 (RB)
+L2 (LT)
+R2 (RT)
+L3 (Left Joystick Click)
+R3 (Right Joystick Click)
+Start (Start)
+Select (Select)
+Exit emulator (Guide)
+````
+
+<a name="medgg"></a>
+***
+##### Mednafen (Sega Game Gear)
+````
+Primary Control: Joystick
+Button 1 (A)  
+Button 2 (B)  
+Start (Start)  
+Select (Select)  
+Exit emulator (Guide)  
+Quick Save State (Left-Thumbstick click)  
+Quick Load State (Right-Thumstick click)  
+````
+
 <a name="medgen"></a>
 ***
 ##### Mednafen (Sega Genesis)
@@ -125,32 +167,23 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
-<a name="medgba"></a>
+
+<a name="medsnes"></a>
 ***
-##### Mednafen (GBA)
-````
-Primary Control: Joystick  
-A (B)  
-B (A)  
-Start (Start)  
-Select (Select)  
-Exit emulator (Guide)  
-Quick Save State (Left-Thumbstick click)  
-Quick Load State (Right-Thumstick click)  
-````
-<a name="medgg"></a>
-***
-##### Mednafen (Sega Game Gear)
+##### Mednafen (SNES)
 ````
 Primary Control: Joystick
-Button 1 (A)  
-Button 2 (B)  
-Start (Start)  
-Select (Select)  
-Exit emulator (Guide)  
-Quick Save State (Left-Thumbstick click)  
-Quick Load State (Right-Thumstick click)  
+A (B)
+B (A)
+X (Y)
+Y (X)
+Start (Start)
+Select (Select)
+Exit emulator (Guide)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
+
 <a name="medtb16"></a>
 ***
 ##### Mednafen (TurboGraphx 16)
