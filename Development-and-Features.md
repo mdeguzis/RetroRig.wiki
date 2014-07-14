@@ -79,14 +79,12 @@ Goals for 0.9.1 release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
-* Startup/play button testing/fixes (high-priority)
 * Establish Ubuntu PPA for XBMC custom package, at a minimum
 * Update RCB with Staging/Master (if ready) skin changes for Maximinimalism  
   (You can see a preview of what that may look like [here](http://i.imgur.com/SbJwh4I.png))
 * Add Steam launcher to RetorRig's home screen (Steam doesn't like my gamepad configs, needs testing)
 * Keyboard support if folks want it? Intended for gamepads, but why not? Would need demand
 * Gather more minions and awesome people :)
-* Add notice/option to download and place MAME artwork from EmuMovies service.
 * Now that XBMC will get the SteamOS treatment, add module to hook into SteamOS for ultimate awesome-sauce
 * Provide video driver switcher for emulators
 * Repackage Ubuntu 14.04 LTS into a new distribution???
