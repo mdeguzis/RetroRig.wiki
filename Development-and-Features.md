@@ -8,7 +8,7 @@
 <a name="dev"></a>
 ***
 ### Development Cycle
-Generally speaking "unstable" release marks are odd numbers, "stable" release marks are well...stable. The master branch is considered the most stable, but beta versions that feel "comfortable" can have these version numbers too.
+Generally speaking "unstable" release marks are odd numbers, "stable" release marks are well...stable. The master branch is considered the most stable, but beta versions that feel "comfortable" can have these version numbers too. Sometimes, an "rc", aka a "release candidate" may show up, where I feel things are fairly good, but still need some verification.
 
 **Version notation:**    
 [0.0.0], denoting [milestone.subrelease.fixes]
