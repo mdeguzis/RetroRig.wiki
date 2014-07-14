@@ -37,4 +37,12 @@ The RetroRig project makes several code changes to XBMC to avoid a few scenarios
 * Hotplugging support for controllers
 * Dual-Screen support
 
+##### Hanging on start/exit, RCB Launch hangs
+One reason why XBMC did not launch the RCB Pyhton script before we corrected it, and why it is later on it could not be reliably terminated , was an interference with a different python thread named `service xbmc.versioncheck`. In general, XBMC implements one Pyhton interpreter, that handles multiple threads. To perform an action on one of its threads, such as starting or stopping them, XBMC needs to get a global lock on the Pyhton interpreter. If this lock is not released by one of the python threads, all other threads will be blocked. 
+
+The actual hanging on exit occurred on PyEval_ReleaseLock. The broken play button was caused by PyEval_AcquireLock. The XBMC version check was interferring with RCB, likely due to us changing thing internally in XBMC itself. 
+
+##### RCB Home Screen Theme (maximinimalism)
+To avoid the skin reverting and locking up, the add-on updater service had to be stopped. Like above with XBMC, RetroRig assumes the risk and responsibility for updating and upgrading XBMC and RCB themselves. This was a necessary move to enable a lot of the custom features we use.
+
 Much of what is currently done can be found the current [Debugging file-set](http://www.libregeek.org/RetroRig/xbmc/debuggingXBMC_20140705/). In the future, this and more may be subject to change.
