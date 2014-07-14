@@ -3,6 +3,7 @@
 * [How RetroRig treats XBMC](#retroxbmc)
 * [The XBMC binaries](#binaries)
 * [Changes to XBMC source code](#sourecode)
+* [Patch files and changes](#changes)
 
 # <a name="about"></a>
 ###  About XBMC
@@ -45,4 +46,6 @@ The actual hanging on exit occurred on PyEval_ReleaseLock. The broken play butto
 ##### RCB Home Screen Theme (maximinimalism)
 To avoid the skin reverting and locking up, the add-on updater service had to be stopped. Like above with XBMC, RetroRig assumes the risk and responsibility for updating and upgrading XBMC and RCB themselves. This was a necessary move to enable a lot of the custom features we use.
 
+# <a name="changes"></a>
+###  Path files and changes
 Much of what is currently done can be found the current [Debugging file-set](http://www.libregeek.org/RetroRig/xbmc/debuggingXBMC_20140705/). In the future, this and more may be subject to change.
