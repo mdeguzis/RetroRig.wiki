@@ -109,6 +109,7 @@ The vbox-beta branch is a bit unstable and some emulators don't work quite right
 If you end up becoming a contributor to this project, there are several resources I must first point you to, if you are not already privy to them:
 * [Git Cheat Sheet](https://github.com/github/training-materials/blob/master/downloads/github-git-cheat-sheet.pdf?raw=true)
 * [Git Basic Branching and Merging](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging)
+* [Git Fetch and Merge: Don't Pull](http://longair.net/blog/2009/04/16/git-fetch-and-merge/)
 * [Git Merge Tools: Merging via The GUI](http://www.gitguys.com/topics/merging-with-a-gui/)
 * [GitHub Training](https://training.github.com/)
 
