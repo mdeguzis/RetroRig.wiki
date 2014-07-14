@@ -7,6 +7,7 @@
 * [Testing/Debugging](#testing)
 * [Standard test checklist](#checklist)
 * [Using the alternative git branches](#branches)
+* [Merging code / pushing changes](#code)
 
 <a name="intro"></a>
 ***
@@ -102,4 +103,13 @@ When you "checkout" a new branch, the files in the source folder of RetroRig lit
 
 The vbox-beta branch is a bit unstable and some emulators don't work quite right. For the most part this branch is stale now, as most of the work goes into beta. The branch will likely go unused, or be deleted in the near future. You can refer Issue #18 for the current set of problems and potential fixes.  Please see the wiki for more
 
--pk
+<a name="branches"></a>
+***
+### Merging code / pushing changes
+If you end up becoming a contributor to this project, there are several resources I must first point you to, if you are not already privy to them:
+* [Git Cheat Sheet](https://github.com/github/training-materials/blob/master/downloads/github-git-cheat-sheet.pdf?raw=true)
+* [Git Basic Branching and Merging](http://git-scm.com/book/en/Git-Branching-Basic-Branching-and-Merging)
+* [Git Merge Tools: Merging via The GUI](http://www.gitguys.com/topics/merging-with-a-gui/)
+* [GitHub Training](https://training.github.com/)
+
+For all other questions, you can direct them to me, @ProfessorKaos64 via an issues request (concerning a pull request) or by contacting me via [libregeek.org](http://www.libregeek.org)
