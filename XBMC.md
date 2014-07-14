@@ -27,10 +27,14 @@ The general overview of how RetroRig functions is laid out as so:
 ***
 ###  The XBMC binaries
 A lot of work has and is being put into modifying XBMC for the needs of RetroRig (a log of credit must go to JC, a fellow contributor). In the beginning, XBMC was used in a plain since, but since then, patching has brought in the following features by way of repacking the Deb packages:
-* **Patch level 1** brought in gamepad hotplugging support , plus some version outputs.
-* **Patch level 2** brought changes from the github repo xbmc/fernetMenta, with the same changes as in patch level 1.
-* **Patch level 3** is much more complex, but in summary for now, brings dual-head support, SDL2 changes, fixes for exiting/starting XBMC and more.
-* **Patch level 4** brings in start/exit/RCB start fixes, fixes for the Unity Launcher icon, dual-head fixes, and a brand new dotfile to house RetroRig, rather than invade the user's current .xbmc dotfile.
+* **Patch level 1**    
+This initial patchset brought in gamepad hotplugging support , plus some version outputs.
+* **Patch level 2**    
+This patch brought changes from the github repo xbmc/fernetMenta, with the same changes as in patch level 1.
+* **Patch level 3**  
+This was a bit more complex, but in summary for now, brings dual-head support, SDL2 changes, fixes for exiting/starting XBMC and more.
+* **Patch level 4**  
+Patch level 4 brings in start/exit/RCB start fixes, fixes for the Unity Launcher icon, dual-head fixes, and a brand new dotfile to house RetroRig, rather than invade the user's current .xbmc dotfile.
 
 In due time, more will be explained here, but you can checkout some of the XBMC build scripts in the `supplimental/` folder of the repository.
 
