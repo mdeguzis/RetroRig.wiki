@@ -42,7 +42,7 @@ Please see the links in the [Additional Reading](#readmore) section below for mo
 <a name="gamepad"></a>
 ***
 ###  Editing the Gamepad Controls
-Currently, the support gamepads allow the configuration menu to either be called with `TAB` or with the `Left Trigger` on the gamepad (`L2` for PS3 Controllers). Here, you can reassign buttons or correct any control you want.
+Currently, the support gamepads allow the configuration menu to either be called with `TAB` or with the `Right Trigger` on the gamepad (`R2` for PS3 Controllers). Here, you can reassign buttons or correct any control you want.
 
 <a name="bios"></a>
 ***
