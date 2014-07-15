@@ -4,7 +4,7 @@
 * [Mednafen (GBA)](#medgba)
 * [Mednafen (GBC)](#medgbc)
 * [Mednafen (NES)](#mednes)
-* [Mednafen (PSX)](#medpsx) (Beta ONLY!!!)
+* [Mednafen (PSX)](#medpsx)
 * [Mednafen (Sega Game Gear)](#medgg)
 * [Mednafen (Sega Genesis)](#medgen)
 * [Mednafen (Sega Master System)](#medsms)
@@ -100,7 +100,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="medpsx"></a>
 ***
-##### Mednafen (PSX) (_Beta ONLY!!!_)
+##### Mednafen (PSX)
 **DualShock Controller Notes:**
 Mednafen does not officially support save or laod states, and also, due to the Dualshock analog configuration using those stick button presses, this function is disabled. The PS button still exits the game as expected.
 
