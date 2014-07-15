@@ -48,7 +48,6 @@ For the time being, the RetroRig development phases fall into place as follows:
 * RetroRig uses it's own dotfile (.retrorig) so folks can still use regular ol' XBMC without issue
 * XBMC version based on fernetMenta/xbmc
 * Dual-head support with new XBMC version
-* Backup/restore old configuration folders
 
 ##### Settings features
 * Load ROMs
@@ -57,6 +56,7 @@ For the time being, the RetroRig development phases fall into place as follows:
 * BIOS loader for emulators that require it
 * BIOS checker for existing emulators
 * Enable XBMC session to boot directly to XBMC without Unity (beta, unstable)
+* Backup/restore old configuration folders
 
 <a name="nextup"></a>
 ***
@@ -66,16 +66,31 @@ For the time being, the RetroRig development phases fall into place as follows:
 The current release is: **0.9.1**    
 Next release is: **unknown**    
 
-Goals for 0.9.1 release:
+Goals for next release:
+
+* Branch the master into a Debian branch and modify the installer to run on Debian x86_64
+* Code cleanup in master branch
+* Remove uneeded branches
 
 <a name="current"></a>
 ***
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
-* Branch the master into a Debian branch and modify the installer to run on Debian x86_64
-* Code cleanup in master branch
-* Remove uneeded branches
+* Establish Ubuntu PPA for XBMC custom package, at a minimum
+* Update RCB with Staging/Master (if ready) skin changes for Maximinimalism
+(You can see a preview of what that may look like here)
+* Add Steam launcher to RetorRig's home screen (Steam doesn't like my gamepad configs, needs testing)
+* Keyboard support if folks want it? Intended for gamepads, but why not? Would need demand
+* Gather more minions and awesome people :)
+* Now that XBMC will get the SteamOS treatment, add module to hook into SteamOS for ultimate awesome-sauce
+* Provide video driver switcher for emulators
+* Repackage Ubuntu 14.04 LTS into a new distribution???
+* Install option to send error logs libreek/developers?
+* Install option to copy down documentation for tools and emulators?
+* Allow control of RetroRig script in XBMC with gamepad? Possible?
+
+
 
 <a name="requests"></a>
 ***
