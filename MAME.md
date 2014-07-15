@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About](#about)
 * [Running Games Under MAME](#games)
+* [Editing the Gamepad Controls](#gamepad)
 * [RetroRig settings for MAME](#settings)
 * [Additional Reading](#readmore)
 
@@ -31,6 +32,10 @@ Within XBMC, this binary call is executed:
 ````
 /usr/games/mame %ROM%
 ````
+<a name="gamepad"></a>
+***
+###  Editing the Gamepad Controls
+Currently, the support gamepads allow the configuration menu to either be called with `TAB` or with the `Right Trigger` on the gamepad (`R2` for PS3 Controllers). Here, you can reassign buttons or correct any control you want.
 
 <a name="settings"></a>
 ***
