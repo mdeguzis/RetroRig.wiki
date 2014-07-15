@@ -43,6 +43,12 @@ For the time being, the RetroRig development phases fall into place as follows:
 * Automatically start XBMC, then with custom home screen
 * Logging options for install
 * Unity configuration set during config-setup to lengthen screen timeout + remove screen lock
+* samba share for remote ROMs folder access
+* Quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
+* RetroRig uses it's own dotfile (.retrorig) so folks can still use regular ol' XBMC without issue
+* XBMC version based on fernetMenta/xbmc
+* Dual-head support with new XBMC version
+* Backup/restore old configuration folders
 
 ##### Settings features
 * Load ROMs
@@ -57,40 +63,19 @@ For the time being, the RetroRig development phases fall into place as follows:
 ### Next Release Goals
 **Note:** There are so many big changes coming to the next master branch release, that the version number will get a big bump up. Version numbers don't mean much to most, but I try to use them to denote the development stages (see "Version notation" above).
 
-The current release is: **0.8.0**    
-Next release is: **0.9.1**    
+The current release is: **0.9.1**    
+Next release is: **unknown**    
 
 Goals for 0.9.1 release:
-
-* (done) Add PSX/PS1 Support
-* (done) PS3 USB Controller support
-* (done) samba share for remote ROMs folder access
-* (done) Add quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
-* (done) Change .xbmc dot file to use .retrorig so folks can still use regular ol' XBMC without issue
-* (done) New XBMC version based on fernetMenta/xbmc
-* (done) Dual-head support with new XBMC version
-* (done) Establish testing checklist
-* (done) Correct XBMC stalling on start/exit  
-* (done) Correct play button not working
-* (done) Backup/restore old configuration folders
 
 <a name="current"></a>
 ***
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
-* Establish Ubuntu PPA for XBMC custom package, at a minimum
-* Update RCB with Staging/Master (if ready) skin changes for Maximinimalism  
-  (You can see a preview of what that may look like [here](http://i.imgur.com/SbJwh4I.png))
-* Add Steam launcher to RetorRig's home screen (Steam doesn't like my gamepad configs, needs testing)
-* Keyboard support if folks want it? Intended for gamepads, but why not? Would need demand
-* Gather more minions and awesome people :)
-* Now that XBMC will get the SteamOS treatment, add module to hook into SteamOS for ultimate awesome-sauce
-* Provide video driver switcher for emulators
-* Repackage Ubuntu 14.04 LTS into a new distribution???
-* Install option to send error logs libreek/developers?
-* Install option to copy down documentation for tools and emulators?
-* Allow control of RetroRig script in XBMC with gamepad? Possible?
+* Branch the master into a Debian branch and modify the installer to run on Debian x86_64
+* Code cleanup in master branch
+* Remove uneeded branches
 
 <a name="requests"></a>
 ***
