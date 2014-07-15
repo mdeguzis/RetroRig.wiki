@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About Mupen64plus](#about)
 * [Plugin configurations](#plugins)
+* [Adjusting Gamepad Controls](#gamepad)
 * [Other configuration modifications](#other)
 * [Running Games Under Mupen64Plus](#games)
 * [Additional Reading](#readmore)
@@ -20,6 +21,17 @@ Below is a summary of the current plugins I make use of. This list is not absolu
 * **Audio Plugin**: default (mupen64plus-audio-sdl.so)
 * **Input Plugin**: default (mupen64plus-input-sdl.so)
 * **RSP Plugin**: default (mupen64plus-rsp-hle.so)
+
+<a name="gamepad"></a>
+***
+###  Adjusting Gamepad Controls
+If you are unsatisfied with system controls for Mupen64Plus, you have a few options
+* Open an issues request with what you are asking for
+* Refer to the [Official Mupen64Plus wiki](http://code.google.com/p/mupen64plus/wiki/ControllerSetup) for controller editing
+* Download and install [m64py](m64py.sourceforge.net), a graphical front-end for Mupen64Plus
+* Accept the current control set
+* Curl up into a ball and weep 
+* Or, you could use the Konami code.
 
 <a name="other"></a>
 ***
