@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About](#about)
 * [Running Games Under PPSSPP](#games)
+* [Editing the Gamepad Controls](#gamepad)
 * [Default Graphics Settings](#graphics)
 * [Current Bugs/Troubleshooting](#bugs)
 * [Additional Reading](#readmore)
@@ -28,6 +29,10 @@ This means the game launches in full-screen, and pressing the main controller bu
 ````
 $HOME/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml
 ````
+<a name="gamepad"></a>
+***
+###  Editing the Gamepad Controls
+Currently, the PS Button / Xbox Guide button will exit the emulator, due to the use of the `--escape-exit` option being use in Rom Collection Browser. If you wish to edit the controls, hit the context menu button, hit the X button for the 360 Controller, Square for PS3 Controller, or C on the keyboard. Choose "Edit ROM Collection," and navigate to "Launch options." Remove the `--escape-exit` option for the PSP system. You can now make use of the menu. I didn't think anyone would be messing with these controls, due to the close adherence to the controller layouts already.
 
 <a name="graphics"></a>
 ***
