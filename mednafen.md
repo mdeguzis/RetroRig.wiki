@@ -35,7 +35,7 @@ If you are unsatisfied with system controls for Mednafen, here are some handy ti
 <a name="bios"></a>
 ***
 ###  BIOS Files
-The PSX support (BETA only at the moment) requires you to place the correct BIOS image files in the correct location. This location is currently set in the mednafen configuration file as `RetroRig/BIOS/Mednafen`. DO NOT rename other revisions/regions of the BIOS to match the expected filenames, or you'll likely cause emulation glitches.
+The PSX support requires you to place the correct BIOS image files in the correct location. This location is currently set in the mednafen configuration file as `RetroRig/BIOS/Mednafen`. DO NOT rename other revisions/regions of the BIOS to match the expected filenames, or you'll likely cause emulation glitches.
 
 The only [acceptable rename](http://mednafen.sourceforge.net/documentation/psx.html#Section_firmware_bios) is noted below:
 
