@@ -1,16 +1,19 @@
 ### Table of Contents
 * [About Mednafen](#about)
 * [Pre-configured changes for RetroRig](#preconfig)
+* [Adjusting Gamepad Controls](#gamepad)
 * [BIOS Files](#bios)
 * [SDL2 Support](#sdl2)
 
-# <a name="about"></a>
+<a name="about"></a>
+***
 ###  About Mednafen
 Mednafen is an OpenGL and SDL multi-system free software wrapper that bundles various third-party emulation cores into a single package, and is driven by command-line input. It is distributed under the terms of the GNU General Public License.
 
 Mednafen is an acronym for "My Emulator Doesn't Need A Frickin' Excellent Name" and was before known as Nintencer. Mednafen has RetroArch/Libretro port.
 
-# <a name="preconfig"></a>
+<a name="preconfig"></a>
+***
 ###  Pre-configured changes for RetroRig
 This section will expand in the future, but I will briefly go over what I change in the default configuration file.
 * Pre-configured control mappings
@@ -20,7 +23,17 @@ This section will expand in the future, but I will briefly go over what I change
 * Exit via Esc (normal operation, but done with gamepad)
 * OpenGL video scalers and shaders configured for best results (always changing). Most use 'ipsharpner` and `hq2x`
 
-# <a name="bios"></a>
+<a name="gamepad"></a>
+***
+###  Adjusting Gamepad Controls
+If you are unsatisfied with system controls for Mednafen, here are some handy tips:
+* `F1` will show the help
+* `ALT`+`SHIFT`+`1` will reconfiguring controls for player 1
+* `CTRL`+`SHIFT`+`1` will change the gamepad type
+* `ALT`+`F2` will remap a control function
+
+<a name="bios"></a>
+***
 ###  BIOS Files
 The PSX support (BETA only at the moment) requires you to place the correct BIOS image files in the correct location. This location is currently set in the mednafen configuration file as `RetroRig/BIOS/Mednafen`. DO NOT rename other revisions/regions of the BIOS to match the expected filenames, or you'll likely cause emulation glitches.
 
