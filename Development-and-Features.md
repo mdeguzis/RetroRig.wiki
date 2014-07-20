@@ -8,6 +8,7 @@
 <a name="dev"></a>
 ***
 ### Development Cycle
+
 Generally speaking "unstable" release marks are odd numbers, "stable" release marks are well...stable. The master branch is considered the most stable, but beta versions that feel "comfortable" can have these version numbers too. Sometimes, an "rc", aka a "release candidate" may show up, where I feel things are fairly good, but still need some verification.
 
 **Version notation:**    
@@ -64,19 +65,23 @@ For the time being, the RetroRig development phases fall into place as follows:
 **Note:** There are so many big changes coming to the next master branch release, that the version number will get a big bump up. Version numbers don't mean much to most, but I try to use them to denote the development stages (see "Version notation" above).
 
 The current release is: **0.9.1**    
-Next release is: **unknown**    
+Next release is: **9.3** 
 
 Goals for next release:
 
-* Branch the master into a Debian branch and modify the installer to run on Debian x86_64
 * Code cleanup in master branch
 * Remove uneeded branches
+* Add experimental SDL2 support for Mednafen
+* Fullscreen/windowed fixes for ROM Collection Browser
+* Sound driver fixes for Mednafen
+* qjoypad fixes
 
 <a name="current"></a>
 ***
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
+* Debian support
 * Establish Ubuntu PPA for XBMC custom package, at a minimum
 * Update RCB with Staging/Master (if ready) skin changes for Maximinimalism
 (You can see a preview of what that may look like here)
