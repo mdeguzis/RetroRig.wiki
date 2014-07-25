@@ -70,12 +70,16 @@ You can also download a zip file or by other means on the github page.
 
 <a name="bios"></a>
 ### BIOS Files:
+A short note from PK: I will **not** provide any BIOS/ROM files for systems that require them. It is far too much a legal gray area I will not step into. Please to not request or report games not launching with the systems noted below if you have not placed your BIOS files in the right locations.
+
 **Please Note:**  
 The following consoles/emulators require BIOS files to function:
 
 * Neo-Geo CDZ (MESS)
+* PS1/PSX (Mednafen)
+* Various MAME titles (MAME)
 
-In order to use these emulators, you must place the require zip file containing the necessary files into the BIOS/[emulator] folder" For example, for Neo-Geo CDZ, place the zip file "neocdz.zip" into the BIOS/MESS" folder. Please see external documenation section for help on naming the zip files, and caveats to watch out for. You can use the "BIOS checker" feature of the settings menu to verify any available ROM sets. 
+In order to use these emulators, you must place the require zip file containing the necessary files into the `RetroRig/BIOS/[emulator]` folder, or within the ROMs directory for that system. Both paths can be used interchangably. For example, for Neo-Geo CDZ, place the zip file "neocdz.zip" into the BIOS/MESS" folder. Please see external documenation wiki section for help on naming the zip files, and caveats to watch out for. You can use the "BIOS checker" feature of the settings menu to verify any available ROM sets. 
 
 ##### MESS BIOS Files:
 You may run `mess [system_name] -verify` on the command line to do the same as what the BIOS checker does internally for MESS. For example, for Neo-Geo CDZ, run `mess neocdz -verify` Take note that MESS uses a single dash mark, unlike most common Unix/Linux commands, which use two dash marks (with a single dash to separate words).
