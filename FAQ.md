@@ -1,19 +1,14 @@
 ### Table of contents
-* [Why can't I have this as an XBMC addon, or keep all my configs?](#xbmc)
+* [Why do I have to have so many systems in the RCB list?](#rcblist)
 * [Why isn't X console supported?] (#unsupported)
 * [When will feature X come out?](#features)
 * [Why don't I just load XBMC+RCB myself?](#whyretro)
 * [Should I use branch X over the master branch?](#branches)
 
-<a name="xbmc"></a>
+<a name="rcblist"></a>
 ***
-### Why can't I have this as an XBMC addon, or keep all my configs?
-
-First, you have to understand where I came from in making this. I took an old pc, installed, configured, testing, dreamed, and daydreamed some more...leading to this. My intention before this was just to backup my configs to git. What it turned into, was RetroRig. I have looked into XBMC addon structures, and it seems doable, but it kinda goes against the spirit of what I set out to make: an easy "jumpstart" for RetroGamers with old or unused x66_64 PC's lying around. An addon already exists, which I make use of, called Rom Collection Browser. I am merely making that, and many other components speak to eachother, and come pre-configured.
-
-Second, an attempt to "remake" RetroPie (which in spirit is what I wanted to, am doing) would also have been nice, but I chose XBMC+RCB for several reasons. ROM Collection Browser has so many things I can do, from extensive configuration, clean and comprehensive XML files, to modular design. I think RetroArch/libretro/emulation station is superb, and it is true that you can chuck your ROMs into [0-9][A-Z] subfolders, which I have done so for my hundreds of MAME titles. I just felt that RCB went above this, and handles configurations in-place very well (without having to go into an ASCII configuration file to tweak many settings). I very much appreciate and applaud the work RetroPie/RetroArch/libretro/emulationstation has done. RetroPie still lives on my main Pi to this day.
-
-As far as configs/dotfile go for the components involved, that just made the beta on 20140707, and will transition to the master branch soon. RetroRig will soon use its own dotfile (`.retrorig`), with the exception of `.qjoypad`, which has to be in the user's home directory, due to it starting before RetroRig does. I thank you for your patience.
+### Why do I have to have so many systems in the RCB list?
+The plan was, in the past, to maintain an eventual "core" of 15 or so systems in the list. This is still undecided on if this will be a "core set" with the option in the settings to "expand all systems," or simply instruct users to delete the ROM collections they don't want to see (which is incredibly easy). This also hinges on some unfinished RCB support in the Maximinimalism XBMC skin the project uses as well.
 
 <a name="unsupported"></a>
 ***
