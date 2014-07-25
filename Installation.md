@@ -71,7 +71,8 @@ You can also download a zip file or by other means on the github page.
 <a name="bios"></a>
 ***
 ### BIOS Files:
-A short note from PK: I will **not** provide any BIOS/ROM files for systems that require them. It is far too much a legal gray area I will not step into. Please to not request or report games not launching with the systems noted below if you have not placed your BIOS files in the right locations.
+**A short note from PK: ** 
+I will not provide any BIOS/ROM files for systems that require them. It is far too much a legal gray area I will not step into. Please to not request or report games not launching with the systems noted below if you have not placed your BIOS files in the right locations.
 
 **Please Note:**  
 The following consoles/emulators require BIOS files to function:
