@@ -65,16 +65,22 @@ For the time being, the RetroRig development phases fall into place as follows:
 **Note:** There are so many big changes coming to the next master branch release, that the version number will get a big bump up. Version numbers don't mean much to most, but I try to use them to denote the development stages (see "Version notation" above).
 
 The current release is: **0.9.1**    
-Next release is: **9.3** 
+Next release is: **9.5** 
 
 Goals for next release:
 
 * Code cleanup in master branch
 * Remove uneeded branches
+* XBMC core code changes to allow RCB to act more console like
+* XBMC splash screen with RetroRig tag
+* Debian packaging control file for RetroRig
+* XBMC Display fixes
 * Add experimental SDL2 support for Mednafen
+* Updates to RCB code from SVN
+* Layout change for RCB
+* Hotpluggable qjoypad profiles for RCB to allow modular control designs for obscure emulators
 * Fullscreen/windowed fixes for ROM Collection Browser
-* Sound driver fixes for Mednafen
-* qjoypad fixes
+* Sound driver fixes for Mednafen (SDL drive support under SDL2)
 
 <a name="current"></a>
 ***
