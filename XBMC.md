@@ -40,7 +40,7 @@ if [ "$controllertype" = "xbox360_wireless" ]; then
           controllerAvailable=`lsusb | grep Xbox 360 Wireless`
           if [ "$controllerAvailable" != "$oldControllerAvailable" ]; then
             echo "Restarting xboxdrv services"
-            **sudo /usr/sbin/service xboxdrv restart**
+            sudo /usr/sbin/service xboxdrv restart
             killall xbmc.bin -SIGUSR1
           fi
  fi
