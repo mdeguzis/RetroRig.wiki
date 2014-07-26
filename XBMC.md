@@ -1,8 +1,9 @@
 ### Table of Contents
 * [About XBMC](#about)
 * [How RetroRig treats XBMC](#retroxbmc)
+* [Changes to /etc/sudoers](#sudo)
 * [The XBMC binaries](#binaries)
-* [Changes to XBMC source code](#sourecode)
+* [Changes to XBMC source code](#sourcecode)
 * [Patch files and changes](#changes)
 
 <a name="about"></a>
@@ -23,6 +24,29 @@ The general overview of how RetroRig functions is laid out as so:
 * `xbmc-retrorig` kicks off as our main XBMC piece, settings custom code for our own dotfile and handling debug information for RetroRig by way of the built-in XBMC logging functions
 * While our patched version of XBMC is running, a helper script called `gp_autodetect` sits in the background, interfacing with XBMC when a controller is connected/disconnected, so that users can still use XBMC if their controller "goes to sleep."
 
+<a name="sudo"></a>
+***
+###  Changes to /etc/sudoers
+In order to allow hotplugging of controllers that make use of the xboxdrv userland module, RetroRig allows the xboxdrv service **only** to be restarted without prompting for a user password. The inserted lines are as follows:
+```
+# RetroRig specific allowances
+%sudo   ALL=NOPASSWD: /usr/sbin/service xboxdrv restart
+```
+This code is in use in `/usr/share/applications/gp_autodetect_xbmc.sh`. You can reference this example for the Xbox 360 wireless controller:
+```
+if [ "$controllertype" = "xbox360_wireless" ]; then
+          # check for Xbox360 USB Hub (wireless) Controller
+          oldControllerAvailable=$controllerAvailable
+          controllerAvailable=`lsusb | grep Xbox 360 Wireless`
+          if [ "$controllerAvailable" != "$oldControllerAvailable" ]; then
+            echo "Restarting xboxdrv services"
+            **sudo /usr/sbin/service xboxdrv restart**
+            killall xbmc.bin -SIGUSR1
+          fi
+ fi
+```
+The alternative is making users reboot if they unplug USB devices, and plug them back in. However, if more than one player wants to play a game, and the controller is connected, this allows a more console-like experience. Grievances and issues with this method can be addressed via an issues ticket.
+
 <a name="binaries"></a>
 ***
 ###  The XBMC binaries
@@ -38,7 +62,7 @@ Patch level 4 brings in start/exit/RCB start fixes, fixes for the Unity Launcher
 
 In due time, more will be explained here, but you can checkout some of the XBMC build scripts in the `supplimental/` folder of the repository.
 
-<a name="sourecode"></a>
+<a name="sourcecode"></a>
 ***
 ###  Changes to XBMC source code
 The RetroRig project makes several code changes to XBMC to avoid a few scenarios
