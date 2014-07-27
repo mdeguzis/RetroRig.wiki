@@ -31,7 +31,7 @@ For the time being, the RetroRig development phases fall into place as follows:
 
 ##### Main features
 
-* Hotplugging support in XBMC for support controllers
+* Hotplugging support in XBMC for supported wireless controllers
 * Patched XBMC version with improved logging when running RetroRig
 * Additional logging
 * Auto-install software, emulator configs, and required components
@@ -87,6 +87,7 @@ Goals for next release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
+* Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
 * Debian support
 * Establish Ubuntu PPA for XBMC custom package, at a minimum
 * Update RCB with Staging/Master (if ready) skin changes for Maximinimalism
