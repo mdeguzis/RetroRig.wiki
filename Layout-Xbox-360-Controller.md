@@ -234,7 +234,6 @@ Volume Up: Right joystick down
 Quick Save State (Left-Thumbstick click), requires slot number 0-9!
 Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
-***
 
 <a name="mupen64plus"></a>
 ***
@@ -294,6 +293,7 @@ Quick Load State (Right-Thumstick click)
 ````
 
 <a name="xbmc"></a>
+***
 #### XBMC Navigation
 Due to the dpad and triggers being mapped as buttons, the entire XML keyboard mapping file had to be rewritten.
 
