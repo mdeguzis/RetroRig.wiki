@@ -60,7 +60,7 @@ Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ***
 ##### Mednafen (GBA)
 ````
-Primary Control: Joystick  
+Primary Control: Dpad  
 A (B)  
 B (A)  
 Start (Start)  
@@ -74,7 +74,7 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### Mednafen (GBC)
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 A (B)
 B (A)
 Start (Start)
@@ -88,7 +88,7 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### Mednafen (NES)
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 A (B)
 B (A)
 Start (Start)
@@ -127,7 +127,7 @@ Exit emulator (Guide)
 ***
 ##### Mednafen (Sega Game Gear)
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 Button 1 (A)  
 Button 2 (B)  
 Start (Start)  
@@ -141,7 +141,7 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### Mednafen (Sega Genesis)
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 A (A)
 B (A)
 C (B)
@@ -151,6 +151,7 @@ Z (RT)
 Start (Start)
 Select (Select)
 Exit emulator (Guide)
+Mode (L2)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
@@ -158,7 +159,7 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### Mednafen (Sega Master System)
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 1/Start/Fire (A)
 2 (B)
 Pause (Start)
@@ -171,7 +172,7 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### Mednafen (SNES)
 ````
-Primary Control: Joystick
+Primary Control: Dpad
 A (B)
 B (A)
 X (Y)
@@ -188,8 +189,8 @@ Quick Load State (Right-Thumstick click)
 ##### Mednafen (TurboGraphx 16)
 **Note:** This layout uses the "[PC Engine Duo Controller](http://www.libregeek.org/wp-content/uploads/2014/06/turbographx16-PC-Engine-Duo.jpg)"
 ````
-Primary Control: Joystick
-Mode Select (Dpad Up)
+Primary Control: Dpad
+Mode Select (LT)
 Run (Start)
 Select (Select)
 I (B)
@@ -281,8 +282,8 @@ Quick Load State (Right-Thumstick click)
 ##### Stella
 
 ````
-Primary Control: Joystick
-Paddle Game Control: Joystick left/right
+Primary Control: Dpad
+Paddle Game Control: Dpad
 Fire (A)
 Booster top trigger (B)
 Select (Start)
