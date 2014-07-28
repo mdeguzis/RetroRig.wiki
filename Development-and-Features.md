@@ -65,7 +65,7 @@ For the time being, the RetroRig development phases fall into place as follows:
 **Note:** There are so many big changes coming to the next master branch release, that the version number will get a big bump up. Version numbers don't mean much to most, but I try to use them to denote the development stages (see "Version notation" above).
 
 The current release is: **0.9.1**    
-Next release is: **9.5** 
+Next release is: **0.9.5** 
 
 Goals for next release:
 
@@ -89,7 +89,7 @@ This section notes some features I would like to implement. No "release date" wi
 
 * Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
 * Debian support
-* Establish Ubuntu PPA for XBMC custom package, at a minimum
+* Establish Ubuntu PPA for all custom packages
 * Update RCB with Staging/Master (if ready) skin changes for Maximinimalism
 (You can see a preview of what that may look like here)
 * Add Steam launcher to RetorRig's home screen (Steam doesn't like my gamepad configs, needs testing)
