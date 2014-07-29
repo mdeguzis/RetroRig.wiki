@@ -139,6 +139,7 @@ Quick Load State (Right-Thumstick click)
 <a name="medgen"></a>
 ***
 ##### Mednafen (Sega Genesis System)
+This configuration uses the 6-button controller type.
 ````
 Primary Control: Dpad
 A (○ circle)
