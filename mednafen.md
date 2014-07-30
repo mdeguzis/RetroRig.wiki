@@ -72,4 +72,4 @@ mednafen (0.9.36.2.1) trusty; urgency=medium
 ```
 In the above Debian strucure, the additional ".1" suffix added to the original package name denotes our patch level.
 
-For all other PPA information, please see the [PPA Information](https://github.com/ProfessorKaos64/RetroRig/wiki/PPA)wiki page.
+For all other PPA information, please see the [PPA Information](https://github.com/ProfessorKaos64/RetroRig/wiki/PPA) wiki page.
