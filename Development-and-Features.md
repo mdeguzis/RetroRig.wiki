@@ -71,6 +71,7 @@ Goals for next release:
 
 * Code cleanup in master branch
 * Remove uneeded branches
+* Major fixes to PS3 Bluetooth pairing to accurately set correct MAC Address/ID for external programs that require it
 * XBMC core code changes to allow RCB to act more console like
 * XBMC splash screen with RetroRig tag
 * Debian packaging control file for RetroRig
