@@ -87,6 +87,7 @@ Goals for next release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
+* Support for the Dolphin emulator (Gamecube) - looks promising.
 * Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
 * Debian support
 * Establish Ubuntu PPA for all custom packages
