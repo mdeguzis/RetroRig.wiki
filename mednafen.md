@@ -4,6 +4,7 @@
 * [Adjusting Gamepad Controls](#gamepad)
 * [BIOS Files](#bios)
 * [SDL2 Support](#sdl2)
+* [Ubuntu PPA packages - beta only](#ppa)
 
 <a name="about"></a>
 ***
@@ -53,3 +54,20 @@ The filenames listed below are per default psx.bios_* settings.
 # <a name="sdl2"></a>
 ###  SDL2 Support
 This is currently in progress in the beta to better take advantage of key features of the development library, most notably dual-display support and relative position specification.
+
+<a name="ppa"></a>
+***
+###  About Mednafen
+Starting in the beta branch, RetroRig colloborators are in the beginning stages of offering a PPA to provide our custom pacakges. The struture of Mednafens package follows:
+```
+Accepted:
+OK: mednafen_0.9.36.2.1.orig.tar.bz2
+OK: mednafen_0.9.36.2.1.debian.tar.gz
+OK: mednafen_0.9.36.2.1.dsc
+-> Component: main Section: games
+
+mednafen (0.9.36.2.1) trusty; urgency=medium
+
+* patched for SDL2 and added dual-head support
+```
+In the above Debian strucure, the additional ".1" suffix added to the original package name denotes our patch level.
