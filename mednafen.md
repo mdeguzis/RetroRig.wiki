@@ -62,7 +62,8 @@ Atari Lynx emulation requires the 512-byte Lynx boot ROM image, named as "lynxbo
 
 For more information, please see the [Mednafen documentation website](http://mednafen.sourceforge.net/documentation/).
 
-# <a name="sdl2"></a>
+<a name="sdl2"></a>
+***
 ###  SDL2 Support
 This is currently in progress in the beta to better take advantage of key features of the development library, most notably dual-display support and relative position specification.
 
