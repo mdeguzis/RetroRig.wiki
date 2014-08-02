@@ -1,6 +1,7 @@
 ### Controller Layout: Playstation 3 Sixaxis Controller
 
 * [MAME](#mame)
+* [Mednafen (Atari Lynx)](#medlynx)
 * [Mednafen (GBA)](#medgba)
 * [Mednafen (GBC)](#medgbc)
 * [Mednafen (NES)](#mednes)
@@ -54,6 +55,24 @@ Volume Up: Right joystick down
 Quick Save State (Left-Thumbstick click), requires slot number 0-9!
 Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
+
+<a name="medlynx"></a>
+***
+##### Mednafen (Atari Lynx)
+This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
+```
+Primary control: Dpad
+B (inner) (× cross)
+A (outer) (○ circle)
+Option 1 (upper): R1
+Option 2 (lower): R2
+Pause (Start)
+Select (Select)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
 
 <a name="medgbc"></a>
 ***
