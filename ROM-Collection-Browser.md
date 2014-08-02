@@ -109,7 +109,14 @@ RCB accepts many formats for emulators, as well as many launch flags and options
 Emulator in use: Stella  
 Emulator parameters: %ROM%    
 Accepted formats for ROMs: *.bin  
-Notes:  
+Notes:
+ 
+***
+#### Atari 2600
+Emulator in use: Mednafen  
+Emulator parameters: %ROM%    
+Accepted formats for ROMs: *.lnx  
+Notes:  Requires BIOS bios files, see [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen)
 
 ***
 #### Game Boy Color  
@@ -166,7 +173,7 @@ Notes:
 Emulator in use: mednafen    
 Emulator parameters: %ROM%  
 Accepted formats for ROMs: *.cue  
-Notes: You must specify .toc or .cue (with .bin or .img) file, if you use .bin directly, it will recognize how genesis/megadrive rom.   
+Notes: You must specify .toc or .cue (with .bin or .img) file, if you use .bin directly, it will recognize how genesis/megadrive rom. Requires BIOS bios files, see [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen)
 
 ***
 #### Super Nintendo Entertainment System
