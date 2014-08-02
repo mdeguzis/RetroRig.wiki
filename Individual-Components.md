@@ -13,7 +13,7 @@ Here you can find a current list of the individual components used for RetroRig.
 ### Individual components
 
 * [XBMC](https://github.com/ProfessorKaos64/RetroRig/wiki/XBMC)
-* [ROM Collection Browser](https://github.com/ProfessorKaos64/RetroRig/wiki/romcollectionbrowser)
+* [ROM Collection Browser](https://github.com/ProfessorKaos64/RetroRig/wiki/ROM-Collection-Browser)
 * [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen)
 * [Mupen64plus](https://github.com/ProfessorKaos64/RetroRig/wiki/mupen64plus)
 * [Stella](https://github.com/ProfessorKaos64/RetroRig/wiki/stella)
