@@ -10,20 +10,12 @@
 <a name="consoles"></a>
 ***
 ### Supported Consoles
-The console listing below is included the default installation set of RetroRig. I realize that, over time, the list may get long enough that scrolling the systems in ROM Collection Browser will get annoying. In that light, an options menu will eventually surface for "Add Additional Emulators to RCB." I imagine this will be a checklist, where you can select whatelse to add. The current list below should reflect what I feel are a good spread of systems for most users, or by request. I am going to try and keep the list to 12 entries, with that number and set of consoles up for debate (please submit an issue ticket).
+The console listing below is included the default installation set of RetroRig. I realize that, over time, the list may get long enough that scrolling the systems in ROM Collection Browser will get annoying. In that light, an options menu will eventually surface for "Add Additional Emulators to RCB." I imagine this will be a checklist, where you can select what else to add. The current list below should reflect what I feel are a good spread of systems for most users, or by request. I am going to try and keep the list to 12 entries, with that number and set of consoles up for debate (please submit an issue ticket).
 
-* Atari 2600
-* Game Boy Color
-* Game Boy Advance
-* MAME
-* Neo Geo CDZ (US)
-* Nintendo Entertainment System
-* Nintendo 64
-* Sega Master System
-* Sega Genesis
-* Sony Playstation Portable (PSP)
-* Super Nintendo Entertainment System
-* TurboGrafx 16 PC-Engine
+Not every system below is included on every Linux platform/distribution RetroRig supports. Some may function better on one distribution, or worse on another, depending on how it was packaged or compiled. If you see a system missing, you can either submit an Issues ticket, or contact me via [LibreGeek.org](http://www.libregeek.org).
+
+* [Systems supported under Ubuntu](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Ubuntu)
+* [Systems supported under Debian Wheezy (beta only)](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Debian-Wheezy_
 
 <a name="gamepads"></a>
 ***
@@ -48,15 +40,22 @@ sudo apt-get install dialog git figlet
 
 RetroRig will try to install the pre-requisites for you (for instance, if you download the zip archive), but if you experience any issues starting the script,enusre they exist with the CLI commands 'which [pkg_name]" where [pkg_name] is the application.
 
-##### To clone this repo via the CLI:
+To clone this repo via the CLI:
+
+`git clone https://github.com/ProfessorKaos64/RetroRig`
+
+To install:
 ````
-git clone https://github.com/ProfessorKaos64/RetroRig
-````
-##### To install:
-````
-cd RetroRig  
+cd RetroRig
+git checkout <platform>  
 sudo ./retrorig_setup.sh
 ````
+
+Substitute `<platform>` with your Linux distribution. See the branches pulldown menu for all available options.You can also download a zip file or by other means on the github page.
+
+## Updating
+The retrorig_setup.sh script also currently contains mechanisms to upgrade Ubuntu, update the
+emulator binaries, update our patched XBMC version, and also a way to pull the latest files from github.
 It is a good idea to load your [ROMs](https://github.com/ProfessorKaos64/RetroRig/wiki/ROMs) ahead of time. If you do not, SSH accessed can be enabled in the settings menu, or you can simply use your graphical folder browser to transfer them in the respective folder under $HOME/Games/ROMs.
 
 ##### Loading ROMs  
