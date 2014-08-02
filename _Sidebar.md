@@ -9,6 +9,7 @@
 * [FAQ](https://github.com/ProfessorKaos64/RetroRig/wiki/FAQ)
 * [Helping Out](https://github.com/ProfessorKaos64/RetroRig/wiki/Helping-out)
 * [External Documentation](https://github.com/ProfessorKaos64/RetroRig/wiki/External-Docs)
+* [Emulator Resource Page](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulator-Resource-Page)
 
 ##### Quick Links
 * [Gamepad Layouts](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts)
