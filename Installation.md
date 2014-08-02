@@ -54,19 +54,16 @@ sudo ./retrorig_setup.sh
 
 Substitute `<platform>` with your Linux distribution. See the branches pulldown menu for all available options.You can also download a zip file or by other means on the github page.
 
+You can also download a zip file or by other means on the github page.
+
 ## Updating
 The retrorig_setup.sh script also currently contains mechanisms to upgrade Ubuntu, update the
 emulator binaries, update our patched XBMC version, and also a way to pull the latest files from github.
 It is a good idea to load your [ROMs](https://github.com/ProfessorKaos64/RetroRig/wiki/ROMs) ahead of time. If you do not, SSH accessed can be enabled in the settings menu, or you can simply use your graphical folder browser to transfer them in the respective folder under $HOME/Games/ROMs.
 
-##### Loading ROMs  
-ROM Collection Browser (possibly due to the preset config.xml) will seem to freeze if you attempt to import games for a system that has no ROMs in it's respective folder. In this respect, it is best to choose the particular system you wish to load ROMs for that you have added only. On first boot if you only have 1 console type to import, and just some games there, import only that. If you have no ROMs whatsover in **any** folder, the importer will stall. In any case, how are you going to game when you have no games? I kid, I kid!
-
-I am doing my best to find a way around this.
-
 sudo access is needed for updates, installs, and folder creation. If you wish, you can review the script code beforehand to see what sudo does.You can also choose to just copy configuration filesfrom each folder if you wish to just steal some notes on how to setup the emulators. Please reference the issues area on Github for current issues, or the release-roadmap for upcoming items.
 
-You can also download a zip file or by other means on the github page.
+##### Loading ROMs  
 
 <a name="bios"></a>
 ***
@@ -79,9 +76,12 @@ The following consoles/emulators require BIOS files to function:
 
 * Neo-Geo CDZ (MESS)
 * PS1/PSX (Mednafen)
+* Atari Lynx (Mednafen)
 * Various MAME titles (MAME)
 
-In order to use these emulators, you must place the require zip file containing the necessary files into the `RetroRig/BIOS/[emulator]` folder, or within the ROMs directory for that system. Both paths can be used interchangably. For example, for Neo-Geo CDZ, place the zip file "neocdz.zip" into the BIOS/MESS" folder. Please see external documenation wiki section for help on naming the zip files, and caveats to watch out for. You can use the "BIOS checker" feature of the settings menu to verify any available ROM sets. 
+In order to use these emulators, you must place the required zip file containing the necessary files into the `RetroRig/BIOS/[emulator]` folder, or within the ROMs directory for that system. Both paths can be used interchangeably. For example, for Neo-Geo CDZ, place the zip file "neocdz.zip" into the BIOS/MESS" folder. Please see external documentation wiki section for help on naming the zip files, and caveats to watch out for. You can use the "BIOS checker" feature of the settings menu to verify any available ROM sets. 
+
+Please refer to the given consoles wiki page under [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components) for more.
 
 ##### MESS BIOS Files:
 You may run `mess [system_name] -verify` on the command line to do the same as what the BIOS checker does internally for MESS. For example, for Neo-Geo CDZ, run `mess neocdz -verify` Take note that MESS uses a single dash mark, unlike most common Unix/Linux commands, which use two dash marks (with a single dash to separate words).
