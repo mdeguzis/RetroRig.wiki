@@ -1,6 +1,7 @@
 ### Controller Layout: Xbox 360
 
 * [MAME](#mame)
+* [Mednafen (Atari Lynx)](#medlynx)
 * [Mednafen (GBA)](#medgba)
 * [Mednafen (GBC)](#medgbc)
 * [Mednafen (NES)](#mednes)
@@ -54,6 +55,23 @@ Volume Up: Right joystick up
 Volume Up: Right joystick down
 Quick Save State (Left-Thumbstick click), requires slot number 0-9!
 Quick Load State (Right-Thumstick click), requires slot number 0-9!
+````
+
+<a name="medlynx"></a>
+***
+##### Mednafen (Atari Lynx)
+This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
+```
+Primary control: Dpad
+B (inner) (A)
+A (outer) (B)
+Option 1 (upper): RB
+Option 2 (lower): RT
+Pause (Start)
+Select (Select)
+Exit emulator (Guide)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
 
 <a name="medgba"></a>
