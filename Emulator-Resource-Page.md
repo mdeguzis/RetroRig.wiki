@@ -34,4 +34,4 @@ This wiki entry will serve as a resource to locate emulators, if you so wish to 
 <a name="general"></a>
 ***
 ### General Lists
-[Linux Game Database](http://www.lgdb.org/emulators)
+* [Linux Game Database](http://www.lgdb.org/emulators)
