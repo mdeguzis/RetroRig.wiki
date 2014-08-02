@@ -2,6 +2,7 @@
 * [About] (#about)
 * [Ubuntu Console Emulators] (#ubuntu)
 * [Debian Console Emulators] (#debian)
+* [General Lists](#general)
 
 <a name="about"></a>
 ***
@@ -29,3 +30,8 @@ This wiki entry will serve as a resource to locate emulators, if you so wish to 
 (Atari Lynx, GBC, GBA, Neo-Geo Pocket, NES, SNES, PC-FX,Sega Genesis, Sega Master System, PSX/PS1, Virtual Boy, and Wonderswan)
 * [Mupen64Plus](https://code.google.com/p/mupen64plus/)  
 (Nintendo 64) 
+
+<a name="general"></a>
+***
+### General Lists
+[Linux Game Database](http://www.lgdb.org/emulators)
