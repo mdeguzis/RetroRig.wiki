@@ -1,4 +1,4 @@
-### Supported game consoles under Ubuntu
+### Supported game consoles under Debian Wheezy
 ***
 * Atari 2600
 * Game Boy Color
