@@ -36,6 +36,10 @@ If you are unsatisfied with system controls for Mednafen, here are some handy ti
 <a name="bios"></a>
 ***
 ###  BIOS Files
+
+Some consoles require bios files be placed in the RetroRig/BIOS/Mednafen folder or the Mednafen ROMs folder. Please reference the below list for some help.
+
+##### PSX/PS1
 The PSX support requires you to place the correct BIOS image files in the correct location. This location is currently set in the mednafen configuration file as `RetroRig/BIOS/Mednafen`. DO NOT rename other revisions/regions of the BIOS to match the expected filenames, or you'll likely cause emulation glitches.
 
 The only [acceptable rename](http://mednafen.sourceforge.net/documentation/psx.html#Section_firmware_bios) is noted below:
@@ -50,6 +54,11 @@ SCPH-5501 BIOS image. Required for North America/US-region games. Reportedly the
 SCPH-5502 BIOS image. Required for Europe-region games.
 
 The filenames listed below are per default psx.bios_* settings. 
+
+##### Atari Lynx
+Atari Lynx emulation requires the 512-byte Lynx boot ROM image, named as "lynxboot.img", and placed in the Mednafen base directory. 
+
+For more information, please see the [Mednafen documentation website](http://mednafen.sourceforge.net/documentation/).
 
 # <a name="sdl2"></a>
 ###  SDL2 Support
