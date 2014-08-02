@@ -21,8 +21,9 @@ Not every system below is included on every Linux platform/distribution RetroRig
 ***
 ### Supported Gamepads
 * Xbox 360 Controller (wireless)
-* Xbox 360 Controller (wired, **beta**)
-* Playstation 3 Sixaxis (Bluetooth, **beta**) 
+* Xbox 360 Controller (wired)
+* Playstation 3 Sixaxis (Bluetooth) 
+* Playstation 3 Sixaxis (Wired) 
 
 Please refer to the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) section of the wiki for supported and unsupported controller documentation, including button mappings and layouts for the emulators.
 
