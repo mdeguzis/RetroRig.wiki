@@ -14,10 +14,12 @@ This wiki entry will serve as a resource to locate emulators, if you so wish to 
 ***
 ### Ubuntu Console Emulators
 
-* [Mednafen](http://mednafen.sourceforge.net/) (Atari Lynx, GBC, GBA, Neo-Geo Pocket, NES, SNES, PC-FX,Sega Genesis, Sega Master System, PSX/PS1, Virtual Boy, and Wonderswan) 
+* [Mednafen](http://mednafen.sourceforge.net/)  
+(Atari Lynx, GBC, GBA, Neo-Geo Pocket, NES, SNES, PC-FX,Sega Genesis, Sega Master System, PSX/PS1, Virtual Boy, and Wonderswan) 
 
 <a name="debian"></a>
 ***
 ### Debian Console Emulators
 
-* [Mednafen](http://mednafen.sourceforge.net/) (Atari Lynx, GBC, GBA, Neo-Geo Pocket, NES, SNES, PC-FX,Sega Genesis, Sega Master System, PSX/PS1, Virtual Boy, and Wonderswan) 
+* [Mednafen](http://mednafen.sourceforge.net/)  
+(Atari Lynx, GBC, GBA, Neo-Geo Pocket, NES, SNES, PC-FX,Sega Genesis, Sega Master System, PSX/PS1, Virtual Boy, and Wonderswan) 
