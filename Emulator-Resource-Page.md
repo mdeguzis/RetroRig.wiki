@@ -16,10 +16,16 @@ This wiki entry will serve as a resource to locate emulators, if you so wish to 
 
 * [Mednafen](http://mednafen.sourceforge.net/)  
 (Atari Lynx, GBC, GBA, Neo-Geo Pocket, NES, SNES, PC-FX,Sega Genesis, Sega Master System, PSX/PS1, Virtual Boy, and Wonderswan) 
+* [Mupen64Plus](https://code.google.com/p/mupen64plus/)  
+(Nintendo 64) 
+* [Stella](http://stella.sourceforge.net/)  
+(Atari 2600)
 
 <a name="debian"></a>
 ***
 ### Debian Console Emulators
 
 * [Mednafen](http://mednafen.sourceforge.net/)  
-(Atari Lynx, GBC, GBA, Neo-Geo Pocket, NES, SNES, PC-FX,Sega Genesis, Sega Master System, PSX/PS1, Virtual Boy, and Wonderswan) 
+(Atari Lynx, GBC, GBA, Neo-Geo Pocket, NES, SNES, PC-FX,Sega Genesis, Sega Master System, PSX/PS1, Virtual Boy, and Wonderswan)
+* [Mupen64Plus](https://code.google.com/p/mupen64plus/)  
+(Nintendo 64) 
