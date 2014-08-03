@@ -1,5 +1,6 @@
 ### Controller Layout: Xbox 360
 
+* [Dolphin (Gamecube)](#gamecube)
 * [MAME](#mame)
 * [Mednafen (Atari Lynx)](#medlynx)
 * [Mednafen (GBA)](#medgba)
@@ -16,6 +17,24 @@
 * [PPSSPP](#ppsspp)
 * [Stella](#stella)
 * [XBMC](#xbmc)
+
+<a name="gamecube"></a>
+***
+##### Dolphin (Gamecube)
+````
+Primary Control: Joystick
+A (A)
+B (X)
+Y (Y)
+X (B)
+Z (RB)
+L (LT)
+R (RT)
+Start (Start)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+Exit emulator (Guide)
+````
 
 <a name="mame"></a>
 ***
