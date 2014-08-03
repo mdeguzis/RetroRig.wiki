@@ -18,6 +18,7 @@
 * [Stella](#stella)
 * [XBMC](#xbmc)
 
+<a name="gamecube"></a>
 ***
 ##### Dolphin (Gamecube)
 **DualShock Controller USB Users:**  
