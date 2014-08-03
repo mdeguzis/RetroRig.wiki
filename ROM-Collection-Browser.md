@@ -112,7 +112,7 @@ Accepted formats for ROMs: *.bin
 Notes:
  
 ***
-#### Atari 2600
+#### Atari Lynx
 Emulator in use: Mednafen  
 Emulator parameters: %ROM%    
 Accepted formats for ROMs: *.lnx  
