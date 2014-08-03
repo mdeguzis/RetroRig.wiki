@@ -147,6 +147,13 @@ Accepted formats for ROMs: *.cue
 Notes: Requires BIOS files be placed under RetroRig/BIOS/MESS  
 
 ***
+#### Nintendo Gamecube
+Emulator in use: mess  
+Emulator parameters: -b -e "%ROM%"     
+Accepted formats for ROMs: *.iso   
+Notes:  
+
+***
 #### Nintendo 64
 Emulator in use: mupen64plus  
 Emulator parameters: %ROM%   
