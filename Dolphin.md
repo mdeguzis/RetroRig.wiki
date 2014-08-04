@@ -1,3 +1,21 @@
-Placeholder page for Dolphin wiki page:
+### Table of Contents
+* [About Dolphin](#about)
+* [Games with multiple discs](#multidisc)
+* [SDL Keymap codes](#sdlkeys)
 
-SDL_keysym.h is the SDL keymap file in the source code
+<a name="about"></a>
+***
+###  About Dolphin
+Dolphin is a free and open-source emulator of Nintendo GameCube, Wii and Triforce that runs on Windows, OS X, Linux, and Android. It was the first emulator to successfully run commercial Nintendo GameCube and Wii games, and is the only emulator capable of running commercial Wii games. Its name refers to the development codename for the GameCube.
+
+<a name="multidisc"></a>
+***
+###  Games with multiple discs
+Games with more than one disc must be swapped with the hotkey assigned to the controller (see [Gamepad Layouts](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts). This will bring up a file browser window, which unfortunately means you must use a keyboard or mouse to select the second disc. I am doing my best to find a way around this. I understand this goes against my vision of having RetroRig completely gamepad friendly, but it will still allow those 2 disc games to function in ROM Collection browser.
+
+Please bear with me until I seek a solution on this.
+
+<a name="sdlkeys"></a>
+***
+###  SDL Keymap codes
+SDL_keysym.h is the SDL keymap file in the source code.
