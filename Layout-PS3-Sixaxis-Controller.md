@@ -33,7 +33,7 @@ Z (R1)
 L (L2)
 R (R2)
 Start (Start)
-Swap Discs (L1) - unfortunately, this requires a keyboard or mouse for now
+Swap Discs (Keyboard "C") - unfortunately, this requires a keyboard or mouse for now
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 Exit emulator (PS Button)
