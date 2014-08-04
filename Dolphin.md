@@ -11,7 +11,7 @@ Dolphin is a free and open-source emulator of Nintendo GameCube, Wii and Triforc
 <a name="multidisc"></a>
 ***
 ###  Games with multiple discs
-Games with more than one disc must be swapped with the hotkey assigned to the controller (see [Gamepad Layouts](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts). This will bring up a file browser window, which unfortunately means you must use a keyboard or mouse to select the second disc. I am doing my best to find a way around this. I understand this goes against my vision of having RetroRig completely gamepad friendly, but it will still allow those 2 disc games to function in ROM Collection browser.
+Games with more than one disc must be swapped with the letter "C" hotkey. This will bring up a file browser window, which unfortunately means you must use a keyboard or mouse to select the second disc. I am doing my best to find a way around this. I understand this goes against my vision of having RetroRig completely gamepad friendly, but it will still allow those 2 disc games to function in ROM Collection browser.
 
 Please bear with me until I seek a solution on this.
 
