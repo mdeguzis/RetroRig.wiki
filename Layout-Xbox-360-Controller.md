@@ -31,6 +31,7 @@ Z (RB)
 L (LT)
 R (RT)
 Start (Start)
+Swap discs (LB) - Unfortunately, this requires a keyboard or mouse for now.
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 Exit emulator (Guide)
