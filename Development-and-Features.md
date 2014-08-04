@@ -69,6 +69,8 @@ Next release is: **0.9.5**
 
 Goals for next release:
 
+* Support for the Dolphin emulator (Gamecube)
+* Support for the Atari Lynx
 * Code cleanup in master branch
 * Remove uneeded branches
 * Major fixes to PS3 Bluetooth pairing to accurately set correct MAC Address/ID for external programs that require it
@@ -88,7 +90,6 @@ Goals for next release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
-* Support for the Dolphin emulator (Gamecube) - looks promising.
 * Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
 * Debian support
 * Establish Ubuntu PPA for all custom packages
