@@ -16,12 +16,13 @@ Generally speaking "unstable" release marks are odd numbers, "stable" release ma
 
 For the time being, the RetroRig development phases fall into place as follows:
 * Release goal items and features are worked into the beta branch
-* Pull requests and Issue tickets are addressed as best possible
+* Beta is tested on fresh hardware, with minimal attention to VM's (unsupported)
 * Future release goals are considered within reason
-* Beta is testing on fresh hardware, with minimal attention to VM's (unsupported)
-* Beta is merged into Master Branch on github, aka "release day"
+* Feature Freeze
+* Pull requests and Issue tickets are addressed as best possible
+* Beta <platform> is merged into Master Branch on github, aka "release day"
 * Wiki is updated
-* Any user issues are addressed
+* Any user issues are addressed as a result of new version
 * New beta development resumes work
 * The amount of time from the first step to the last above is not fixed.
 
