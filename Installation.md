@@ -12,7 +12,7 @@
 ### Supported Consoles
 The console listing below is included the default installation set of RetroRig. I realize that, over time, the list may get long enough that scrolling the systems in ROM Collection Browser will get annoying. In that light, an options menu will eventually surface for "Add Additional Emulators to RCB." I imagine this will be a checklist, where you can select what else to add. The current list below should reflect what I feel are a good spread of systems for most users, or by request. I am going to try and keep the list to 12 entries, with that number and set of consoles up for debate (please submit an issue ticket).
 
-Not every system below is included on every Linux platform/distribution RetroRig supports. Some may function better on one distribution, or worse on another, depending on how it was packaged or compiled. If you see a system missing, you can either submit an Issues ticket, or contact me via [LibreGeek.org](http://www.libregeek.org).
+Not every system below is included on every Linux platform/distribution RetroRig supports. Some may function better on one distribution, or worse on another, depending on how it was packaged or compiled. If you see a system missing that you want, you can either submit an Issues ticket, or contact me via [LibreGeek.org](http://www.libregeek.org). Every bit helps, especially with quirky emulators.
 
 * [Systems supported under Ubuntu](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Ubuntu)
 * Systems supported under Debian Wheezy
