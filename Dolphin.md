@@ -18,4 +18,4 @@ Please bear with me until I seek a solution on this.
 <a name="sdlkeys"></a>
 ***
 ###  SDL Keymap codes
-SDL_keysym.h is the SDL keymap file in the source code.
+[SDL_keysym.h](https://github.com/mirror/dolphin-emu/blob/master/Externals/SDL/include/SDL_keysym.h) is the SDL keymap file in the source code. You can also find a dump of the text [here](https://gist.github.com/ProfessorKaos64/341b3fb64272345e37c2)
