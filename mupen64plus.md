@@ -59,7 +59,7 @@ Within XBMC, this binary call is executed:
 <a name="compatibility"></a>
 ***
 ### Game compatibility
-Some titles, mainly those that require or use the Nintendo 64 Expansion Pack, have better compatibility if you use the Glide64Mk2 video plugin, which is actually suggested on most forums and IRC. The graphics look far better with the default RetorRig setting of Glide64. A full game compatibility list can be found on the [Mupen64Plus Wiki](https://code.google.com/p/mupen64plus/wiki/GameCompatibility) page. In the end, it can be a trade off, a better looking game, or better compatibility?
+Some titles, mainly those that require or use the Nintendo 64 Expansion Pack, have better compatibility if you use the Glide64Mk2 video plugin, which is actually suggested on most forums and IRC. The graphics look far better with Glide64 and some of my presets in the config file, but compatibility is much more important, hence it being the default. A full game compatibility list can be found on the [Mupen64Plus Wiki](https://code.google.com/p/mupen64plus/wiki/GameCompatibility) page. In the end, it can be a trade off, a better looking game, or better compatibility?
 
 Available Plugsins are listed under `/usr/lib/x86_64-linux-gnu/mupen64plus`. You can change your plugin type as so:
 
