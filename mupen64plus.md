@@ -54,6 +54,21 @@ Within XBMC, this binary call is executed:
 ````
 /usr/games/mupen64plus %ROM%
 ````
+
+<a name="games"></a>
+***
+### Game compatibility
+Some titles, mainly those that require or use the Nintendo 64 Expansion Pack, have better compatibility if you use the Glide64Mk2 video plugin, which is actually suggested on most forums and IRC. The graphics look far better with the default RetorRig setting of Glide64. A full game compatibility list can be found on the [Mupen64Plus Wiki](https://code.google.com/p/mupen64plus/wiki/GameCompatibility) page. In the end, it can be a trade off, a better looking game, or better compatibility?
+
+Available Plugsins are listed under `/usr/lib/x86_64-linux-gnu/mupen64plus`. You can change your plugin type as so:
+
+**Line 309 of ~/.retrorig/.config/mupen64plus/mupen64plus.cfg**
+```
+VideoPlugin = "mupen64plus-video-glide64mk2.so"
+```
+
+Change the value in quotes to what you wish to use.
+
 All settings are up for debate, and if you have any trouble, or would like any defaults changed, please let me know via an Issue ticket.
 
 <a name="readmore"></a>
