@@ -1,6 +1,6 @@
 ### Table of Contents
 * [About](#about)
-* [Background information](#background)
+* [Background information (Ubuntu)](#background)
 
 <a name="about"></a>
 ***
@@ -9,7 +9,7 @@ This section services to describe the desktop shortcut structure and how scripts
 
 <a name="background"></a>
 ***
-###  Background information
+###  Background information (Ubuntu)
 Unity sets the icon one of two ways:
 
 * It could launch the process with the launcher itself, in which case it's easy for it to determine the icon. This usually even works correctly for launcher scripts, which is good because they generally involve child processes.
