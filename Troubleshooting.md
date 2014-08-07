@@ -1,8 +1,17 @@
 ### Table of contents
+* [Why do I get a blank screen when RCB sits a while?](#rcbblank)
 * [Why is the artwork missing for console X?](#artwork)
 * [Help! XBMC freezes on start start/exit!](#freeze)
 * [Why can't I launch a Sega Genesis game?](#sega-launch)
 * [(VirtualBox) Help! I ran out of space for ROMs!](#vboxroms)
+
+<a name="rcbblank"></a>
+***
+### Why do I get a blank screen when RCB sits a while?
+![alt text](http://i.imgur.com/nrDFCUN.png "RCB Blank Screen")
+
+You sometimes may receive the above screen if RCB sits for an undetermined amount of time. The quick fix is to just back out the main RetroRig screen and then enter RCB (Rom Collection Browser) again. This issue is still being looked into. You can also references this [RCB developer ticket](
+https://code.google.com/p/romcollectionbrowser/issues/detail?id=150&q=blank%20screen&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary%20Modified) to follow the issue.
 
 <a name="artwork"></a>
 ***
@@ -25,7 +34,7 @@ For GBA games, the images pulled down from the online scrapers seem to be corrup
 <a name="freeze"></a>
 ***
 ### Help! XBMC freezes on start/exit!
-**This is now fixed in the Ubuntu beta branch(s)
+**This is now fixed in the Ubuntu beta branch(s)**
 
 This is a known issue (see issue [#45](https://github.com/ProfessorKaos64/RetroRig/issues/45)) with RetroRig. The hang on startup is not immediate until you try and press the _play button_. Myself and JC (a contributor to the project) are working actively to try and fix this annoying issue. It seems to be a skin issue, but we cannot rule that out. Performing a reboot, or killing the process, and finally restarting RetroRig solves the issue. What is happening is when XBMC loads or unloads the skin, or an image resource, it hangs.
 
