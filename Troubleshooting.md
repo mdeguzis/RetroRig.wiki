@@ -10,7 +10,9 @@
 ### Why do I get a blank screen when RCB sits a while?
 ![alt text](http://i.imgur.com/nrDFCUN.png "RCB Blank Screen")
 
-You sometimes may receive the above screen if RCB sits for an undetermined amount of time. The quick fix is to just back out the main RetroRig screen and then enter RCB (Rom Collection Browser) again. This issue is still being looked into. You can also references this [RCB developer ticket](
+You sometimes may receive the above screen if RCB sits for an undetermined amount of time. The quick fix is to just back out the main RetroRig screen and then enter RCB (Rom Collection Browser) again. This issue is still being looked into. 
+
+You may also references this [RCB developer ticket](
 https://code.google.com/p/romcollectionbrowser/issues/detail?id=150&q=blank%20screen&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary%20Modified) to follow the issue.
 
 <a name="artwork"></a>
