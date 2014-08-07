@@ -18,7 +18,7 @@ https://code.google.com/p/romcollectionbrowser/issues/detail?id=150&q=blank%20sc
 <a name="artwork"></a>
 ***
 ### Why is the artwork missing for console X?
-
+  
 **MAME**  
 For MAME games, the artwork files are way too huge. At some point I **may** place the artwork archive into a torrent file, but I am not sure about the legality of such a thing. Please see the corresponding Rom Collection Browser [wiki entry](https://code.google.com/p/romcollectionbrowser/wiki/HowToAddMAMEOffline) to add Artwork to the offline scraper currently implemented. If you don't care about the artwork, you can carry on :) In summary , place the applicable image types into the premade folders RetroRig already has:
 
