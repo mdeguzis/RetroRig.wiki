@@ -28,7 +28,7 @@ The curernt list of scraping websites (base on RCB's config.xml) is:
 * [www.archive.vg](http://www.archive.vg)
 * [www.mobygames.com](http://www.mobygames.com)
 * [www.giantbomb.com](http://www.giantbomb.com)
-* [www.maws.mameworld.info](http://www.maws.mameworld.info)
+* [www.maws.mameworld.info](http://www.mameworld.info/)
 
 Please refernce the [RCB Google page](https://code.google.com/p/romcollectionbrowser/wiki/ImportGames) on scrapers for more info. RetroRig does not maintain any of these scapers, and are solely maintained by the RCB developer.
 
