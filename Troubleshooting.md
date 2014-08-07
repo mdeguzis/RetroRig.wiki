@@ -20,7 +20,7 @@ https://code.google.com/p/romcollectionbrowser/issues/detail?id=150&q=blank%20sc
 ### Why is the artwork missing for console X?
 If you are missing some artwork for a game there are a few things you can try.
 
-**In General**  
+##### In General 
 If one game or just a few are missing artwork, head over to the one of the scapers actual website to make sure your game exists, and that it is **named correctly**. I can't tell you how many times I had a few characters different in a title and didn not have artwork pull correctly. You can also change the method of the scrapers when importing games. The default mode is "accurate." 
 
 The curernt list of scraping websites (base on RCB's config.xml) is:
@@ -32,7 +32,7 @@ The curernt list of scraping websites (base on RCB's config.xml) is:
 
 Please refernce the [RCB Google page](https://code.google.com/p/romcollectionbrowser/wiki/ImportGames) on scrapers for more info. RetroRig does not maintain any of these scapers, and are solely maintained by the RCB developer.
 
-**MAME**  
+##### MAME
 For MAME games, the artwork files are way too huge. At some point I **may** place the artwork archive into a torrent file, but I am not sure about the legality of such a thing. Please see the corresponding Rom Collection Browser [wiki entry](https://code.google.com/p/romcollectionbrowser/wiki/HowToAddMAMEOffline) to add Artwork to the offline scraper currently implemented. If you don't care about the artwork, you can carry on :) In summary , place the applicable image types into the premade folders RetroRig already has:
 
 * action   
@@ -42,7 +42,7 @@ For MAME games, the artwork files are way too huge. At some point I **may** plac
 * boxfront
 * gameplay
 
-**Game Boy Advance**  
+##### Game Boy Advance
 For GBA games, the images pulled down from the online scrapers seem to be corrupted. You can manually replace the photo in the `Arwork/GBA` folder, but the easiest workaround for now, is use the "giantbomb.com" scraper when importing your GBA games. To do this, hit the switch to "Change scrapers for this run" when importing **GBA games** (you don't need to do this for all games, and it may mess other games up). Change Scraper 1 to "giantbomb.com." This is a known issue and submitted to the RCB dev under [Issue 176](https://code.google.com/p/romcollectionbrowser/issues/detail?can=2&start=0&num=100&q=&colspec=ID%20Type%20Status%20Priority%20Milestone%20Owner%20Summary%20Modified&groupby=&sort=&id=176) 
 
 <a name="freeze"></a>
