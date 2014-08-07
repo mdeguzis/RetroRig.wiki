@@ -29,8 +29,7 @@ I am in a constant process to find the right "niche" of proper video scaling, fi
 
 Several settings are curated presets, which amounts to me trying to find a "sane default," to some degree. These are negotiable, and I will provide plugin/scaler/filter entries for these in the future, so folks can either change them in the RetroRig installer, or manually themselves. Since Mednafen will likely be the most used emulator on RetroRig, these settings may frequently change, so be sure to check back often.
 
-***
-##### Sega Game Gear
+##### Sega Game Gear (example of settings)
 
 * **gg.pixshader hq2x**  
   (Sharper Auto Interpolation)
