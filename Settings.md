@@ -35,17 +35,15 @@ Please refer to the [individual components](https://github.com/ProfessorKaos64/R
 
 Some emulator support custom resolutions, others only support filters/scalers/plugin configuration changes. Below is a current listing of both. The latter is not yet implemented.
 
-**Custom resolution support**
-````
-Mednafen
-Mupen64plus
-````
+**Custom direct resolution support**  
+* Mednafen
+* Mupen64plus
 
-**Filter/Scaler/Plugin Support**
-
-````
-Stella
-````
+**Filter/Scaler/Plugin Support**  
+* Stella
+* Dolphin
+* Mednafen
+* PPSSPP
 
 <a name="about-controllers"></a>
 ***
