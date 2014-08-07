@@ -15,8 +15,7 @@ This section serves as a statement to the current preset, adjustable, and future
 <a name="current"></a>
 ***
 ### Current settings
-
-* [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/Medafen)
+Please refer to the [individual components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components) page.
 
 <a name="currentadj"></a>
 ***
