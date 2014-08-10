@@ -18,11 +18,11 @@ Source: [Wikipedia](http://en.wikipedia.org/wiki/PCSX2)
 ***
 ###  System Requirements
 Known minimum system requirements encountered during testing include:
-* Capable Linux OS*
+* Capable Linux OS<sup>1</sup>
 * CPU that supports SSE2 (Pentium 4 and up, Athlon64 and up)
 * GPU that supports Pixel Shaders 2.0
 * 512mb RAM 
-* (Quite possibly) For Nvidia and AMD Graphics cards: Non-open source drivers**
+* (Quite possibly) For Nvidia and AMD Graphics cards: Non-open source drivers<sup>2</sup>
 
 Recommended
 * CPU: Intel Core 2 Duo @ 3.2ghz or better
@@ -30,8 +30,8 @@ Recommended
 * 1gb RAM
 
 ##### Maintainer Notes: 
-* This is subjective, most major distros will be fine, but the most popular distros should suffice.  
-** One thing I noticed during testing, is PCSX2 seemed to fail to run a game whatsoever when using am Nvidia graphics card, and the nouveau driver. In this sense, until confirmed by other testers and users, the suggestion will remain to use the proprietary drivers with graphics cards.
+<sup>1</sup> This is subjective, most major distros will be fine, but the most popular distros should suffice.  
+<sup>2</sup> One thing I noticed during testing, is PCSX2 seemed to fail to run a game whatsoever when using am Nvidia graphics card, and the nouveau driver. In this sense, until confirmed by other testers and users, the suggestion will remain to use the proprietary drivers with graphics cards.
 
 <a name="about"></a>
 ***
