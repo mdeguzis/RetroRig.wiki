@@ -1,5 +1,5 @@
 ### Table of Contents
-* [About Dolphin](#about)
+* [About AntiMicro](#about)
 * [System Requirements](#sysreq)
 * [Running Games with PCSX2 Under RetroRig](#running)
 
