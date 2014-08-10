@@ -37,4 +37,17 @@ Recommended
 <a name="about"></a>
 ***
 ###  Running Games with PCSX2 Under RetroRig
-It was quite an ordeal to find a cohesive solution to making PCSX2 gamepad-friendly and workable under RetroRig.
+It was quite an ordeal to find a cohesive solution to making PCSX2 gamepad-friendly and workable under RetroRig. The general process involves
+1. Copying the proper ini files as usual
+2. Including the utility antimicro (compiled form source) to handle modifier keys
+3. Juggling the proper key sequence to properly close PCSX2's main GUI window, due to the `--nogui` option ever exiting properly form a console launch.
+
+##### Antimcro
+You can review the below example files (PS3 Bluetooth) to see how antimicro is involed:
+* [RCB's config file](slexy.org/view/s23rtRvi4Q)
+* [Antimicro Settings](http://slexy.org/view/s21s0bl7lV)
+* [Antimicro Controller mapping](http://slexy.org/view/s2Ph2BEbdu)
+
+A comment in the controller mapping file denotes the SDL name is just for information purposes. Until further notice, this should mean that there is no need to swap out the MAC address. Further evidence of this is noted by when two controllers are connected to AntiMicro, there is no change to the file or two MAC ID's displayed. 
+
+AntiMicro will launch in a hidden mode when you launch a PS2 game. When you exit the PS2 game with RCB, Anti Micro performs a `ESC` + `CTRL` + `Q` key sequence wich exits the game (`Esc`), and then the PCSX2 window (`CTRL` + `Q`). This was deemed the most workable and safe solution. The PCSX2 will hover for about 1-2 seconds after exitint the game. I could not find a way to reduce this lag.
