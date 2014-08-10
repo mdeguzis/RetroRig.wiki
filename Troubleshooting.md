@@ -1,9 +1,24 @@
 ### Table of contents
+* [Why is the joystick so erratic or doesn't work?](#ps3usbjoy) 
 * [Why do I get a blank screen when RCB sits a while?](#rcbblank)
 * [Why is the artwork missing for console X?](#artwork)
 * [Help! XBMC freezes on start start/exit!](#freeze)
 * [Why can't I launch a Sega Genesis game?](#sega-launch)
 * [(VirtualBox) Help! I ran out of space for ROMs!](#vboxroms)
+
+<a name="ps3usbjoy"></a>
+***
+### Why is the joystick so erratic or doesn't work?
+This seems to be only a problem with Sony PS3 Sixaxis controllers when used over a USB connection. The axis behave and perform correctly in jstest-gtk, but some applications (such as PCSX2 and antimicro) do not report the axis correction, or some other issues is present. The issue may be with the version or usage of SDL1/2, but I am not sure. The eratic or incorrect behavior currently affects these systems:
+* PCSX (Playstaiton 2) - All buttons work, dpad works for game control, joystick axis has issues.
+
+Possibly solutions to calibrate the joystick axis are:
+* jscal
+* jscalibrate
+* antimicro
+* jstest
+
+Please see issue(s) #83 for more information
 
 <a name="rcbblank"></a>
 ***
