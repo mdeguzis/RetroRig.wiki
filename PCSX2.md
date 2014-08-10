@@ -31,6 +31,7 @@ Recommended
 
 ##### Maintainer Notes: 
 <sup>1</sup> This is subjective, most major distros will be fine, but the most popular distros should suffice.  
+
 <sup>2</sup> One thing I noticed during testing, is PCSX2 seemed to fail to run a game whatsoever when using am Nvidia graphics card, and the nouveau driver. In this sense, until confirmed by other testers and users, the suggestion will remain to use the proprietary drivers with graphics cards.
 
 <a name="about"></a>
