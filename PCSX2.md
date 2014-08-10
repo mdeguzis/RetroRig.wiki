@@ -42,7 +42,7 @@ It was quite an ordeal to find a cohesive solution to making PCSX2 gamepad-frien
 2. Including the utility antimicro (compiled form source) to handle modifier keys
 3. Juggling the proper key sequence to properly close PCSX2's main GUI window, due to the `--nogui` option ever exiting properly form a console launch.
 
-##### Antimcro
+##### Antimicro
 You can review the below example files (PS3 Bluetooth) to see how antimicro is involed:
 * [RCB's config file](slexy.org/view/s23rtRvi4Q)
 * [Antimicro Settings](http://slexy.org/view/s21s0bl7lV)
