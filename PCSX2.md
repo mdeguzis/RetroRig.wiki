@@ -1,5 +1,6 @@
 ### Table of Contents
 * [About Dolphin](#about)
+* [System Requirements](#sysreq)
 * [Running Games with PCSX2 Under RetroRig](#running)
 
 <a name="about"></a>
@@ -13,6 +14,26 @@ The main bottleneck in PS2 emulation is emulating the multi-processor PS2 on the
 
 Source: [Wikipedia](http://en.wikipedia.org/wiki/PCSX2)
 
+<a name="sysreq"></a>
+***
+###  System Requirements
+Known minimum system requirements encountered during testing include:
+* Capable Linux OS*
+* CPU that supports SSE2 (Pentium 4 and up, Athlon64 and up)
+* GPU that supports Pixel Shaders 2.0
+* 512mb RAM 
+* (Quite possibly) For Nvidia and AMD Graphics cards: Non-open source drivers**
+
+Recommended
+* CPU: Intel Core 2 Duo @ 3.2ghz or better
+* GPU: 8600gt or better
+* 1gb RAM
+
+##### Maintainer Notes: 
+* This is subjective, most major distros will be fine, but the most popular distros should suffice.  
+** One thing I noticed during testing, is PCSX2 seemed to fail to run a game whatsoever when using am Nvidia graphics card, and the nouveau driver. In this sense, until confirmed by other testers and users, the suggestion will remain to use the proprietary drivers with graphics cards.
+
 <a name="about"></a>
 ***
 ###  Running Games with PCSX2 Under RetroRig
+It was quite an ordeal to find a cohesive solution to making PCSX2 gamepad-friendly and workable under RetroRig.
