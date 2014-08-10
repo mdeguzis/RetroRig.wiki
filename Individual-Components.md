@@ -25,3 +25,4 @@ Here you can find a current list of the individual components used for RetroRig.
 * [MAME](https://github.com/ProfessorKaos64/RetroRig/wiki/mame)
 * [PPSSPP](https://github.com/ProfessorKaos64/RetroRig/wiki/ppsspp)
 * [Dolphin](https://github.com/ProfessorKaos64/RetroRig/wiki/Dolphin)
+* [PCSX2](https://github.com/ProfessorKaos64/RetroRig/wiki/PCSX2)
