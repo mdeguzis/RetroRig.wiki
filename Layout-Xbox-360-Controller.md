@@ -12,7 +12,7 @@
 * [Mednafen (Sega Master System)](#medsms)
 * [Mednafen (SNES)](#medsnes)
 * [Mednafen (TurboGraphx 16)](#medtb16)
-* [Mupen64plus](#mupen64plus)
+* [Mupen64plus (Nintendo 64)](#mupen64plus)
 * [MESS (Neo Geo CDZ)](#mess-neocdz)
 * [PCSX2 (Playstation 2)](#pcsx3)
 * [PPSSPP (Playstation Portable)](#ppsspp)
