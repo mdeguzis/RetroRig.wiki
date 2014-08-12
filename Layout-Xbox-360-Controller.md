@@ -14,8 +14,9 @@
 * [Mednafen (TurboGraphx 16)](#medtb16)
 * [Mupen64plus](#mupen64plus)
 * [MESS (Neo Geo CDZ)](#mess-neocdz)
-* [PPSSPP](#ppsspp)
-* [Stella](#stella)
+* [PCSX2 (Playstation 2)](#pcsx3)
+* [PPSSPP (Playstation Portable)](#ppsspp)
+* [Stella (Atari 2600)](#stella)
 * [XBMC](#xbmc)
 
 <a name="gamecube"></a>
@@ -276,11 +277,10 @@ Quick Load State (Right-Thumstick click), requires slot number 0-9!
 
 <a name="mupen64plus"></a>
 ***
-##### Mupen64Plus
+##### Mupen64Plus (Nintendo 64)
 
 ````
-Primary Control: Joystick
-Dpad enabled
+Primary Control: Joystick, Dpad
 A (A)
 B (X)
 C Buttons (Right Joystick)
@@ -293,10 +293,29 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
+<a name="pcsx2"></a>
+***
+##### PCSX2 (Playstation 2)
+
+````
+Primary Control: Joystick, Dpad
+Triangle (Y)
+Square (X)
+X (A)
+Circle (B)
+L (LB)
+R (RB)
+Fullscreen toggle (LT)
+Start (Start)
+Select (Select)
+Exit emulator (Guide) - 2 second delay to close GUI program after pressed
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
 
 <a name="ppsspp"></a>
 ***
-##### PPSSPP
+##### PPSSPP (Playstation Portable)
 
 ````
 Primary Control: Joystick
