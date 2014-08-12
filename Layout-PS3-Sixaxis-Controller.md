@@ -13,9 +13,10 @@
 * [Mednafen (SNES)](#medsnes)
 * [Mednafen (TurboGraphx 16)](#medtb16)
 * [MESS (Neo Geo CDZ)](#mess-neocdz)
-* [Mupen64plus](#mupen64plus)
-* [PPSSPP](#ppsspp)
-* [Stella](#stella)
+* [Mupen64plus (Nintendo 64)](#mupen64plus)
+* [PCSX2 (Playstation 2)](#pcsx2)
+* [PPSSPP (Playstation Portable)](#ppsspp)
+* [Stella (Atari 2600)](#stella)
 * [XBMC](#xbmc)
 
 <a name="gamecube"></a>
@@ -291,6 +292,26 @@ Z Trigger (R2)
 Start (Start)
 Select (Select)
 Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="pcsx2"></a>
+***
+##### PCSX2 (Playstation 2)
+````
+Primary Control: Joystick, Dpad
+△ triangle (△ triangle)
+□ square (□ square)
+× cross (× cross)
+○ circle (○ circle)
+L1 (L1)
+R2 (RR)
+R2 (R2)
+L2 (L2)
+Start (Start)
+Select (Select)
+Exit emulator (PS Button) - exit occurs roughly 2 seconds after button is pressed.
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
