@@ -1,5 +1,6 @@
 ### Table of Contents
 * [About AntiMicro](#about)
+* [Configuration File Locations](#config)
 * [System Requirements](#sysreq)
 * [Default Settings](#defaultgfx)
 * [Running Games with PCSX2 Under RetroRig](#running)
@@ -15,6 +16,7 @@ PCSX2, like its predecessor project PCSX (a PlayStation emulator), is based on a
 The main bottleneck in PS2 emulation is emulating the multi-processor PS2 on the PC x86 architecture. Although each processor can be emulated well on its own, accurately synchronizing them is very difficult.
 
 Source: [Wikipedia](http://en.wikipedia.org/wiki/PCSX2)
+
 
 <a name="sysreq"></a>
 ***
