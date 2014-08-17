@@ -29,6 +29,7 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * [PPSSPP](https://github.com/ProfessorKaos64/RetroRig/wiki/PPSSPP)
 * [PCSX2](https://github.com/ProfessorKaos64/RetroRig/wiki/PCSX2)
 * [Dolphin](https://github.com/ProfessorKaos64/RetroRig/wiki/Dolphin)
+* [AntiMicro](https://github.com/ProfessorKaos64/RetroRig/wiki/AntiMicro)
 
 <a name="misc-components"></a>
 ***
