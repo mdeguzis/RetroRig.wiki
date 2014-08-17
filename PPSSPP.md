@@ -38,7 +38,19 @@ Currently, the PS Button / Xbox Guide button will exit the emulator, due to the 
 ***
 ### Default Graphics Settings
 
-By default, PPSSPP has rather low graphical settings, so it can still run on crumby hardware. I have largely kept these settings to an extent. Simply run `/usr/bin/PPSSPP` and enter the Settings > Graphics menu. The best guide I have found thus far is the [Beginner's Guide](http://forums.ppsspp.org/showthread.php?tid=5352) on the PPSSPP forums. There you will find some very good recommended settings. 
+By default, PPSSPP has rather low graphical settings, so it can still run on crumby hardware. I have largely kept these settings to an extent. To modify these settings for RetroRig (until they are built into the settings menu), perform the following when not in ROM Collection Browser or RetroRig itself:
+
+`nano ~/.retrorig/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml`
+
+Locate the line:
+
+`<emulatorParams>--fullscreen --escape-exit "%ROM%"</emulatorParams>`
+
+Simply remove `--escape-exit` and relaunch RetroRig / ROM Collection Browser. Hitting the [hotkey assigned](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts) to you gamepad will now open the PPSSPP menu where you can update the graphics settings. The best guide I have found thus far is the [Beginner's Guide](http://forums.ppsspp.org/showthread.php?tid=5352) on the PPSSPP forums. There you will find some very good recommended settings. 
+
+Once you have your settings configured, you can re-insert the `--escape-exit` once you exit RetroRig.
+
+```
 
 By default, my implementation of PPSSPP includes these key settings:
 
