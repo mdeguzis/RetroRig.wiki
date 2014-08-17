@@ -63,5 +63,4 @@ In testing, games such as Mega Man X Collection and Metal Slug Anthology gave me
 * While the game is launched in RetroRig, perform `Alt`+`TAB` and select PCSX2. 
 * System > Pause
 * Config > Video (GS) > Plugin Settings
-* Ensure "Original PS2 Resolution" is set to `Native`
 * Texture Filtering set to `Off`
