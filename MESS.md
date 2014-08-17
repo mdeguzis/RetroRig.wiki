@@ -1,5 +1,6 @@
 ### Table of Contents
 * [About](#about)
+* [Configuration File Locations](#config)
 * [Running Games Under MESS](#games)
 * [Editing the Gamepad Controls](#gamepad)
 * [System BIOS files](#bios)
@@ -9,6 +10,14 @@
 ***
 ### About
 This section contains any supplimental documentation for running games using the MESS emulator in RetroRig. There is a TON of documentation for MESS on the [main website](www.mess.org), so this section serves only to help you run games with RetroRig, rather than blast you with information you don't need.
+
+<a name="config"></a>
+***
+###  Configuration File Locations
+The configuraiton files for this component are located at:
+```
+/home/your_user/.retrorig/.mess
+```
 
 <a name="games"></a>
 ***
