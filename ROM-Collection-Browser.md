@@ -25,7 +25,7 @@ The only thing to be aware of, is if you chooose to skip the game scrapers for o
 
 For all other information, please see the [RCB Google Code](https://code.google.com/p/romcollectionbrowser/) page.
 
-<name="manual"></a>
+<a name="manual"></a>
 ***
 ### Manaully editing RCB
 
@@ -105,7 +105,7 @@ Same as above, but a secondary area to change the layout.
 * **scraper name**  
 Here you can change the order of the scrapers or delete the ones already made. This mainly is for ordering, as you cannot just substitute a website name here.
 
-<name="formats"></a>
+<a name="formats"></a>
 ***
 ### Formats
 RCB accepts many formats for emulators, as well as many launch flags and options. Below is how RetroRig currently has these setup:
