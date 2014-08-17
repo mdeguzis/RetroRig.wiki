@@ -1,5 +1,6 @@
 ### Table of Contents
 * [About](#about)
+* [Configuration File Locations](#config)
 * [Running Games Under MAME](#games)
 * [Editing the Gamepad Controls](#gamepad)
 * [RetroRig settings for MAME](#settings)
@@ -11,6 +12,14 @@
 MAME (an acronym of Multiple Arcade Machine Emulator) is an emulator application designed to recreate the hardware of arcade game systems in software on modern personal computers and other platforms.The intention is to preserve gaming history by preventing vintage games from being lost or forgotten. The aim of MAME is to be a reference to the inner workings of the emulated arcade machines; the ability to actually play the games is considered "a nice side effect". Joystiq has listed MAME as an application that every gamer should have.
 
 The first public MAME release (0.1) was on February 5, 1997, by Nicola Salmoria. The emulator now supports over seven thousand unique games and ten thousand actual ROM image sets, though not all of the supported games are playable. The project is currently maintained by MESS project leader, Miodrag Milanovic.
+
+<a name="config"></a>
+***
+###  Configuration File Locations
+The configuraiton files for this component are located at:
+```
+/home/your_user/.retrorig/.mame
+```
 
 <a name="games"></a>
 ***
