@@ -1,5 +1,6 @@
 ### Table of Contents
 * [About xboxdrv](#about)
+* [Configuration File Locations](#config)
 * [Install](#install)
 * [Configuration](#config)
 
@@ -10,6 +11,15 @@ Xboxdrv is a Xbox/Xbox360 gamepad driver for Linux that works in
 userspace. It is an alternative to the xpad kernel driver and has
 support for Xbox1 gamepads, Xbox360 USB gamepads and Xbox360 wireless
 gamepads.
+
+<a name="config"></a>
+***
+###  Configuration File Locations
+The configuraiton files for this component are located at:
+```
+/etc/init.d/xboxdrv
+/etc/default/xboxdrv/
+```
 
 # <a name="install"</a>
 ### Installing
