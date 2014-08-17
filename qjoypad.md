@@ -1,5 +1,6 @@
 ### Table of Contents
 * [About qjoypad](#qjoypad)
+* [Configuration File Locations](#config)
 * [Setting up qjoypad](#setup)
 
 <a name="qjoypad"></a>
@@ -7,6 +8,14 @@
 ### A little bit about qjoypad
 
 For the life of me, I could not get xboxdrv to map to the keyboard keys (mainly I wanted Esc), without enabling the left joystick as a mouse cursor. If any of you know possible where I could have gone wrong, please let me know. In my HTPC project prior, I actually needed that feature. Because of this, qjoypad is bolted on additionally.
+
+<a name="config"></a>
+***
+###  Configuration File Locations
+The configuraiton files for this component are located at:
+```
+/home/your_user/.retrorig/.qjoypad3
+```
 
 <a name="setup"></a>
 ***
