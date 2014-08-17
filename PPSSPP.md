@@ -1,5 +1,6 @@
 ### Table of Contents
 * [About](#about)
+* [Configuration File Locations](#config)
 * [Running Games Under PPSSPP](#games)
 * [Editing the Gamepad Controls](#gamepad)
 * [Default Graphics Settings](#graphics)
@@ -14,6 +15,14 @@ PlayStation Portable Simulator Suitable for Playing Portably (PPSSPP) is a free 
 In order for this emulator to function properly, I had to integrate SDL support by compiling this from source with that component set, and a few others. No Ubuntu PPA seemed to give me this, but if I find one, or get around to making a .deb package or start a PPA, I will update the installer. Because this emulator is modular, I can literally paste the build folder on some other systems, and it functions just fine. Hats off to the developers for how they designed it.
 
 PSSPP can run your PSP games on your PC in full HD resolution, and play them on Android too. It can even upscale textures that would otherwise be too blurry as they were made for the small screen of the original PSP.
+
+<a name="config"></a>
+***
+###  Configuration File Locations
+The configuraiton files for this component are located at:
+```
+/home/your_user/.retrorig/.config/ppsspp/PSP/SYSTEM
+```
 
 <a name="games"></a>
 ***
