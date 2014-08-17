@@ -2,6 +2,7 @@
 * [About AntiMicro](#about)
 * [System Requirements](#sysreq)
 * [Running Games with PCSX2 Under RetroRig](#running)
+* [Troubleshooting](#troubleshooting)
 
 <a name="about"></a>
 ***
@@ -51,3 +52,16 @@ You can review the below example files (PS3 Bluetooth) to see how antimicro is i
 A comment in the controller mapping file denotes the SDL name is just for information purposes. Until further notice, this should mean that there is no need to swap out the MAC address. Further evidence of this is noted by when two controllers are connected to AntiMicro, there is no change to the file or two MAC ID's displayed. 
 
 AntiMicro will launch in a hidden mode when you launch a PS2 game. When you exit the PS2 game with RCB, Anti Micro performs a `ESC` + `CTRL` + `Q` key sequence wich exits the game (`Esc`), and then the PCSX2 window (`CTRL` + `Q`). This was deemed the most workable and safe solution. The PCSX2 will hover for about 1-2 seconds after exitint the game. I could not find a way to reduce this lag.
+
+<a name="troubleshooting"></a>
+***
+###  Troubleshooting
+There are a number of things to try and get more stable or perfect playback. Due to this emulator just being recently added, scenarios and fixes will show up here over time. Please consider beta testing RetroRig for us to help identify game compatibility.
+
+##### I get gridlines on my game(s)!!!
+In testing, games such as Mega Man X Collection and Metal Slug Anthology gave me this issue as well. Try these settings to correct your gridlines:
+* While the game is launched in RetroRig, perform `Alt`+`TAB` and select PCSX2. 
+* System > Pause
+* Config > Video (GS) > Plugin Settings
+* Ensure "Original PS2 Resolution" is set to `Native`
+* Texture Filtering set to `Off`
