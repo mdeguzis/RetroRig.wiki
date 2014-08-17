@@ -18,6 +18,8 @@
 * [Emulation Help (Fantasy Anime)](http://www.fantasyanime.com/emuhelp/emuhelp_zsnes.htm)
 * [MAME Help (Ubuntu wiki)](http://www.upubuntu.com/2012/10/how-to-install-mame-multiple-arcade.html)
 * [PSP Beginners Guide](http://forums.ppsspp.org/showthread.php?tid=5352)
+* [SDL Keysum.h](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CB8QFjAA&url=http%3A%2F%2Fwww.libsdl.org%2Frelease%2FSDL-1.2.15%2Finclude%2FSDL_keysym.h&ei=2vLvU9OhKoStyASPw4D4Ag&usg=AFQjCNF6236IT9TxS_30tq2QWXG6XVxtaQ&sig2=LNMT0hwhyOqjQA8VaRBgCw&bvm=bv.73231344,d.aWw)
+* [SDl keycode.h](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CB8QFjAA&url=http%3A%2F%2Fwww.libsdl.org%2Ftmp%2FSDL%2Finclude%2FSDL_keycode.h&ei=LfPvU6eLEcmryATu9YCgCA&usg=AFQjCNGVZ-OqyXtNTqYDu9MGmisZWA2sxw&sig2=bN0awzCdtsiLJFA4LfzgYw&bvm=bv.73231344,d.aWw)
 
 *** 
 ### Gamepad Help
