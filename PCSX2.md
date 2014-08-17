@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About AntiMicro](#about)
 * [System Requirements](#sysreq)
+* [Default Settings](#defaultgfx)
 * [Running Games with PCSX2 Under RetroRig](#running)
 * [Troubleshooting](#troubleshooting)
 
@@ -34,6 +35,22 @@ Recommended
 <sup>1</sup> This is subjective, most major distros will be fine, but the most popular distros should suffice.  
 
 <sup>2</sup> One thing I noticed during testing, is PCSX2 seemed to fail to run a game whatsoever when using am Nvidia graphics card, and the nouveau driver. In this sense, until confirmed by other testers and users, the suggestion will remain to use the proprietary drivers with graphics cards.
+
+
+<a name="defaultgfx"></a>
+***
+###  Default Settings
+There are number of tweaks I have made to PCSX2, and they will always be up for debate. Trying to find a good middle ground on hardware support and the game looking good is always a priority.
+
+##### Graphics (standard settings)
+* Renderer: OpenGL
+* Interlacing: Auto
+* OpenGL Internal Resolution: Custom Scaling (system resolution)
+* Fxaa shader: enabled
+* Shade boost: enabled (150, 50, 50)
+* Texture Filtering: On
+* Alpha Correction (FBA): enabled
+* Edge anti-aliasing (AA1): enabled
 
 <a name="about"></a>
 ***
