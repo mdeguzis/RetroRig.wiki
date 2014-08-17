@@ -6,7 +6,9 @@
 <a name="about"></a>
 ***
 ###  About
-Temporary Page - not yet complete. **This emulator is under review**
+Temporary Page - not yet complete. 
+
+**This emulator is under review**
 
 <a name="keymapping"></a>
 ***
