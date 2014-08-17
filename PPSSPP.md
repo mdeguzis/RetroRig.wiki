@@ -46,7 +46,7 @@ Locate the line:
 
 `<emulatorParams>--fullscreen --escape-exit "%ROM%"</emulatorParams>`
 
-Simply remove `--escape-exit` and relaunch RetroRig / ROM Collection Browser. Hitting the [hotkey assigned](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts) to you gamepad will now open the PPSSPP menu where you can update the graphics settings. The best guide I have found thus far is the [Beginner's Guide](http://forums.ppsspp.org/showthread.php?tid=5352) on the PPSSPP forums. There you will find some very good recommended settings. 
+Simply remove `--escape-exit` and relaunch RetroRig / ROM Collection Browser. Hitting the [hotkey assigned](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts) to your gamepad will now open the PPSSPP menu where you can update the graphics settings. The best guide I have found thus far is the [Beginner's Guide](http://forums.ppsspp.org/showthread.php?tid=5352) on the PPSSPP forums. There you will find some very good recommended settings. 
 
 Once you have your settings configured, you can re-insert the `--escape-exit` once you exit RetroRig.
 
