@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About ROM Collection Browser](#about)
 * [Using Rom Collection Browser](#using)
+* [Configuration File Locations](#config)
 * [Manually editing RCB](#manual)
 * [Formats](#formats)
 
@@ -43,6 +44,15 @@ To:
 ```
 
 Replace the second lines option when you are done.
+
+<a name="config"></a>
+***
+###  Configuration File Locations
+The configuraiton files for this component are located at:
+```
+/home/your_user/.retrorig/.xbmc/addons/script.games.rom.collection.browser
+/home/your_user/.retrorig/.xbmc/userdata/addon_data/script.games.rom.collection.browser
+```
 
 <a name="manual"></a>
 ***
