@@ -35,3 +35,4 @@ This wiki entry will serve as a resource to locate emulators, if you so wish to 
 ***
 ### General Lists
 * [Linux Game Database](http://www.lgdb.org/emulators)
+* [Linux.org List](http://www.linux.org/threads/game-emulators-for-gnu-linux.5382/)
