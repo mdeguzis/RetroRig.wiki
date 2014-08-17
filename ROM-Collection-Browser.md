@@ -188,6 +188,13 @@ Accepted formats for ROMs: *.cue
 Notes: You must specify .toc or .cue (with .bin or .img) file, if you use .bin directly, it will recognize how genesis/megadrive rom. Requires BIOS bios files, see [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen)
 
 ***
+#### Playstation 2 (PSX/PS1)
+Emulator in use: mednafen    
+Emulator parameters: %ROM%  
+Accepted formats for ROMs: *.cue, *.iso 
+Notes: 
+
+***
 #### Super Nintendo Entertainment System
 Emulator in use: mednafen  
 Emulator parameters: %ROM%   
