@@ -17,6 +17,14 @@ The main bottleneck in PS2 emulation is emulating the multi-processor PS2 on the
 
 Source: [Wikipedia](http://en.wikipedia.org/wiki/PCSX2)
 
+<a name="config"></a>
+***
+###  Configuration File Locations
+The configuraiton files for this component are located at:
+```
+/home/your_user/.retrorig/.config/pcsx2
+/home/your_user/.retrorig/.config/pcsx2/inis
+```
 
 <a name="sysreq"></a>
 ***
