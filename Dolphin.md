@@ -1,5 +1,6 @@
 ### Table of Contents
 * [About Dolphin](#about)
+* [Configuration File Locations](#config)
 * [Games with multiple discs](#multidisc)
 * [SDL Keymap codes](#sdlkeys)
 
@@ -7,6 +8,15 @@
 ***
 ###  About Dolphin
 Dolphin is a free and open-source emulator of Nintendo GameCube, Wii and Triforce that runs on Windows, OS X, Linux, and Android. It was the first emulator to successfully run commercial Nintendo GameCube and Wii games, and is the only emulator capable of running commercial Wii games. Its name refers to the development codename for the GameCube.
+
+<a name="config"></a>
+***
+###  Configuration File Locations
+The configuraiton files for this component are located at:
+```
+/home/your_user/.retrorig/.dolphin-emu/
+/home/your_user/.retrorig/.dolphin-emu/Config
+```
 
 <a name="multidisc"></a>
 ***
