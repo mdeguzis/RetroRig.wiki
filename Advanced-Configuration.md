@@ -27,7 +27,7 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess)
 * [MAME](https://github.com/ProfessorKaos64/RetroRig/wiki/mame)
 * [PPSSPP](https://github.com/ProfessorKaos64/RetroRig/wiki/PPSSPP)
-* [PPSSPP](https://github.com/ProfessorKaos64/RetroRig/wiki/PCSX2)
+* [PCSX2](https://github.com/ProfessorKaos64/RetroRig/wiki/PCSX2)
 * [Dolphin](https://github.com/ProfessorKaos64/RetroRig/wiki/Dolphin)
 
 <a name="misc-components"></a>
