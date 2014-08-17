@@ -37,3 +37,4 @@ This wiki entry will serve as a resource to locate emulators, if you so wish to 
 * [Linux Game Database](http://www.lgdb.org/emulators)
 * [Linux.org List](http://www.linux.org/threads/game-emulators-for-gnu-linux.5382/)
 * [Linux Links](http://www.linuxlinks.com/article/20081012160727880/VideoConsoles.html)
+* [Debian Wiki](https://wiki.debian.org/Emulator)
