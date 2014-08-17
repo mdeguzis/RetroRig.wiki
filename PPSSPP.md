@@ -50,8 +50,6 @@ Simply remove `--escape-exit` and relaunch RetroRig / ROM Collection Browser. Hi
 
 Once you have your settings configured, you can re-insert the `--escape-exit` once you exit RetroRig.
 
-```
-
 By default, my implementation of PPSSPP includes these key settings:
 
 * Mode: Buffered rendering
