@@ -11,4 +11,4 @@ Temporary Page - not yet complete
 <a name="keymapping"></a>
 ***
 ###  Keymap assignments
-![alt text]http://i.imgur.com/adifaj1.png "Yabause PS3 Mappings")
+![alt text](http://i.imgur.com/adifaj1.png "Yabause PS3 Mappings")
