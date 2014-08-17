@@ -1,5 +1,6 @@
 ### Table of Contents
 * [About Mednafen](#about)
+* [Configuration File Locations](#config)
 * [Pre-configured changes for RetroRig](#preconfig)
 * [Adjusting Gamepad Controls](#gamepad)
 * [BIOS Files](#bios)
@@ -12,6 +13,14 @@
 Mednafen is an OpenGL and SDL multi-system free software wrapper that bundles various third-party emulation cores into a single package, and is driven by command-line input. It is distributed under the terms of the GNU General Public License.
 
 Mednafen is an acronym for "My Emulator Doesn't Need A Frickin' Excellent Name" and was before known as Nintencer. Mednafen has RetroArch/Libretro port.
+
+<a name="config"></a>
+***
+###  Configuration File Locations
+The configuraiton files for this component are located at:
+```
+/home/your_user/.retrorig/.retrorig/.mednafen/
+```
 
 <a name="preconfig"></a>
 ***
