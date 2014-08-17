@@ -25,6 +25,25 @@ The only thing to be aware of, is if you chooose to skip the game scrapers for o
 
 For all other information, please see the [RCB Google Code](https://code.google.com/p/romcollectionbrowser/) page.
 
+##### Changing emulator settings
+One way to tweak your settings (rather than copy files outside retrorig into the ~/.retrorig area), is to remove the emulator params, and relaunch RCB. This time the emulator will pop up (for those that have a gui), and you can tweak your settings. Otherwise, please see the emulators standalone wiki page for configuration file locations.
+
+Example:
+
+Change:  
+```  
+<emulatorCmd>/usr/games/dolphin-emu</emulatorCmd>
+<emulatorParams>-b -e "%ROM%"</emulatorParams>
+```
+
+To:    
+```  
+<emulatorCmd>/usr/games/dolphin-emu</emulatorCmd>
+<emulatorParams></emulatorParams>
+```
+
+Replace the second lines option when you are done.
+
 <a name="manual"></a>
 ***
 ### Manaully editing RCB
