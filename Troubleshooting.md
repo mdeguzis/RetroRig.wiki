@@ -10,7 +10,7 @@
 ***
 ### Why is the joystick so erratic or doesn't work?
 This seems to be only a problem with Sony PS3 Sixaxis controllers when used over a USB connection. The axis behave and perform correctly in jstest-gtk, but some applications (such as PCSX2 and antimicro) do not report the axis correction, or some other issues is present. The issue may be with the version or usage of SDL1/2, but I am not sure. The eratic or incorrect behavior currently affects these systems:
-* PCSX (Playstaiton 2) - All buttons work, dpad works for game control, joystick axis has issues.
+* PCSX (Playstaiton 2) - All buttons work, dpad works for game control, joystick axis has issues after exiting, restarting, and loading a save state. Issue ticket entered with developer.
 
 Possibly solutions to calibrate the joystick axis are:
 * jscal
@@ -102,8 +102,15 @@ Thank you **immensely** for your patience.
 
 <a name="sega-launch"></a>
 ***
-### Why can't I launch a Sega Genesis game?
-Gens/Gens-GS must have a monitor resolution that is within range of your support specifications of your monitor. For instance, using 1920x1080, when my test monitor only supports a native 1280x1024 resolution will cause the game not to launch. There is an option in the settings menu to change the resolution globally for emulators that support it. If you resolution is not listed as a preset, please use the custom option
+### Why can't I launch a  game?
+Possible reasons:
+* Incorrect resolution in configuration file
+* Missing ROM/BIOS file(s)
+* Code issue, segfault, general technical issue
+* Bad game ROM
+* Incompatible emulator settings
+
+Please enter an issues ticket for any strange issues.
 
 <a name="vboxroms"></a>
 ***
