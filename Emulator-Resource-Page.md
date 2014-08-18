@@ -9,7 +9,7 @@
 ### About
 This page is in progress!
 
-This wiki entry will serve as a resource to locate emulators, if you so wish to try them out, or wish to review documentation. Please submit an issues ticket with any concerns or questions.
+This wiki entry will serve as a resource to locate emulators, if you so wish to try them out, or wish to review documentation. Please submit an issues ticket with any concerns or questions. All documentation here is off official or related channels in respect to the developers and/or community of the component.
 
 <a name="ubuntu"></a>
 ***
