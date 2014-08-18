@@ -21,6 +21,10 @@ This wiki entry will serve as a resource to locate emulators, if you so wish to 
 (Nintendo 64) 
 * [Stella](http://stella.sourceforge.net/)  
 (Atari 2600)
+* [Dolphin](https://dolphin-emu.org/)  
+(Nintendo Gamecube / Wii)
+* [PCSX2](http://pcsx2.net/)  
+(Playstation 2)
 
 <a name="debian"></a>
 ***
