@@ -109,6 +109,17 @@ Gamepad is enabled for navigation of menu system
 Please see the [Stella](https://github.com/ProfessorKaos64/RetroRig/wiki/stella) wiki entry for more.
 
 ***
+#### Atari Lynx
+
+Suggested emulator: Mednafen
+Alternative emulators: Unknown  
+
+**Tips and Tricks:**  
+Requires BIOS file for operation.
+Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
+
+
+***
 #### Gameboy Color
 
 Suggested emulator: Mednafen  
@@ -210,6 +221,31 @@ Alternative emulators: Unknown
 
 **Tips and Tricks:**  
 Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
+
+***
+#### Sony Playstation Portable (PSP)
+Suggested emulator: ppsspp
+Alternative emulators: Unknown  
+
+**Tips and Tricks:**  
+Please see the [PPSSPP](https://github.com/ProfessorKaos64/RetroRig/wiki/PPSSPP) wiki entry for more.
+
+***
+#### Sony Playstation 1
+Suggested emulator: mednafen
+Alternative emulators: Unknown  
+
+**Tips and Tricks:**  
+Requires BIOS files. Please see the [PCSX2](https://github.com/ProfessorKaos64/RetroRig/wiki/PCSX2) wiki entry for more.
+
+***
+#### Sony Playstation 2
+Suggested emulator: pcsx2
+Alternative emulators: Unknown  
+
+**Tips and Tricks:**  
+When the game exits, please expect a 2 second pause for PCSX2 to quit, and another second or so for antimicro to quit as well.
+Please see the [PCSX2](https://github.com/ProfessorKaos64/RetroRig/wiki/PCSX2) wiki entry for more.
 
 ***
 #### TurboGraphx 16
