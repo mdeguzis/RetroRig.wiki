@@ -76,6 +76,7 @@ The following consoles/emulators require BIOS files to function:
 
 * Neo-Geo CDZ (MESS)
 * PS1/PSX (Mednafen)
+* PS2 (PCSX2)
 * Atari Lynx (Mednafen)
 * Various MAME titles (MAME)
 
