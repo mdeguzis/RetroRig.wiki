@@ -1,11 +1,12 @@
 ### Table of Contents
-* [Supported Consoles] (#consoles)
-* [Supported Gamepads] (#gamepads)
-* [Pre-requisites] (#prereq)
-* [Installation] (#install)
-* [BIOS Files] (#bios)
-* [Using VirtualBox] (#vbox)
-* [Alternative Branches] (#branches)
+* [Supported Consoles](#consoles)
+* [Supported Gamepads](#gamepads)
+* [Pre-requisites](#prereq)
+* [Installation](#install)
+* [Loading ROMs](#roms)
+* [BIOS Files](#bios)
+* [Using VirtualBox](#vbox)
+* [Alternative Branches](#branches)
 
 <a name="consoles"></a>
 ***
@@ -63,7 +64,15 @@ It is a good idea to load your [ROMs](https://github.com/ProfessorKaos64/RetroRi
 
 sudo access is needed for updates, installs, and folder creation. If you wish, you can review the script code beforehand to see what sudo does.You can also choose to just copy configuration filesfrom each folder if you wish to just steal some notes on how to setup the emulators. Please reference the issues area on Github for current issues, or the release-roadmap for upcoming items.
 
-##### Loading ROMs  
+<a name="roms"></a>
+***
+### Loading ROMs  
+Please place your ROMs into the applicable console system folder in:
+```
+RetroRig/ROMs
+```
+The RetroRig folder will be wherever you ran the install script. Most folks will use the default setup location of their home folder, but it should be located in your $HOME directory. When you start RetroRig for the first time, Rom Collection Browser will ask you to import your ROMs. You can choose to import for just one system or all of them. If you wish the import to be as fast as possible and don't need game scrapers, you can choose to turn them off at before importing. See the [Rom Collection Browser](https://github.com/ProfessorKaos64/RetroRig/wiki/ROM-Collection-Browser) wiki page for more.
+
 
 <a name="bios"></a>
 ***
