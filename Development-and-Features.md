@@ -32,9 +32,10 @@ For the time being, the RetroRig development phases fall into place as follows:
 
 ##### Main features
 
-* Hotplugging support in XBMC for supported wireless controllers
+* Hotplugging support in XBMC for supported wireless controllers. If you PS3 Controller turns off, turn it back on and you're back to gaming!
 * Patched XBMC version with improved logging when running RetroRig
 * Additional logging
+* Modular design to allow any functional emulator that is gamepad friendly
 * Auto-install software, emulator configs, and required components
 * Many supported consoles (Please see the wiki under [installation](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation))
 * Preset Controller mappings for supported gamepads
@@ -43,9 +44,8 @@ For the time being, the RetroRig development phases fall into place as follows:
 * Functions to update git repo, emulator binaries, upgrade system and more
 * MAME offline scrapper system built in (artwork almost ready)
 * Automatically start XBMC, then with custom home screen
-* Logging options for install
 * Unity configuration set during config-setup to lengthen screen timeout + remove screen lock
-* samba share for remote ROMs folder access
+* samba share and SSH access optoins for remote ROMs folder access
 * Quick settings option to update XBMC and it's relevant configs, rather than make user do a full install.
 * RetroRig uses it's own dotfile (.retrorig) so folks can still use regular ol' XBMC without issue
 * XBMC version based on fernetMenta/xbmc
@@ -70,12 +70,13 @@ Next release is: **0.9.5**
 
 Goals for next release:
 
+* Ubuntu PPA for emulators (new versions will be tested for compatibility)
 * Brand new theme (Rom Collection Browser themed as well)
 * Initial crude support for pulling up emulator settings, system updater / settings, and applicable utilities for RetroRig (Requires mouse at the moment). In due time, I hope to create a native settings menu.
 * Support for Playstation 2 (PCSX2)
 * Support for Gamecube (Dolphin)
 * Support for the Atari Lynx (Mednafen)
-* Code cleanup in master branch
+* Code cleanup in master Ubuntu branch
 * Remove uneeded branches
 * Major fixes to PS3 Bluetooth pairing to accurately set correct MAC Address/ID for external programs that require it
 * XBMC core code changes to allow RCB to act more console like
@@ -84,8 +85,8 @@ Goals for next release:
 * XBMC Display fixes
 * Add experimental SDL2 support for Mednafen
 * Updates to RCB code from SVN
-* Layout change for RCB
 * Hotpluggable qjoypad profiles for RCB to allow modular control designs for obscure emulators
+* Hotpluggable antimicro profiles for RCB to allow modular control designs for obscure emulators
 * Fullscreen/windowed fixes for ROM Collection Browser
 * Sound driver fixes for Mednafen (SDL drive support under SDL2)
 
