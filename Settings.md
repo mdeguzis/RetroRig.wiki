@@ -20,7 +20,7 @@ Please refer to the [individual components](https://github.com/ProfessorKaos64/R
 <a name="currentadj"></a>
 ***
 ### Current adjustable settings
-* Resolution for emulators that support it
+* Resolution changer for emulators that support it
 * Gamepad selection
 * ROM loader
 * BIOS Loader
@@ -28,22 +28,27 @@ Please refer to the [individual components](https://github.com/ProfessorKaos64/R
 * Change plugins/filters/scaling (in progress)
 * Enable SSH support with custom port, if desired.
 * Enabled XBMC session (unstable/beta)
+* Enable samba shares
 
 <a name="resolution"></a>
 ***
 ### Resolution settings
 
-Some emulator support custom resolutions, others only support filters/scalers/plugin configuration changes. Below is a current listing of both. The latter is not yet implemented.
+Some emulator support custom resolutions, others only support filters/scalers/plugin configuration changes. Below is a current listing of both. The latter is not yet implemented. Emulators that support and have OpenGL  enabled, typically don't need resolutions specified.
 
 **Custom direct resolution support**  
 * Mednafen
 * Mupen64plus
+* PCSX2
+* Dolphin
 
 **Filter/Scaler/Plugin Support**  
 * Stella
 * Dolphin
 * Mednafen
 * PPSSPP
+* PCSX2
+* Dolphin
 
 <a name="about-controllers"></a>
 ***
