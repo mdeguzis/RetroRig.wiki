@@ -21,11 +21,11 @@ Source: [Wikipedia](http://en.wikipedia.org/wiki/PCSX2)
 <a name="bios"></a>
 ***
 ###  Bios Files (required component)
-PXSX2 requires a BIOS be placed in the proper location to function properly. In the current version used by RetroRig (SVN, 1.3.0.0), this typically is one file, but I have been told in IRC at times, newer versions may require sets of files or archives. The `RetroRig/BIOS/PCSX2` directory is symlinked to the config directory of PCSX2 to avoid 
+PXSX2 requires a BIOS be placed in the proper location to function properly. In the current version used by RetroRig (SVN, 1.3.0.0), this typically is one file, but I have been told in IRC at times, newer versions may require sets of files or archives. The `RetroRig/BIOS/PCSX2` directory is symlinked to the config directory of PCSX2 so you don't have to remember to place them in the typical `~/.retrorig/.config/pcsx2/bios` directory, and use the structured `~/RetroRig/BIOS` folders.
 
 ##### There are currently two ways to load BIOS files:
 
-1. Use the main setup file, 'retrorig_setup.sh' you used to install RetroRig, under RetroRig Settings > BIOS Loader. This function is needed, due to PCSX2's configuration file explicity needing the exact file name specified, in contrast to Mednafen expecting the file based on the ROM you are using.
+1. Use the main setup file, `retrorig_setup.sh` you used to install RetroRig, under RetroRig Settings > BIOS Loader. This function is needed, due to PCSX2's configuration file explicity needing the exact file name specified, in contrast to Mednafen expecting the file based on the ROM you are using.
 2. Use the RetroRig Settings menu from the main XBMC window (beta only at the moment). Navigate to Emulator Settings > PCSX2. The emulator will launch, which you can then use to select your BIOS file in it's BIOS/Plugin selector.
 
 
