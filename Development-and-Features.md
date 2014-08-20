@@ -70,9 +70,11 @@ Next release is: **0.9.5**
 
 Goals for next release:
 
-* Support for the PCSX2 emulator (Playstation 2)
-* Support for the Dolphin emulator (Gamecube)
-* Support for the Atari Lynx
+* Brand new theme (Rom Collection Browser themed as well)
+* Initial crude support for pulling up emulator settings, system updater / settings, and applicable utilities for RetroRig (Requires mouse at the moment). In due time, I hope to create a native settings menu.
+* Support for Playstation 2 (PCSX2)
+* Support for Gamecube (Dolphin)
+* Support for the Atari Lynx (Mednafen)
 * Code cleanup in master branch
 * Remove uneeded branches
 * Major fixes to PS3 Bluetooth pairing to accurately set correct MAC Address/ID for external programs that require it
