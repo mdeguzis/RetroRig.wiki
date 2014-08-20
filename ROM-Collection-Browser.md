@@ -21,8 +21,23 @@ The context button (X on the 360 controller or □ square on PS3) will bring up 
 
 ![alt text](http://i.imgur.com/iTRY6iI.jpg "RCB Main")
 
-**Browsing the main screen**  
+##### Browsing the main screen  
 The only thing to be aware of, is if you chooose to skip the game scrapers for obtaining boxart and game information, the default large view can look a little sparse. By default, pressing down on the dpad a few times will pop up a small bar that will allow you to change the view to something you would prefer. Depending on your current view, you may have to press right on the dpad a few times to get this same menu. Pressing up will always bring down the emulator sort screen (for now).  
+
+##### Game Artwork and information
+A common question or issue is folks not getting the proper game artwork or meta information. There are a few things you can do:
+* Try a different scraper as the first one in the list when importing games
+* Choose to "rescrape selected title" using the context menu (C on keybaord or see the [gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts) section for XBMC controls)
+* Visit the game scraper's website, and manually search for the game. Often enough, you can simply adjust the title of the Game, and it will pull in the proper animation
+* Adjust the scraping mode to a more "loose" mode that may match the title you are looking for
+* Add the game art manually from file ("local" scraper option)
+
+The curernt list of scraping websites (base on RCB's config.xml) is:
+* [www.thegamesdb.net](http://www.thegamesdb.net)
+* [www.archive.vg](http://www.archive.vg)
+* [www.mobygames.com](http://www.mobygames.com)
+* [www.giantbomb.com](http://www.giantbomb.com)
+* [www.maws.mameworld.info](http://www.mameworld.info/)
 
 For all other information, please see the [RCB Google Code](https://code.google.com/p/romcollectionbrowser/) page.
 
