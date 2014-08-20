@@ -42,27 +42,30 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 For all affected files and backend configurations, the code is commented in that spot. Most, if not all notation about this, is contained in the scriptmodules/ folder on GitHub. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes. The beta branch currently **switches to its own dotfile** (`.retrorig`), so this list will change soon. A general summary of affected file/folder locations are as follows:
 
 #### Application files
+* $HOME/.retrorig/.xbmc
 * /usr/share/applications/startXBMC.sh
 * /usr/share/applications/RetroRig.desktop
 * /usr/share/applications/gp_autodetect.sh 
 
-##### Application configuration files
-* $HOME/.qjoypad3
-* $HOME/.xbmc
+##### Utilities / Tools 
+* $HOME/.retrorig/.qjoypad3
+* $HOME/.retrorig/.config/antimicro
 
 ##### Emulators
-* $HOME/.config/mupen64plus
-* $HOME/.config/ppsspp
-* $HOME/.stella
-* $HOME/.mednafen
-* $HOME/.mess
-* $HOME/.mame
+* $HOME/.retrorig/.config/mupen64plus
+* $HOME/.retrorig/.config/ppsspp
+* $HOME/.retrorig/.config/pcsx2
+* $HOME/.retrorig/.dolphin-emu
+* $HOME/.retrorig/.stella
+* $HOME/.retrorig/.mednafen
+* $HOME/.retrorig/.mess
+* $HOME/.retrorig/.mame
 
 ##### System Files
 * /etc/default/xboxdrv
 * /etc/init.d/xboxdrv
 * /etc/init.d/rescan
-* /usr/bin/xbmc-retrorig (**beta**)
+* /usr/bin/xbmc-retrorig
 
 <a name="lang"></a>
 ***
