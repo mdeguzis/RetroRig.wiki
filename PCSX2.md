@@ -20,7 +20,7 @@ Source: [Wikipedia](http://en.wikipedia.org/wiki/PCSX2)
 
 <a name="bios"></a>
 ***
-###  Bios Files (required component)
+###  BIOS Files (required component)
 PXSX2 requires a BIOS be placed in the proper location to function properly. In the current version used by RetroRig (SVN, 1.3.0.0), this typically is one file, but I have been told in IRC at times, newer versions may require sets of files or archives. The `RetroRig/BIOS/PCSX2` directory is symlinked to the config directory of PCSX2 so you don't have to remember to place them in the typical `~/.retrorig/.config/pcsx2/bios` directory, and use the structured `~/RetroRig/BIOS` folders.
 
 ##### There are currently two ways to load BIOS files:
