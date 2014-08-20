@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About AntiMicro](#about)
 * [Configuration File Locations](#config)
+* [BIOS Files](#bios)
 * [System Requirements](#sysreq)
 * [Default Settings](#defaultgfx)
 * [Running Games with PCSX2 Under RetroRig](#running)
@@ -17,14 +18,21 @@ The main bottleneck in PS2 emulation is emulating the multi-processor PS2 on the
 
 Source: [Wikipedia](http://en.wikipedia.org/wiki/PCSX2)
 
-<a name="config"></a>
+<a name="bios"></a>
 ***
-###  Configuration File Locations
-The configuraiton files for this component are located at:
-```
-/home/your_user/.retrorig/.config/pcsx2
-/home/your_user/.retrorig/.config/pcsx2/inis
-```
+###  Bios Files (required component)
+PXSX2 requires a BIOS be placed in the proper location to function properly. In the current version used by RetroRig (SVN, 1.3.0.0), this typically is one file, but I have been told in IRC at times, newer versions may require sets of files or archives. The `RetroRig/BIOS/PCSX2` directory is symlinked to the config directory of PCSX2 to avoid 
+
+##### There are currently two ways to load BIOS files:
+
+1. Use the main setup file, 'retrorig_setup.sh' you used to install RetroRig, under RetroRig Settings > BIOS Loader. This function is needed, due to PCSX2's configuration file explicity needing the exact file name specified, in contrast to Mednafen expecting the file based on the ROM you are using.
+2. Use the RetroRig Settings menu from the main XBMC window (beta only at the moment). Navigate to Emulator Settings > PCSX2. The emulator will launch, which you can then use to select your BIOS file in it's BIOS/Plugin selector.
+
+
+<a name="about"></a>
+***
+###  About PCSX2
+PCSX2 is a free and open-source PlayStation 2 emulator for Windows, Linux and OS X and currently the only known Playstation 2 emulator capable of running commercial games.
 
 <a name="sysreq"></a>
 ***
