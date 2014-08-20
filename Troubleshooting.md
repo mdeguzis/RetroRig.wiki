@@ -9,8 +9,9 @@
 <a name="ps3usbjoy"></a>
 ***
 ### Why is the joystick so erratic or doesn't work?
-This seems to be only a problem with Sony PS3 Sixaxis controllers when used over a USB connection. The axis behave and perform correctly in jstest-gtk, but some applications (such as PCSX2 and antimicro) do not report the axis correction, or some other issues is present. The issue may be with the version or usage of SDL1/2, but I am not sure. The eratic or incorrect behavior currently affects these systems:
-* PCSX (Playstaiton 2) - All buttons work, dpad works for game control, joystick axis has issues after exiting, restarting, and loading a save state. Issue ticket entered with developer.
+This seems to be only a problem with Sony PS3 Sixaxis controllers when used over a USB connection. The axis behave and perform correctly in jstest-gtk, but some applications (such as PCSX2 and antimicro) do not report the axis correctly. The issue may be with the version or usage of SDL1/2, but I am not sure. The eratic or incorrect behavior currently affects these systems:
+
+* PCSX (Playstaiton 2) - Some games exhibit the behavor in which after exiting, restarting, and loading a save state, the joystick will not work. The only game so far I have had affected by this issue is Metal Slug Anthology. Issue ticket has been entered with developer. 
 
 Possibly solutions to calibrate the joystick axis are:
 * jscal
