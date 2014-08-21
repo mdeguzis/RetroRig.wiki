@@ -118,6 +118,14 @@ Alternative emulators: Unknown
 Requires BIOS file for operation.
 Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
 
+***
+#### Gameboy
+
+Suggested emulator: Mednafen  
+Alternative emulators: Unknown  
+
+**Tips and Tricks:**  
+Please see the [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen) wiki entry for more.
 
 ***
 #### Gameboy Color
