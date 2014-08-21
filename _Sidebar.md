@@ -15,6 +15,7 @@
 * [Gamepad Layouts](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts)
 * [Upcoming Features](https://github.com/ProfessorKaos64/RetroRig/wiki/Development-and-Features#upcoming)
 * [Emulators Under Review](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulators-under-review)
+* [Support Consoles (Ubuntu)](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Ubuntu)
 
 #### External Links
 * [LibreGeek](http://libregeek.org)
