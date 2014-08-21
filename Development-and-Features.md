@@ -95,11 +95,10 @@ Goals for next release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
+* Backup all saved games
 * Reorganize emulation configuration files and move "general purpose" configurations to a general location in the repo
 * Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
 * Debian support
-* Establish Ubuntu PPA for all custom packages
-* Update RCB with Staging/Master (if ready) skin changes for Maximinimalism
 (You can see a preview of what that may look like here)
 * Add Steam launcher to RetorRig's home screen (Steam doesn't like my gamepad configs, needs testing)
 * Keyboard support if folks want it? Intended for gamepads, but why not? Would need demand
@@ -109,7 +108,7 @@ This section notes some features I would like to implement. No "release date" wi
 * Repackage Ubuntu 14.04 LTS into a new distribution???
 * Install option to send error logs libreek/developers?
 * Install option to copy down documentation for tools and emulators?
-* Allow control of RetroRig script in XBMC with gamepad? Possible?
+* Allow control of RetroRig script in XBMC with gamepad? Possible? (currently some work being done)
 
 
 
