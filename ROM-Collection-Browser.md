@@ -168,6 +168,13 @@ Accepted formats for ROMs: *.lnx
 Notes:  Requires BIOS bios files, see [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen)
 
 ***
+#### Game Boy  
+Emulator in use: mednafen  
+Emulator parameters: %ROM%      
+Accepted formats for ROMs: *.zip,*.gb   
+Notes:   
+
+***
 #### Game Boy Color  
 Emulator in use: mednafen  
 Emulator parameters: %ROM%      
