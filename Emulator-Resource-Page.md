@@ -32,7 +32,8 @@ If you wish to see emulators being currently assessed, considered, or researched
 [Mupen64Plus](https://code.google.com/p/mupen64plus/)  
 * Neo-Geo Pocket:  
 [Mednafen](http://mednafen.sourceforge.net/)
-* Nintendo Entertainment System (NES): [Mednafen](http://mednafen.sourceforge.net/) | [Nestopia](nestopia.sourceforge.net)
+* Nintendo Entertainment System (NES):  
+[Mednafen](http://mednafen.sourceforge.net/) | [Nestopia](nestopia.sourceforge.net)
 * Nintendo Gamecube:  
 [Dolphin](https://dolphin-emu.org/)  
 * PC-FX: [Mednafen](http://mednafen.sourceforge.net/)
