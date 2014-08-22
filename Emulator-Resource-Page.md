@@ -82,7 +82,7 @@ Below is a listing of known emulators I have come into contact with, and have po
 
 <a name="list"></a>
 ***
-### List of Known Mutli System Emulators
+### List of Known Multi System Emulators
 This listing covers obscure emulators (mainly arcade), and emulators that cover a wide range of systems).
 
 * **[MAME](mamedev.org/‎)**  
