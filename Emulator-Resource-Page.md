@@ -85,8 +85,10 @@ Below is a listing of known emulators I have come into contact with, and have po
 ### List of Known Mutli System Emulators
 This listing covers obscure emulators (mainly arcade), and emulators that cover a wide range of systems).
 
+* **[MAME](mamedev.org/‎)**
+Many arcade cabinets
 * **[MESS](http://www.progettoemma.net/mess/sysset.php)**    
-Too many to list
+Too many to list, many arcade cabinets and consoles
 * **[Mednafen](http://sourceforge.net/projects/mednafen/)**    
 Atari Lynx, NES, SNES, Virtual Boy, Game Boy, Game Boy Color, Game Boy Advance, Master System, Sega Game Gear, Sega Genesis, PlayStation, Neo Geo Pocket, Neo Geo Pocket Color, WonderSwan, TurboGrafx-16, TurboGrafx-CD, SuperGrafx, PC-FX
 * **[RetroArch](http://www.libretro.com/)**  
