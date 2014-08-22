@@ -19,6 +19,12 @@ Using RCB is quite easy. Refer to the [gamepads](https://github.com/ProfessorKao
 **The Context Menu**  
 The context button (X on the 360 controller or □ square on PS3) will bring up a list of things you can do with RCB. From here you can import games or scrape the game systems for artwork, as well as define favorite games you can easily launch from the fly-in search menu (by pressing left) There are other advanced settings here, which are best left to the developer page below.
 
+Summary of actions:
+* Left - filter menu with submenus)
+* Right - Game info)
+* Right (twice) - Game artwork view
+* Up/Down - browser games
+
 ![alt text](http://i.imgur.com/iTRY6iI.jpg "RCB Main")
 
 ##### Browsing the main screen  
