@@ -20,22 +20,34 @@ If you wish to see emulators being currently assessed, considered, or researched
 <a name="proj"></a>
 ***
 ### Project Pages
-* Atari 2600: [Stella](http://stella.sourceforge.net/)  
-* Atari Lynx: [Mednafen](http://mednafen.sourceforge.net/)  
-* GBC: [Mednafen](http://mednafen.sourceforge.net/)
-* GBA: [Mednafen](http://mednafen.sourceforge.net/)
-* Nintendo 64: [Mupen64Plus](https://code.google.com/p/mupen64plus/)  
-* Neo-Geo Pocket: [Mednafen](http://mednafen.sourceforge.net/)
+* Atari 2600:  
+[Stella](http://stella.sourceforge.net/)  
+* Atari Lynx:  
+[Mednafen](http://mednafen.sourceforge.net/)  
+* GBC:  
+[Mednafen](http://mednafen.sourceforge.net/)
+* GBA:  
+[Mednafen](http://mednafen.sourceforge.net/)
+* Nintendo 64:  
+[Mupen64Plus](https://code.google.com/p/mupen64plus/)  
+* Neo-Geo Pocket:  
+[Mednafen](http://mednafen.sourceforge.net/)
 * Nintendo Entertainment System (NES): [Mednafen](http://mednafen.sourceforge.net/) | [Nestopia](nestopia.sourceforge.net)
-* Nintendo Gamecube: [Dolphin](https://dolphin-emu.org/)  
+* Nintendo Gamecube:  
+[Dolphin](https://dolphin-emu.org/)  
 * PC-FX: [Mednafen](http://mednafen.sourceforge.net/)
-* Sony Playstation (PSX/PS1): [Mednafen](http://mednafen.sourceforge.net/) | [PCSX-Reloaded](https://pcsxr.codeplex.com)
-* Sony Playstation 2 (PS2): [PCSX2](http://pcsx2.net/)
+* Sony Playstation (PSX/PS1):  
+[Mednafen](http://mednafen.sourceforge.net/) | [PCSX-Reloaded](https://pcsxr.codeplex.com)
+* Sony Playstation 2 (PS2):  
+[PCSX2](http://pcsx2.net/)
 * Super Nintendo Entertainment System (SNES): [Mednafen](http://mednafen.sourceforge.net/) | [SNES9X](www.snes9x.com)
-* Sega Genesis: [Mednafen](http://mednafen.sourceforge.net/)
+* Sega Genesis:  
+[Mednafen](http://mednafen.sourceforge.net/)
 * Sega Master System: [Mednafen](http://mednafen.sourceforge.net/)
-* Virtual Boy: [Mednafen](http://mednafen.sourceforge.net/)
-* Wonderswan: [Mednafen](http://mednafen.sourceforge.net/)
+* Virtual Boy:  
+[Mednafen](http://mednafen.sourceforge.net/)
+* Wonderswan:  
+[Mednafen](http://mednafen.sourceforge.net/)
 
 <a name="source"></a>
 ***
