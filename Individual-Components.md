@@ -12,7 +12,7 @@ Here you can find a current list of the individual components used for RetroRig.
 ***
 ### Individual components
 
-* [AntiMicro](https://github.com/ProfessorKaos64/RetroRig/wiki/AntiMicro)
+* [Antimicro](https://github.com/ProfessorKaos64/RetroRig/wiki/AntiMicro)
 * [Dolphin](https://github.com/ProfessorKaos64/RetroRig/wiki/Dolphin)
 * [jstest-gtk](https://github.com/ProfessorKaos64/RetroRig/wiki/jstest-gtk)
 * [PCSX2](https://github.com/ProfessorKaos64/RetroRig/wiki/PCSX2)
