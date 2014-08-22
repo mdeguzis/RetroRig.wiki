@@ -16,19 +16,20 @@ With this XBMC addon you can browse and launch emulator roms and standalone game
 
 Using RCB is quite easy. Refer to the [gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) section for the layout of the controller you are using. Most of it is self explanatory, but here are some hints:
 
-**The Context Menu**  
+##### The Context Menu  
 The context button (X on the 360 controller or □ square on PS3) will bring up a list of things you can do with RCB. From here you can import games or scrape the game systems for artwork, as well as define favorite games you can easily launch from the fly-in search menu (by pressing left) There are other advanced settings here, which are best left to the developer page below.
-
-Summary of actions:
-* Left - filter menu with submenus)
-* Right - Game info)
-* Right (twice) - Game artwork view
-* Up/Down - browser games
 
 ![alt text](http://i.imgur.com/iTRY6iI.jpg "RCB Main")
 
 ##### Browsing the main screen  
 The only thing to be aware of, is if you chooose to skip the game scrapers for obtaining boxart and game information, the default large view can look a little sparse. By default, pressing down on the dpad a few times will pop up a small bar that will allow you to change the view to something you would prefer. Depending on your current view, you may have to press right on the dpad a few times to get this same menu. Pressing up will always bring down the emulator sort screen (for now).  
+
+Summary of browsing actions
+* Left - filter menu with submenus)
+* Right - Game info)
+* Right (twice) - Game artwork view
+* Up/Down - browser games
+* "C" on your keybaord, or the assigned gamepad button ([Gamepad Layouts](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts))
 
 ##### Game Artwork and information
 A common question or issue is folks not getting the proper game artwork or meta information. There are a few things you can do:
