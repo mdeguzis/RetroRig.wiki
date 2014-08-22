@@ -96,7 +96,7 @@ A list of support and unsupport controllers can be found on the [Gamepads](https
 ***
 ###  Suggested Emulators
 
-Each one of the sections of RetroRig's default Rom Collection Browser Listings have default emulators setup. Refer to the below list for more information.
+Each one of the sections of RetroRig's default Rom Collection Browser Listings have default emulators setup. Refer to the below list for more information. Please also see the [Emulator Resource Page](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulator-Resource-Page) for alternative emulators and more information.
 
 #### Atari 2600
 
