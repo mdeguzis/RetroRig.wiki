@@ -2,6 +2,7 @@
 * [About](#about)
 * [Emulators under review](#review)
 * [List of Known Emulators](#list)
+* [Emulator and System-Specific Lists](#syslist)
 * [General Lists](#general)
 
 <a name="about"></a>
@@ -22,29 +23,37 @@ If you wish to see emulators being currently assessed, considered, or researched
 Below is a listing of known emulators I have come into contact with, and have pooled from various sites around the web. Please be aware not all emulators listed below are complete projects. The word, in and of itself, is subjective, so I did not include any flags to note as such. Any issues you have with testing emulators that are not listed as the project default (see: [Suggested Emulators](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration#emus)) are not supported by the team. The RetroRig team will do its best to address supported emulator issues, but working with upstream devs sometimes takes time. If you need an immediate answer or help, please see that emulators project page or source website.
 
 * **Atari 2600:**    
-[Stella](http://stella.sourceforge.net/)
+[Stella](http://stella.sourceforge.net/) | [z26](www.whimsey.com/z26)
 * **Atari Jaguar:**  
 [Virtual Jaguar](https://icculus.org/virtualjaguar/)   
 * **Atari Lynx:**    
 [Mednafen](http://mednafen.sourceforge.net/) 
-* **GBC:**    
+* **Gameboy**  
+[Gambatte](https://github.com/sinamas/gambatte) | [Mednafen](http://mednafen.sourceforge.net/) | [GNUboy](http://code.google.com/p/gnuboy/) | [Higan](http://code.google.com/p/gnuboy/) | [VisualBoyAdvance](http://vba.ngemu.com/)| [VisualBoyAdvance 2](http://code.google.com/p/gbxemu/) | [VisualBoyAdvance-M](http://vba-m.com/) | 
+* **Gameboy Color:**    
 [Mednafen](http://mednafen.sourceforge.net/)
-* **GBA:**    
-[Mednafen](http://mednafen.sourceforge.net/)
+* **Gameboy Advance:**    
+[Mednafen](http://mednafen.sourceforge.net/) | [iDeaS](http://ciacin.site90.com/ideas.php) | [higan](http://byuu.org/higan/) | [VisualBoyAdvance](http://vba.ngemu.com/)| [VisualBoyAdvance 2](http://code.google.com/p/gbxemu/) | [VisualBoyAdvance-M](http://vba-m.com/) | 
 * **Microsoft Xbox**  
 [XQEMU](https://github.com/espes/xqemu)
-* **Nintendo 64:**    
-[Mupen64Plus](https://code.google.com/p/mupen64plus/)  
 * **Neo-Geo Pocket:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Neo-Geo AES**  
 [MESS](www.mess.org) | [Full MESS System Listing](http://www.progettoemma.net/mess/sysset.php)
 * **Neo-Geo CD**    
 [MESS](www.mess.org) | [Full MESS System Listing](http://www.progettoemma.net/mess/sysset.php)
+* **Nintendo 3DS**  
+[Citra](https://github.com/citra-emu/citra)
+* **Nintendo 64:**      
+[Mupen64](http://mupen64.emulation64.com/) | [Mupen64Plus](https://code.google.com/p/mupen64plus/) | [Cen64]](https://github.com/tj90241/cen64)
 * **Nintendo Entertainment System (NES):**    
-[Mednafen](http://mednafen.sourceforge.net/) | [Nestopia](nestopia.sourceforge.net) | [FCEUX](http://fceux.com/web/home.html)
+[Mednafen](http://mednafen.sourceforge.net/) | [Nestopia](nestopia.sourceforge.net) | [FCEUX](http://fceux.com/web/home.html) | [FakeNES](http://sourceforge.net/projects/fakenes/) | [TuxNES](http://tuxnes.sourceforge.net/) | [Higan](http://byuu.org/higan/)
+* **Nintendo DS**  
+[DeSmuME](http://sourceforge.net/projects/desmume/) | [iDeaS](http://ciacin.site90.com/ideas.php)
 * **Nintendo Gamecube:**    
-[Dolphin](https://dolphin-emu.org/)  
+[Dolphin](https://dolphin-emu.org/) | [Gekko](https://code.google.com/p/gekko-gc-emu/)
+* **Nintendo Wii:**      
+[Dolphin](https://dolphin-emu.org/) | [Gekko](https://code.google.com/p/gekko-gc-emu/)
 * **PC-FX:**  
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Sega Dreamcast**  
@@ -58,18 +67,23 @@ Below is a listing of known emulators I have come into contact with, and have po
 * **Sony Playstation 2 (PS2):**    
 [PCSX2](http://pcsx2.net/)
 * **Super Nintendo Entertainment System (SNES):**  
-[Mednafen](http://mednafen.sourceforge.net/) | [SNES9X](www.snes9x.com) | [BSNES](http://byuu.org/bsnes/) | [Higan](http://byuu.org/higan/)
+[Mednafen](http://mednafen.sourceforge.net/) | [SNES9X](www.snes9x.com) | [BSNES](http://byuu.org/bsnes/) | [Higan](http://byuu.org/higan/) | [SNEeSe](http://sourceforge.net/projects/sneese/) | [ZSNES](http://zsnes.com/)
 * **Virtual Boy:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Wonderswan:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 
+<a name="syslist"></a>
+***
+### Emulator and System-Specific Lists
+* [Full MESS System Listing (tons!)](http://www.progettoemma.net/mess/sysset.php)
+* [Xbox Emulation](http://emulation.gametechwiki.com/index.php/Xbox_emulators)
+
 <a name="general"></a>
 ***
 ### General Lists
-* [Full MESS System Listing (tons!)](http://www.progettoemma.net/mess/sysset.php)
 * [Linux Game Database](http://www.lgdb.org/emulators)
 * [Linux.org List](http://www.linux.org/threads/game-emulators-for-gnu-linux.5382/)
 * [Linux Links](http://www.linuxlinks.com/article/20081012160727880/VideoConsoles.html)
 * [Debian Wiki](https://wiki.debian.org/Emulator)
-* [Xbox Emulation](http://emulation.gametechwiki.com/index.php/Xbox_emulators)
+* [Wikipedia compiled listing](http://en.wikipedia.org/wiki/List_of_video_game_emulators)
