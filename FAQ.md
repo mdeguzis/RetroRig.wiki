@@ -10,6 +10,8 @@
 ### Why do I have to have so many systems in the RCB list?
 The plan was, in the past, to maintain an eventual "core" of 15 or so systems in the list. This is still undecided on if this will be a "core set" with the option in the settings to "expand all systems," or simply instruct users to delete the ROM collections they don't want to see (which is incredibly easy). This also hinges on some unfinished RCB support in the Maximinimalism XBMC skin the project uses as well.
 
+The easiest thing to do, is just remove the system/console using the Rom Collection Browser context menu. 
+
 <a name="unsupported"></a>
 ***
 ### Why isn't X console supported?
