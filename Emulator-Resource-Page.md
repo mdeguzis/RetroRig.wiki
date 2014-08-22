@@ -20,9 +20,11 @@ If you wish to see emulators being currently assessed, considered, or researched
 ***
 ### List of Known Emulators
 * **Atari 2600:**    
-[Stella](http://stella.sourceforge.net/)  
+[Stella](http://stella.sourceforge.net/)
+* **Atari Jaguar:**  
+[Virtual Jaguar](https://icculus.org/virtualjaguar/)   
 * **Atari Lynx:**    
-[Mednafen](http://mednafen.sourceforge.net/)  
+[Mednafen](http://mednafen.sourceforge.net/) 
 * **GBC:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 * **GBA:**    
@@ -31,22 +33,28 @@ If you wish to see emulators being currently assessed, considered, or researched
 [Mupen64Plus](https://code.google.com/p/mupen64plus/)  
 * **Neo-Geo Pocket:**    
 [Mednafen](http://mednafen.sourceforge.net/)
+* **Neo-Geo AES**  
+[MESS](www.mess.org) | [Full MESS System Listing](http://www.progettoemma.net/mess/sysset.php)
+* **Neo-Geo CD**    
+[MESS](www.mess.org) | [Full MESS System Listing](http://www.progettoemma.net/mess/sysset.php)
 * **Nintendo Entertainment System (NES):**    
-[Mednafen](http://mednafen.sourceforge.net/) | [Nestopia](nestopia.sourceforge.net)
+[Mednafen](http://mednafen.sourceforge.net/) | [Nestopia](nestopia.sourceforge.net) | [FCEUX](http://fceux.com/web/home.html)
 * **Nintendo Gamecube:**    
 [Dolphin](https://dolphin-emu.org/)  
 * **PC-FX:**  
 [Mednafen](http://mednafen.sourceforge.net/)
+* **Sega Dreamcast**  
+[lxdream](https://wiki.debian.org/lxdream)
+* **Sega Genesis:**  
+[Mednafen](http://mednafen.sourceforge.net/) | [Dgen](http://tamentis.com/projects/dgen/) | [Gens/GS I/II](http://segaretro.org/Gens/GS)
+* **Sega Master System:**    
+[Mednafen](http://mednafen.sourceforge.net/)
 * **Sony Playstation (PSX/PS1):**    
-[Mednafen](http://mednafen.sourceforge.net/) | [PCSX-Reloaded](https://pcsxr.codeplex.com)
+[Mednafen](http://mednafen.sourceforge.net/) | [PCSX-Reloaded](https://pcsxr.codeplex.com) | [pSX](http://psxemulator.gazaxian.com/) | [ePSXe](http://www.epsxe.com/)
 * **Sony Playstation 2 (PS2):**    
 [PCSX2](http://pcsx2.net/)
 * **Super Nintendo Entertainment System (SNES):**  
-[Mednafen](http://mednafen.sourceforge.net/) | [SNES9X](www.snes9x.com)
-* **Sega Genesis:**    
-[Mednafen](http://mednafen.sourceforge.net/)
-* **Sega Master System:**  
-[Mednafen](http://mednafen.sourceforge.net/)
+[Mednafen](http://mednafen.sourceforge.net/) | [SNES9X](www.snes9x.com) | [BSNES](http://byuu.org/bsnes/) | [Higan](http://byuu.org/higan/)
 * **Virtual Boy:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Wonderswan:**    
