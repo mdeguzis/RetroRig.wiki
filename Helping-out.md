@@ -29,27 +29,21 @@ If you are interested in writing documentation, just submit a contact inquiry (t
 <a name="gamepad"></a>
 ***
 ### Gamepad testing
-There is a large need for folks to test out other gamepads. Since there are many configuration files, I ask that you submit a tarball or zip archive of your emulator configurations via the contact page on www.libregeek.org, or note them in a pull request. 
+There is a large need for folks to test out other gamepads. Since there are many configuration files, I ask that you submit a tarball or zip archive of your emulator configurations via the contact page on www.libregeek.org, or note them in a pull request. If there is enough demand to support new controllers, I will make supporting them a larger priority.
 
-The following controllers are currently supported:
-````
-Xbox 360 (wireless)
-Xbox 360 (wired)
-````
+The following controllers are currently supported: [Supported Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation#gamepads)
 
 The following configurations affect controller usability:
 ````
-$HOME/.qjoypad3/ 
-$HOME/.dolphin-emu/
-$HOME/.config/mupen64plus/
-$HOME/.nestopia/
-$HOME/.gens/
-$HOME/.zsnes/
-$HOME/.mame/cfg/
-$HOME/.pcsx/
-$HOME/.config/pcsx2/
-$HOME/.stella/
-$HOME/.mednafen/
+$HOME/retrorig/.qjoypad3/ 
+$HOME/retrorig/.config/antimicro
+$HOME/retrorig/.dolphin-emu/
+$HOME/retrorig/.config/mupen64plus/
+$HOME/retrorig/.mame/cfg/
+$HOME/retrorig/.pcsx/
+$HOME/retrorig/.config/pcsx2/
+$HOME/retrorig/.stella/
+$HOMEretrorig//.mednafen/
 /usr/share/xboxdrv/ (your xboxdrv config file, if modified)
 /etc/init.d/ (your xboxdrv init script, if modified)
 ````
@@ -91,7 +85,6 @@ I make daily changes to this project, so if you notice something wrong, please s
 ````
 * master - "stable" (as much as I can I suppose)
 * beta - "test bed" for changes to merge into master
-* vbox-beta - branch for beta vbox implementation
 ````
 The beta branch is mainly for development purposes, and should be considered "unstable."
 
