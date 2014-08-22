@@ -53,7 +53,7 @@ git checkout <platform>
 sudo ./retrorig_setup.sh
 ````
 
-Substitute `<platform>` with your Linux distribution. See the branches pulldown menu for all available options.You can also download a zip file or by other means on the github page.
+Substitute `<platform>` with your Linux distribution. See the branches pulldown menu at the top of the github repository for all available options (or the branches page link).You can also download a zip file or by other means on the github page.  
 
 You can also download a zip file or by other means on the github page.
 
