@@ -40,9 +40,9 @@ Below is a listing of known emulators I have come into contact with, and have po
 * **Neo-Geo Pocket:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Neo-Geo AES**  
-[MESS](www.mess.org) | [Full MESS System Listing](http://www.progettoemma.net/mess/sysset.php)
+[MESS](www.mess.org)
 * **Neo-Geo CD**    
-[MESS](www.mess.org) | [Full MESS System Listing](http://www.progettoemma.net/mess/sysset.php)
+[MESS](www.mess.org)
 * **Nintendo 3DS**  
 [Citra](https://github.com/citra-emu/citra)
 * **Nintendo 64:**      
