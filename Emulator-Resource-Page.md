@@ -34,7 +34,7 @@ Below is a listing of known emulators I have come into contact with, and have po
 * **Gameboy Color:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Gameboy Advance:**    
-[Mednafen](http://mednafen.sourceforge.net/) | [iDeaS](http://ciacin.site90.com/ideas.php) | [higan](http://byuu.org/higan/) | [VisualBoyAdvance](http://vba.ngemu.com/)| [VisualBoyAdvance 2](http://code.google.com/p/gbxemu/) | [VisualBoyAdvance-M](http://vba-m.com/) | 
+[Mednafen](http://mednafen.sourceforge.net/) | [iDeaS](http://ciacin.site90.com/ideas.php) | [higan](http://byuu.org/higan/) | [VisualBoyAdvance](http://vba.ngemu.com/)| [VisualBoyAdvance 2](http://code.google.com/p/gbxemu/) | [VisualBoyAdvance-M](http://vba-m.com/) 
 * **Microsoft Xbox**  
 [XQEMU](https://github.com/espes/xqemu)
 * **Neo-Geo Pocket:**    
