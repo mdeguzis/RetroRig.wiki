@@ -1,8 +1,7 @@
 ### Table of Contents
 * [About](#about)
 * [Emulators under review](#review)
-* [Project Pages](#proj)
-* [Source Code](#source)
+* [List of Known Emulators](#list)
 * [General Lists](#general)
 
 <a name="about"></a>
@@ -17,9 +16,9 @@ If you wish to see emulators being currently assessed, considered, or researched
 * [Ubuntu](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Ubuntu)
 * [Debian Jessie](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Debian Jessie)
 
-<a name="proj"></a>
+<a name="list"></a>
 ***
-### Project Pages
+### List of Known Emulators
 * **Atari 2600:**    
 [Stella](http://stella.sourceforge.net/)  
 * **Atari Lynx:**    
