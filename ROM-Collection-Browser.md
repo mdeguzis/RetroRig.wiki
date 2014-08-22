@@ -250,7 +250,7 @@ Notes: You must specify .toc or .cue (with .bin or .img) file, if you use .bin d
 Emulator in use: mednafen    
 Emulator parameters: %ROM%  
 Accepted formats for ROMs: *.cue, *.iso 
-Notes: 
+Notes: Requires BIOS bios files, see [PCSX2](https://github.com/ProfessorKaos64/RetroRig/wiki/PCSX2) for more
 
 ***
 #### Super Nintendo Entertainment System
