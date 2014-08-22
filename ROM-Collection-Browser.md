@@ -156,7 +156,7 @@ Same as above, but a secondary area to change the layout.
 * **scraper name**  
 Here you can change the order of the scrapers or delete the ones already made. This mainly is for ordering, as you cannot just substitute a website name here.
 
-<a name="formats"></a>
+<a name="Emulator specific configurations"></a>
 ***
 ### Formats
 RCB accepts many formats for emulators, as well as many launch flags and options. Below is how RetroRig currently has these setup:
@@ -197,21 +197,21 @@ Notes:
 
 ***
 #### MAME
-Emulator in use: mame (Ubuntu build)  
+Emulator in use: MAME (Ubuntu build)    
 Emulator parameters: %ROM%      
 Accepted formats for ROMs: *.zip  
 Notes: Some games require BIOS files to be placed under RetroRig/ROMs/MAME  
 
 ***
 #### Neo-Geo CDZ
-Emulator in use: mess  
+Emulator in use: MESS  
 Emulator parameters: neocdz -cdrom "%ROM%"     
 Accepted formats for ROMs: *.cue   
 Notes: Requires BIOS files be placed under RetroRig/BIOS/MESS  
 
 ***
 #### Nintendo Gamecube
-Emulator in use: mess  
+Emulator in use: Dolphin  
 Emulator parameters: -b -e "%ROM%"     
 Accepted formats for ROMs: *.iso   
 Notes:  
