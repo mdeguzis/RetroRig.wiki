@@ -19,6 +19,8 @@ If you wish to see emulators being currently assessed, considered, or researched
 <a name="list"></a>
 ***
 ### List of Known Emulators
+Below is a listing of known emulators I have come into contact with, and have pooled from various sites around the web. Please be aware not all emulators listed below are complete projects. The word, in and of itself, is subjective, so I did not include any flags to note as such. Any issues you have with testing emulators that are not listed as the project default (see: [Suggested Emulators](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration#emus)) are not supported by the team. The RetroRig team will do its best to address supported emulator issues, but working with upstream devs sometimes takes time. If you need an immediate answer or help, please see that emulators project page or source website.
+
 * **Atari 2600:**    
 [Stella](http://stella.sourceforge.net/)
 * **Atari Jaguar:**  
@@ -29,6 +31,8 @@ If you wish to see emulators being currently assessed, considered, or researched
 [Mednafen](http://mednafen.sourceforge.net/)
 * **GBA:**    
 [Mednafen](http://mednafen.sourceforge.net/)
+* **Microsoft Xbox**  
+[XQEMU](https://github.com/espes/xqemu)
 * **Nintendo 64:**    
 [Mupen64Plus](https://code.google.com/p/mupen64plus/)  
 * **Neo-Geo Pocket:**    
@@ -59,11 +63,6 @@ If you wish to see emulators being currently assessed, considered, or researched
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Wonderswan:**    
 [Mednafen](http://mednafen.sourceforge.net/)
-
-<a name="source"></a>
-***
-### Source Code
-* [XQEMU (Microsoft Xbox)](https://github.com/espes/xqemu)
 
 <a name="general"></a>
 ***
