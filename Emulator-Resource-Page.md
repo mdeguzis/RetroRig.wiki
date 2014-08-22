@@ -1,7 +1,8 @@
 ### Table of Contents
 * [About](#about)
 * [Emulators under review](#review)
-* [List of Known Emulators](#list)
+* [List of Known Dedicated Emulators](#list)
+* [List of Known Multi-Platform Emulators](#listmulti)
 * [Emulator and System-Specific Lists](#syslist)
 * [General Lists](#general)
 
@@ -19,7 +20,7 @@ If you wish to see emulators being currently assessed, considered, or researched
 
 <a name="list"></a>
 ***
-### List of Known Emulators
+### List of Known Dedicated Emulators
 Below is a listing of known emulators I have come into contact with, and have pooled from various sites around the web. Please be aware not all emulators listed below are complete projects. The word, in and of itself, is subjective, so I did not include any flags to note as such. Any issues you have with testing emulators that are not listed as the project default (see: [Suggested Emulators](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration#emus)) are not supported by the team. The RetroRig team will do its best to address supported emulator issues, but working with upstream devs sometimes takes time. If you need an immediate answer or help, please see that emulators project page or source website.
 
 * **Atari 2600:**    
@@ -62,16 +63,38 @@ Below is a listing of known emulators I have come into contact with, and have po
 [Mednafen](http://mednafen.sourceforge.net/) | [Dgen](http://tamentis.com/projects/dgen/) | [Gens/GS I/II](http://segaretro.org/Gens/GS)
 * **Sega Master System:**    
 [Mednafen](http://mednafen.sourceforge.net/)
+* **Sega Saturn**  
+[Yabause](http://yabause.org/) | [Saturn.emu](http://www.explusalpha.com/home/saturn-emu)
 * **Sony Playstation (PSX/PS1):**    
 [Mednafen](http://mednafen.sourceforge.net/) | [PCSX-Reloaded](https://pcsxr.codeplex.com) | [pSX](http://psxemulator.gazaxian.com/) | [ePSXe](http://www.epsxe.com/)
 * **Sony Playstation 2 (PS2):**    
 [PCSX2](http://pcsx2.net/)
+* **Sony Playstation 3 (PS3):**  
+[RPCS3](http://en.wikipedia.org/wiki/RPCS3)
 * **Super Nintendo Entertainment System (SNES):**  
 [Mednafen](http://mednafen.sourceforge.net/) | [SNES9X](www.snes9x.com) | [BSNES](http://byuu.org/bsnes/) | [Higan](http://byuu.org/higan/) | [SNEeSe](http://sourceforge.net/projects/sneese/) | [ZSNES](http://zsnes.com/)
-* **Virtual Boy:**    
+* **TurboGraphx 16 (PC Engine)**  
+[Mednafen](http://mednafen.sourceforge.net/) | [Hu-Go!](http://zeograd.com/) 
+* **Virtual Boy:**  
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Wonderswan:**    
 [Mednafen](http://mednafen.sourceforge.net/)
+
+<a name="list"></a>
+***
+### List of Known Mutli System Emulators
+This listing covers obscure emulators (mainly arcade), and emulators that cover a wide range of systems).
+
+* **[MESS](http://www.progettoemma.net/mess/sysset.php)**    
+Too many to list
+* **[Mednafen](http://sourceforge.net/projects/mednafen/)**    
+Atari Lynx, NES, SNES, Virtual Boy, Game Boy, Game Boy Color, Game Boy Advance, Master System, Sega Game Gear, Sega Genesis, PlayStation, Neo Geo Pocket, Neo Geo Pocket Color, WonderSwan, TurboGrafx-16, TurboGrafx-CD, SuperGrafx, PC-FX
+* **[RetroArch](http://www.libretro.com/)**  
+PlayStation 1, Nintendo Entertainment System, Super Nintendo, Game Boy/Game Boy Color, Game Boy Advance, SEGA Genesis/Mega Drive, SEGA CD/Mega CD, SEGA Master System/SEGA Game Gear, Arcade, Virtual Boy, PC Engine/PC Engine CD, Neo Geo Pocket Color, Wonderswan Color/SwanCrystal
+* **[RetroCopy](http://www.retrocopy.com/)**  
+SG-1000, SC-3000, Master System, Game Gear, Mega Drive, NES, Various arcade systems
+* **[WinUAE](http://www.winuae.net/)**  
+Amiga CD32, Commodore CDTV, other Amiga
 
 <a name="syslist"></a>
 ***
