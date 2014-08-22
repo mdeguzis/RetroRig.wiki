@@ -46,7 +46,7 @@ Below is a listing of known emulators I have come into contact with, and have po
 * **Nintendo 3DS**  
 [Citra](https://github.com/citra-emu/citra)
 * **Nintendo 64:**      
-[Mupen64](http://mupen64.emulation64.com/) | [Mupen64Plus](https://code.google.com/p/mupen64plus/) | [Cen64]](https://github.com/tj90241/cen64)
+[Mupen64](http://mupen64.emulation64.com/) | [Mupen64Plus](https://code.google.com/p/mupen64plus/) | [Cen64](https://github.com/tj90241/cen64)
 * **Nintendo Entertainment System (NES):**    
 [Mednafen](http://mednafen.sourceforge.net/) | [Nestopia](nestopia.sourceforge.net) | [FCEUX](http://fceux.com/web/home.html) | [FakeNES](http://sourceforge.net/projects/fakenes/) | [TuxNES](http://tuxnes.sourceforge.net/) | [Higan](http://byuu.org/higan/)
 * **Nintendo DS**  
