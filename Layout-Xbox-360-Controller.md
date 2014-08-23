@@ -14,6 +14,7 @@
 * [Mednafen (TurboGraphx 16)](#medtb16)
 * [Mupen64plus (Nintendo 64)](#mupen64plus)
 * [MESS (Neo Geo CDZ)](#mess-neocdz)
+* [MESS (Neo Geo AES)](#mess-aes)
 * [PCSX2 (Playstation 2)](#pcsx3)
 * [PPSSPP (Playstation Portable)](#ppsspp)
 * [Stella (Atari 2600)](#stella)
@@ -45,8 +46,8 @@ Exit emulator (Guide)
 A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9.
 
 ````
-Primary Control: Joystick
-UI Navigation: Joystick
+Primary Control: Joystick or Dpad
+UI Navigation: Joystick or Dpad
 UI Cancel (Guide)
 UI Select (A)
 UI Page UP (LB)
@@ -243,6 +244,7 @@ Exit emulator (Guide)
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
 ````
+
 <a name="mess-neocdz"></a>
 ***
 ##### MESS (Neo Geo CDZ)
@@ -250,8 +252,8 @@ Quick Load State (Right-Thumstick click)
 The "Input (general)" controls seem to me shared by MAME (which I configured first). This seems to be only on first run of the emulator, as each subsequent time, changes were kept separate. The difference with MESS is I configure them **by system**, such as the Neo-Geo CDZ here.
 
 ````
-Primary Control: Joystick
-UI Navigation: Joystick
+Primary Control: Joystick or Dpad
+UI Navigation: Joystick or Dpad
 UI Cancel (Guide)
 UI Select (A)
 UI Page UP (LB)
@@ -274,6 +276,39 @@ Volume Up: Right joystick down
 Quick Save State (Left-Thumbstick click), requires slot number 0-9!
 Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
+
+<a name="mess-aes"></a>
+***
+##### MESS (Neo Geo AES)
+
+The "Input (general)" controls seem to me shared by MAME (which I configured first). This seems to be only on first run of the emulator, as each subsequent time, changes were kept separate. The difference with MESS is I configure them **by system**, such as the Neo-Geo CDZ here.
+
+````
+Primary Control: Joystick or Dpad
+UI Navigation: Joystick or Dpad
+UI Cancel (Guide)
+UI Select (A)
+UI Page UP (LB)
+UI Page Down (RB)
+Pause (LT)
+Config Menu (RT)
+P1-P2 Start (Start)
+P1-P2 Select (Select)
+P1-P2 Button 1 (A)
+P1-P2 Button 2 (B)
+P1-P2 Button 3 (X)
+P1-P2 Button 4 (Y)
+P1-P2 Exit (Guide)
+1 Player Start (Start)
+2 Player Start (Start) 
+P1 Coin Insert (RB)
+P2 Coin Insert (RB)
+Volume Up: Right joystick up
+Volume Up: Right joystick down
+Quick Save State (Left-Thumbstick click), requires slot number 0-9!
+Quick Load State (Right-Thumstick click), requires slot number 0-9!
+````
+
 
 <a name="mupen64plus"></a>
 ***
