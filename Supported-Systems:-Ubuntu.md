@@ -6,7 +6,8 @@
 * Game Boy Color
 * Game Boy Advance
 * MAME
-* Neo Geo CDZ (US)
+* Neo Geo (aka "AES")
+* Neo Geo CD (aka "CDZ")
 * Nintendo Entertainment System
 * Nintendo 64
 * Nintendo Gamecube
