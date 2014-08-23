@@ -73,7 +73,6 @@ RetroRig/ROMs
 ```
 The RetroRig folder will be wherever you ran the install script. Most folks will use the default setup location of their home folder, but it should be located in your $HOME directory. When you start RetroRig for the first time, Rom Collection Browser will ask you to import your ROMs. You can choose to import for just one system or all of them. If you wish the import to be as fast as possible and don't need game scrapers, you can choose to turn them off at before importing. See the [Rom Collection Browser](https://github.com/ProfessorKaos64/RetroRig/wiki/ROM-Collection-Browser) wiki page for more.
 
-
 <a name="bios"></a>
 ***
 ### BIOS Files:
@@ -84,14 +83,15 @@ I will not provide any BIOS/ROM files for systems that require them. It is far t
 The following consoles/emulators require BIOS files to function:
 
 * Neo-Geo CDZ (MESS)
+* Neo-Geo AES (MESS)
 * PS1/PSX (Mednafen)
 * PS2 (PCSX2)
 * Atari Lynx (Mednafen)
 * Various MAME titles (MAME)
 
-In order to use these emulators, you must place the required zip file containing the necessary files into the `RetroRig/BIOS/[emulator]` folder, or within the ROMs directory for that system. Both paths can be used interchangeably. For example, for Neo-Geo CDZ, place the zip file "neocdz.zip" into the BIOS/MESS" folder. Please see external documentation wiki section for help on naming the zip files, and caveats to watch out for. You can use the "BIOS checker" feature of the settings menu to verify any available ROM sets. 
+In order to use these emulators, you must place the required zip file **containing the necessary files** into the `RetroRig/BIOS/[emulator]` folder, or within the ROMs directory for that system. Both paths can be used interchangeably. For example, for Neo-Geo CDZ, place the zip file "neocdz.zip" into the `Retrorig/BIOS/MESS` folder. You can use the "BIOS checker" feature of the settings menu to verify any available ROM sets. 
 
-Please refer to the given consoles wiki page under [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components) for more.
+Please refer to the given consoles wiki page under [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components) for more. Also, see the external documentation wiki section for help on naming the zip files, and caveats to watch out for.
 
 ##### MESS BIOS Files:
 You may run `mess [system_name] -verify` on the command line to do the same as what the BIOS checker does internally for MESS. For example, for Neo-Geo CDZ, run `mess neocdz -verify` Take note that MESS uses a single dash mark, unlike most common Unix/Linux commands, which use two dash marks (with a single dash to separate words).
