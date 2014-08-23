@@ -249,7 +249,7 @@ Quick Load State (Right-Thumstick click)
 ***
 ##### MESS (Neo Geo CDZ)
 
-The "Input (general)" controls seem to me shared by MAME (which I configured first). This seems to be only on first run of the emulator, as each subsequent time, changes were kept separate. The difference with MESS is I configure them **by system**, such as the Neo-Geo CDZ here.
+The "Input (general)" controls seem to me shared by MAME (which I configured first). This seems to be only on first run of the emulator, as each subsequent time, changes were kept separate. The difference with MESS is I configure them **by system**, such as the Neo Geo CDZ here.
 
 ````
 Primary Control: Joystick or Dpad
@@ -281,7 +281,7 @@ Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ***
 ##### MESS (Neo Geo AES)
 
-The "Input (general)" controls seem to me shared by MAME (which I configured first). This seems to be only on first run of the emulator, as each subsequent time, changes were kept separate. The difference with MESS is I configure them **by system**, such as the Neo-Geo CDZ here.
+The "Input (general)" controls seem to me shared by MAME (which I configured first). This seems to be only on first run of the emulator, as each subsequent time, changes were kept separate. The difference with MESS is I configure them **by system**, such as the Neo Geo AES here.
 
 ````
 Primary Control: Joystick or Dpad
