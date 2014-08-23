@@ -3,7 +3,8 @@
 * [Using Rom Collection Browser](#using)  
 1.[ The Context Menu](#r-context)    
 2.[ Browsing the main screen](#r-browse)      
-3.[ Importing Games / Artwork and Info](#r-import)    
+3.[ Importing Games / Artwork and Info](#r-import)  
+4.[ Changing emulator Launch settings](#r-settings)
 * [Configuration File Locations](#config)  
 * [Manually editing RCB](#manual)
 * [Formats](#formats)
@@ -57,7 +58,7 @@ The current list of scraping websites (base on RCB's config.xml) is:
 For all other information, please see the [RCB Google Code](https://code.google.com/p/romcollectionbrowser/) page.
 
 <a name="r-settings"></a>
-##### Changing emulator settings
+##### Changing emulator Launch settings
 RetroRig (since 0.9.x) uses it's own "dotfile", meaning, instead of configuration files living in your user directory in areas like `~/.xbmc` or `~/.mame`, the project employs its own dotfile called `.retrorig`. This is done to separate our configuration files from anything the user has, avoiding confrontation and conflicting scenarios.
 
 ##### Method 1
