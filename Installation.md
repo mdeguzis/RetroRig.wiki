@@ -91,12 +91,12 @@ The following consoles/emulators require BIOS files to function:
 
 In order to use these emulators, you must place the required zip file **containing the necessary files** into the `RetroRig/BIOS/[emulator]` folder, or within the ROMs directory for that system. Both paths can be used interchangeably. For example, for Neo-Geo CDZ, place the zip file "neocdz.zip" into the `Retrorig/BIOS/MESS` folder. You can use the "BIOS checker" feature of the settings menu to verify any available ROM sets. 
 
-Please refer to the given consoles wiki page under [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components) for more. Also, see the external documentation wiki section for help on naming the zip files, and caveats to watch out for.
+Please refer to the given emulators wiki page under [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components) for more. Also, see the external documentation wiki section for help on naming the zip files, and caveats to watch out for.
 
 ##### MESS BIOS Files:
 You may run `mess [system_name] -verify` on the command line to do the same as what the BIOS checker does internally for MESS. For example, for Neo-Geo CDZ, run `mess neocdz -verify` Take note that MESS uses a single dash mark, unlike most common Unix/Linux commands, which use two dash marks (with a single dash to separate words).
 
-If you want to know **which** BIOS files a required MESS console needs, simple try to run the game. See the [Mess](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki page for details on launching games with MESS under RetroRig.
+For example, if you want to know **which** BIOS files a required MESS console needs, simple try to run the game. See the [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/MESS) wiki page for details on launching games with MESS under RetroRig.
 
 <a name="vbox"></a>
 ***
