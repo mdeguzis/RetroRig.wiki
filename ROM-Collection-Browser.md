@@ -1,7 +1,10 @@
 ### Table of Contents
 * [About ROM Collection Browser](#about)
-* [Using Rom Collection Browser](#using)
-* [Configuration File Locations](#config)
+* [Using Rom Collection Browser](#using)  
+1.[ The Context Menu](#r-context)    
+2.[ Browsing the main screen](#r-browse)      
+3.[ Importing Games / Artwork and Info](#r-import)    
+* [Configuration File Locations](#config)  
 * [Manually editing RCB](#manual)
 * [Formats](#formats)
 
@@ -10,17 +13,19 @@
 ###  About ROM Collection Browser
 With this XBMC addon you can browse and launch emulator roms and standalone games (Windows, Linux, Mac and Xbox). It will scrape game info and artwork from various online sources or imports local available game descriptions, images and videos. RCB can also parse simple text and xml files with additional game information like genre, publisher, developer, release year, etc. 
 
-<a name="about"></a>
+<a name="using"></a>
 ***
 ###  Using ROM Collection Browser
 
 Using RCB is quite easy. Refer to the [gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) section for the layout of the controller you are using. Most of it is self explanatory, but here are some hints:
 
+<a name="r-context"></a>
 ##### The Context Menu  
 The context button (X on the 360 controller or □ square on PS3) will bring up a list of things you can do with RCB. From here you can import games or scrape the game systems for artwork, as well as define favorite games you can easily launch from the fly-in search menu (by pressing left) There are other advanced settings here, which are best left to the developer page below.
 
 ![alt text](http://i.imgur.com/iTRY6iI.jpg "RCB Main")
 
+<a name="r-browse"></a>
 ##### Browsing the main screen  
 The only thing to be aware of, is if you chooose to skip the game scrapers for obtaining boxart and game information, the default large view can look a little sparse. By default, pressing down on the dpad a few times will pop up a small bar that will allow you to change the view to something you would prefer. Depending on your current view, you may have to press right on the dpad a few times to get this same menu. Pressing up will always bring down the emulator sort screen (for now).  
 
@@ -31,7 +36,8 @@ Summary of browsing actions
 * Up/Down - browser games
 * "C" on your keybaord, or the assigned gamepad button ([Gamepad Layouts](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts))
 
-##### Importing Games / Artwork / Info Pane
+<a name="r-import"></a>
+##### Importing Games / Artwork and Info
 A common question or issue is folks not getting the proper game artwork or meta information. There are a few things you can do:
 * Try a different scraper as the first one in the list when importing games
 * Choose to "rescrape selected title" using the context menu (C on keybaord or see the [gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts) section for XBMC controls)
@@ -50,7 +56,14 @@ The current list of scraping websites (base on RCB's config.xml) is:
 
 For all other information, please see the [RCB Google Code](https://code.google.com/p/romcollectionbrowser/) page.
 
+<a name="r-settings"></a>
 ##### Changing emulator settings
+RetroRig (since 0.9.x) uses it's own "dotfile", meaning, instead of configuration files living in your user directory in areas like `~/.xbmc` or `~/.mame`, the project employs its own dotfile called `.retrorig`. This is done to separate our configuration files from anything the user has, avoiding confrontation and conflicting scenarios.
+
+##### Method 1
+For Ubuntu Beta Users (soon to merge to master after testing), you can use the "RetroRig Settings" menu from the main screen of RetroRig. Some files are text-only and require editing those files and knowledge of how to do so. Please see the [Individual Components](https://github.com/ProfessorKaos64/RetroRig/wiki/Individual-Components) page for help, as well as the [Advanced Configuration](https://github.com/ProfessorKaos64/RetroRig/wiki/Advanced-Configuration) wiki page. Both of those pages will expand over time.
+
+##### Method 2
 One way to tweak your settings (rather than copy files outside retrorig into the ~/.retrorig area), is to remove the emulator params, and relaunch RCB. This time the emulator will pop up (for those that have a gui), and you can tweak your settings. Otherwise, please see the emulators standalone wiki page for configuration file locations.
 
 Example:
