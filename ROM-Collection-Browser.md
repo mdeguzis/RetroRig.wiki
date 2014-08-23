@@ -46,7 +46,7 @@ A common question or issue is folks not getting the proper game artwork or meta 
 * Adjust the scraping mode to a more "loose" mode that may match the title you are looking for
 * Add the game art manually from file ("local" scraper option)
 
-For **Neo Geo (AES) users**, it is best to use the "Interactive: Select Matches" mode. The default scraper should be "GiantBomb.com" (preset)
+For **Neo Geo (AES) users**, it is best to use the "Interactive: Select Matches" mode. The default scraper should be "GiantBomb.com" (preset scraper). You will sometimes get artwork for, say Sega Saturn, or Neo Geo CD, but artwork is better than no artwork! This is what the source scraper website has uploaded. If you wish to have proper artwork, you will need to contact or work with the scraper site to get the proper artwork uploaded. Some sites allow you to upload proper artwork without trouble. You can also change the scraper to local artwork and select a file.
 
 The current list of scraping websites (base on RCB's config.xml) is:
 * [www.thegamesdb.net](http://www.thegamesdb.net)
