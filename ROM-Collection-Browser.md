@@ -31,7 +31,7 @@ Summary of browsing actions
 * Up/Down - browser games
 * "C" on your keybaord, or the assigned gamepad button ([Gamepad Layouts](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts))
 
-##### Game Artwork and information
+##### Importing Games / Artwork / Info Pane
 A common question or issue is folks not getting the proper game artwork or meta information. There are a few things you can do:
 * Try a different scraper as the first one in the list when importing games
 * Choose to "rescrape selected title" using the context menu (C on keybaord or see the [gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads#layouts) section for XBMC controls)
@@ -39,7 +39,9 @@ A common question or issue is folks not getting the proper game artwork or meta 
 * Adjust the scraping mode to a more "loose" mode that may match the title you are looking for
 * Add the game art manually from file ("local" scraper option)
 
-The curernt list of scraping websites (base on RCB's config.xml) is:
+For **Neo Geo (AES) users**, it is best to use the "Interactive: Select Matches" mode. The default scraper should be "GiantBomb.com" (preset)
+
+The current list of scraping websites (base on RCB's config.xml) is:
 * [www.thegamesdb.net](http://www.thegamesdb.net)
 * [www.archive.vg](http://www.archive.vg)
 * [www.mobygames.com](http://www.mobygames.com)
