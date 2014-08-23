@@ -25,7 +25,7 @@ The configuraiton files for this component are located at:
 <a name="bios"></a>
 ***
 ### BIOS files
-A substantial portion of supported MESS systems require BIOS files to function properly. Generally this involves a zip file, created by you or someone else, that contains all the individual files needed to run the system. I will **not** provide these, as it is legally questionable. If you do possess these, you can load them with the "BIOS Loader" under the Settings Menu in RetroRig, or manually (seen below).  I will note what I have encountered as required files.
+A substantial portion of supported MESS systems require BIOS files to function properly. Generally this involves a zip file, created by you or someone else, that contains all the individual files needed to run the system. I will **not** provide these, as it is legally questionable. If you do possess these, you can load them with the "BIOS Loader" under the Settings Menu in RetroRig, or manually (seen below).  Many ROMs, especially in the MAME4ALL ROMset, contain the necessary BIOS files inside the game archives.
 
 #### Placing the BIOS files manually
 Simply copy the zip archive into `/RetroRig/BIOS/MAME` directory under the RetroRig install directory. You can also place these files into the system folder, such as under `RetroRig/ROMs/MAME/`
@@ -56,7 +56,7 @@ Games run pretty effortlessly under the current implementation in Ubuntu 14.04 L
 **or**  
 `RetroRig/BIOS/MAME`
 
-Many games that are in a zip format contain the necessary ROM/BIOS files in them (especially if you usesd the MAME4ALL ROM-set), but many still need their respective files. You can check that files are required by exiting RetroRig and inputting this on the terminal, substituting `Your_Game` with the title of the file/game you have:
+Many games that are in a zip format contain the necessary ROM/BIOS files in them (especially if you used the MAME4ALL ROM-set), but many still need their respective files. You can check that files are required by exiting RetroRig and inputting this on the terminal, substituting `Your_Game` with the title of the file/game you have:
 
 `mame Your_Game.zip`
 
