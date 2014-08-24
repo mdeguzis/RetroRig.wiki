@@ -38,7 +38,7 @@ In testing I have found these to be required BIOS files:
 * 000-lo.lo
 * neocd.bin
 
-Please see the "Checking/Verifying the required BIOS files" section below if you still have issues identifying the required files.
+Please see the "Checking/Verifying the required BIOS files" section below if you still have issues identifying the required files. I can tell you first hand, that if you have the files above, often times your ROM is not for the AES/CD/CDZ, or improperly made. The verify function is the most useful option flag you can have at your arsenal. Use it well :)
 
 ##### Creating the zip archive
 For best results, I have found it is best to place the original zip archive (if you have a bulk zip archive of BIOS files for Neo Geo) on the target machine. From there, extract the archive with the typical Archive Roller, or via the command line. Finally, create your new archive (e.g. aes.zip) using the required files. 
