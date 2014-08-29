@@ -4,6 +4,7 @@
 * [System BIOS files](#bios)
 * [Running Games Under MESS](#games)
 * [Editing the Gamepad Controls](#gamepad)
+* [Console/System-Specific Notes](#consys)
 * [Additional Reading](#readmore)
 * [Troubleshooting](#trouble)
 
@@ -88,6 +89,25 @@ Please see the links in the [Additional Reading](#readmore) section below for mo
 ###  Editing the Gamepad Controls
 Currently, the support gamepads allow the configuration menu to either be called with `TAB` or with the `Right Trigger` on the gamepad (`R2` for PS3 Controllers). Here, you can reassign buttons or correct any control you want.
 
+<a name="consys"></a>
+***
+### Console/System-Specific Notes
+This section contains notes regarding supported consoles or systems using the MESS emulator. Here, you can find notes about emulation quirks, tips, and tricks. You can also find compatibility notes here pertaining to use of the system. Most of this information is direct from the MESS team's wiki.
+
+##### Neo Geo AES
+Overall emulation:    good      
+Color emulation:    good     
+Sound emulation:    good     
+Graphics emulation:    good     
+Savestates:    supported     
+
+##### Neo Geo CDZ (US)
+Overall emulation:    good      
+Color emulation:    good     
+Sound emulation:    good     
+Graphics emulation:    good     
+Savestates:    unsupported by MESS team    
+
 <a name="readmore"></a>
 ***
 ### Additional Reading
@@ -102,3 +122,7 @@ Currently, the support gamepads allow the configuration menu to either be called
 ***
 ### Troubleshooting
 This section will contain any issues that are common to users and the MESS emulator system. Otherwise, please enter an issues ticket and we will work with your from there.
+
+##### Save State Loading crashes
+Affects: Neo Geo CDZ/AES
+Description: Currently, loading a save state after exiting and restarting the MESS emulator crashes the game more often than not. The team is currently evaluating some options, but if you require proper save states and loading, it is suggested to play the the MVS game version under the MAME emulation system.
