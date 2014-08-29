@@ -96,6 +96,7 @@ Goals for next release:
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
 * Automatic installation into deb package and should controller selection / other settings in RetroRig/XBMC itself.
+* Virtual Jaguar support
 * Backup all saved games
 * Reorganize emulation configuration files and move "general purpose" configurations to a general location in the repo
 * Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
