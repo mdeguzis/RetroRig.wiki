@@ -103,5 +103,5 @@ In testing, games such as Mega Man X Collection and Metal Slug Anthology gave me
 
 <a name="issuesgames"></a>
 ***
-##### Known games to have issues with PCSX2
+### Known games to have issues with PCSX2
 * [Metal Slug Anthology](http://forums.pcsx2.net/Thread-Metal-Slug-6-Not-Running-on-Metal-Slug-Anthology) - Metal Slug 6 does not work.
