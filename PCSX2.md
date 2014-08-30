@@ -6,6 +6,7 @@
 * [Default Settings](#defaultgfx)
 * [Running Games with PCSX2 Under RetroRig](#running)
 * [Troubleshooting](#troubleshooting)
+* [Known games to have issues with PCSX2](#issuesgames)
 
 <a name="about"></a>
 ***
@@ -100,5 +101,7 @@ In testing, games such as Mega Man X Collection and Metal Slug Anthology gave me
 * Config > Video (GS) > Plugin Settings
 * Texture Filtering set to `Off`
 
+<a name="issuesgames"></a>
+***
 ##### Known games to have issues with PCSX2
-[Metal Slug Anthology](http://forums.pcsx2.net/Thread-Metal-Slug-6-Not-Running-on-Metal-Slug-Anthology) - Metal Slug 6 does not work.
+* [Metal Slug Anthology](http://forums.pcsx2.net/Thread-Metal-Slug-6-Not-Running-on-Metal-Slug-Anthology) - Metal Slug 6 does not work.
