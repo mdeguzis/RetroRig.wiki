@@ -99,3 +99,6 @@ In testing, games such as Mega Man X Collection and Metal Slug Anthology gave me
 * System > Pause
 * Config > Video (GS) > Plugin Settings
 * Texture Filtering set to `Off`
+
+##### Known games to have issues with PCSX2
+[Metal Slug Anthology](http://forums.pcsx2.net/Thread-Metal-Slug-6-Not-Running-on-Metal-Slug-Anthology) - Metal Slug 6 does not work.
