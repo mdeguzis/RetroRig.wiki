@@ -57,6 +57,8 @@ Below is a listing of known emulators I have come into contact with, and have po
 [Dolphin](https://dolphin-emu.org/) | [Gekko](https://code.google.com/p/gekko-gc-emu/)
 * **PC-FX:**  
 [Mednafen](http://mednafen.sourceforge.net/)
+* **Sega CD**  
+[KEGA Fusion](http://www.carpeludum.com/kega-fusion/)
 * **Sega Dreamcast**  
 [lxdream](https://wiki.debian.org/lxdream)
 * **Sega Genesis:**  
