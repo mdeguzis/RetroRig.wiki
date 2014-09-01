@@ -226,18 +226,18 @@ Accepted formats for ROMs: *.cue
 Notes: Requires BIOS files be placed under RetroRig/BIOS/MESS  
 
 ***
+#### Nintendo 64
+Emulator in use: mupen64plus  
+Emulator parameters: %ROM%   
+Accepted formats for ROMs: *.v64,*.z64,*.zip, *.bin 
+Notes:   
+
+***
 #### Nintendo Gamecube
 Emulator in use: Dolphin  
 Emulator parameters: -b -e "%ROM%"     
 Accepted formats for ROMs: *.iso   
 Notes:  
-
-***
-#### Nintendo 64
-Emulator in use: mupen64plus  
-Emulator parameters: %ROM%   
-Accepted formats for ROMs: *.v64,*.z64,*.zip 
-Notes:   
 
 ***
 #### Nintendo Entainment System
