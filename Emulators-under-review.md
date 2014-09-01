@@ -9,3 +9,4 @@ List of emulators under review, research or investigation, but are not yet suppo
 * [Yabause (Sega Saturn)](https://github.com/ProfessorKaos64/RetroRig/wiki/Yabause)
 * [XQEMU (Xbox)](http://emulation.gametechwiki.com/index.php/Xbox_emulators)
 * [FreeDO (3DO)](https://code.google.com/p/freedo/) 
+* [KEGA Fusion (Sega CD and more)](http://www.carpeludum.com/kega-fusion/)
