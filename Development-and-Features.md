@@ -76,6 +76,7 @@ Goals for next release:
 * Support for Playstation 2 (PCSX2)
 * Support for Gamecube (Dolphin)
 * Support for the Atari Lynx (Mednafen)
+* Support for the Sega CD / 32X
 * Code cleanup in master Ubuntu branch
 * Remove uneeded branches
 * Major fixes to PS3 Bluetooth pairing to accurately set correct MAC Address/ID for external programs that require it
