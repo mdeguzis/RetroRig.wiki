@@ -15,8 +15,8 @@ This wiki entry will serve as a resource to locate emulators, if you so wish to 
 ***
 ### Emulators under review
 If you wish to see emulators being currently assessed, considered, or researched for RetroRig, please see the following list:
-* [Ubuntu](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Ubuntu)
-* [Debian Jessie](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Debian Jessie)
+* [Ubuntu](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulators-under-review)
+* Debian Jessie
 
 <a name="list"></a>
 ***
