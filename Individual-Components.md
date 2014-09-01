@@ -15,6 +15,7 @@ Here you can find a current list of the individual components used for RetroRig.
 
 * [Antimicro](https://github.com/ProfessorKaos64/RetroRig/wiki/AntiMicro)
 * [Dolphin](https://github.com/ProfessorKaos64/RetroRig/wiki/Dolphin)
+* [Gens GS](https://github.com/ProfessorKaos64/RetroRig/wiki/Gens-GS)
 * [jstest-gtk](https://github.com/ProfessorKaos64/RetroRig/wiki/jstest-gtk)
 * [PCSX2](https://github.com/ProfessorKaos64/RetroRig/wiki/PCSX2)
 * [PPSSPP](https://github.com/ProfessorKaos64/RetroRig/wiki/PPSSPP)
