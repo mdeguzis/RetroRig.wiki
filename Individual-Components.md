@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About](#about)
 * [Individual Components](#components)
+* [Packaging Status Table](#pkgstatus)
 
 <a name="about"></a>
 ***
@@ -27,3 +28,24 @@ Here you can find a current list of the individual components used for RetroRig.
 * [Ubuntu 14.04 LTS](releases.ubuntu.com/14.04/)
 * [xboxdrv](https://github.com/ProfessorKaos64/RetroRig/wiki/xboxdrv)
 * [XBMC](https://github.com/ProfessorKaos64/RetroRig/wiki/XBMC)
+
+<a name="pkgstatus"></a>
+***
+### Packaging Status Table
+
+| Program Name          |Version                     |Issues          | dual monitor support|Comments|Active
+|:-----------------------|:--------------------------:|:----------------:|:----------------:|:----------------:|:----------------:|
+| dolphin-emu	        | 2:4.0.2.1.0	             | save state sound issue #80   |ok| Wii support work i.p. #106|pk
+| mednafen	            | 0.9.36.2.2	             | |ok|
+| mupen64plus-core      | 2:2.0.1.0	                 | |ok| 
+| libmupen64plus2       | 2:2.0.1.0                  | |ok|
+| mupen64plus-data      | 2:2.0.1.0                  | |ok|
+| mupen64plus (misc. debris)| needs packaging | |n.a.| audio, video, data, etc.|jc 2nd|
+| pcsx2	                | 2:1.2.2.0-testunpatched	 | exit state #100 |not ok||jc 1st|
+| stella	            | 2:4.0.0	                 | |not ok|
+| xbmc	                | 3:13.1.8                   | |ok|
+| antimicro	            | needs packaging           | |n.a.||jc 3rd|
+| PPSSPP| needs packaging           | |not ok|
+| MAME| needs packaging           | |not ok|
+| MESS| needs packaging           | |not ok|
+|gens| needs packaging           | too large borders #107|not ok| |pk|
