@@ -37,6 +37,8 @@ PXSX2 requires a BIOS be placed in the proper location to function properly. In 
 1. Use the main setup file, `retrorig_setup.sh` you used to install RetroRig, under RetroRig Settings > BIOS Loader. This function is needed, due to PCSX2's configuration file explicity needing the exact file name specified, in contrast to Mednafen expecting the file based on the ROM you are using.
 2. Use the RetroRig Settings menu from the main XBMC window (beta only at the moment). Navigate to Emulator Settings > PCSX2. The emulator will launch, which you can then use to select your BIOS file in it's BIOS/Plugin selector.
 
+BIOS files **will not** be provided. Please do not ask for them.
+
 <a name="sysreq"></a>
 ***
 ###  System Requirements
@@ -73,7 +75,7 @@ There are number of tweaks I have made to PCSX2, and they will always be up for 
 * Alpha Correction (FBA): enabled
 * Edge anti-aliasing (AA1): enabled
 
-<a name="about"></a>
+<a name="running"></a>
 ***
 ###  Running Games with PCSX2 Under RetroRig
 It was quite an ordeal to find a cohesive solution to making PCSX2 gamepad-friendly and workable under RetroRig. The general process involves
