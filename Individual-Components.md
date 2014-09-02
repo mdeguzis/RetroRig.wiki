@@ -49,4 +49,4 @@ Here you can find a current list of the individual components used for RetroRig.
 | PPSSPP| needs packaging           | |not ok|
 | MAME| needs packaging           | |not ok|
 | MESS| needs packaging           | |not ok|
-|gens| needs packaging           | too large borders #107|not ok| |pk|
+|gens| needs packaging           | |not ok| |pk|
