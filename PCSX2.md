@@ -19,6 +19,14 @@ The main bottleneck in PS2 emulation is emulating the multi-processor PS2 on the
 
 Source: [Wikipedia](http://en.wikipedia.org/wiki/PCSX2)
 
+<a name="config"></a>
+***
+###  Configuration File Locations
+```
+.retrorig/.config/pcsx2
+.retrorig/.config/pcsx2/inis
+```
+
 <a name="bios"></a>
 ***
 ###  BIOS Files (required component)
@@ -28,12 +36,6 @@ PXSX2 requires a BIOS be placed in the proper location to function properly. In 
 
 1. Use the main setup file, `retrorig_setup.sh` you used to install RetroRig, under RetroRig Settings > BIOS Loader. This function is needed, due to PCSX2's configuration file explicity needing the exact file name specified, in contrast to Mednafen expecting the file based on the ROM you are using.
 2. Use the RetroRig Settings menu from the main XBMC window (beta only at the moment). Navigate to Emulator Settings > PCSX2. The emulator will launch, which you can then use to select your BIOS file in it's BIOS/Plugin selector.
-
-
-<a name="about"></a>
-***
-###  About PCSX2
-PCSX2 is a free and open-source PlayStation 2 emulator for Windows, Linux and OS X and currently the only known Playstation 2 emulator capable of running commercial games.
 
 <a name="sysreq"></a>
 ***
