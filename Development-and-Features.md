@@ -96,6 +96,7 @@ Goals for next release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
+* Start with a solid set of 8 or so emulators, allow users to enable new ones
 * Automatic installation into deb package and should controller selection / other settings in RetroRig/XBMC itself.
 * Virtual Jaguar support
 * Backup all saved games
