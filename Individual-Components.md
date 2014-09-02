@@ -46,6 +46,7 @@ Here you can find a current list of the individual components used for RetroRig.
 | stella	            | 2:4.0.0	                 | |not ok|
 | xbmc	                | 3:13.1.8                   | |ok|
 | antimicro	            | needs packaging           | |n.a.||jc 3rd|
+| qjoypad	            | needs packaging           | |n.a.|||
 | PPSSPP| needs packaging           | |not ok|
 | MAME| needs packaging           | |not ok|
 | MESS| needs packaging           | |not ok|
