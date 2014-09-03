@@ -11,6 +11,8 @@
 * Nintendo Entertainment System
 * Nintendo 64
 * Nintendo Gamecube
+* Sega 32X
+* Sega CD
 * Sega Master System
 * Sega Genesis
 * Sony Playstation
