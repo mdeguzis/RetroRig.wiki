@@ -44,7 +44,7 @@ Exit emulator (PS Button)
 
 <a name="cd32x"></a>
 ***
-##### Gens GS (Sega 32X / Sega CD)
+##### Gens GS (Sega CD/32X)
 This configuration uses the 6-button controller type.
 ````
 Primary Control: Dpad
