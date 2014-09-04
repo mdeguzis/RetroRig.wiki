@@ -1,24 +1,24 @@
 ### Controller Layout: Playstation 3 Sixaxis Controller
 
 * [Atari 2600](#at2600)
-* [Gamecube](#gamecube)
-* [Sega CD/32X](#cd32x)
-* [MAME](#mame)
 * [Atari Lynx](#lynx)
+* [Gamecube](#gamecube)
 * [GBA](#gba)
 * [GBC](#gbc)
+* [MAME](#mame)
+* [Neo Geo CDZ](#neocdz)
+* [Neo Geo AES](#neoaes)
 * [NES](#nes)
+* [Nintendo 64](#n64)
+* [Playstation 2](#ps2)
+* [Playstation Portable](#psp)
 * [PS1/PSX](#ps1)
+* [Sega CD/32X](#cd32x)
 * [Sega Game Gear](#gg)
 * [Sega Genesis](#gen)
 * [Sega Master System](#sms)
 * [SNES](#snes)
 * [TurboGraphx 16](tb16)
-* [Neo Geo CDZ](#neocdz)
-* [Neo Geo AES](#neoaes)
-* [Nintendo 64](#n64)
-* [Playstation 2](#ps2)
-* [Playstation Portable](#psp)
 * [XBMC](#xbmc)
 
 <a name="at2600"></a>
@@ -31,6 +31,23 @@ Fire (× cross)
 Booster top trigger (○ circle)
 Select (Start)
 Reset (Select)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="lynx"></a>
+***
+##### Atari Lynx
+This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
+```
+Primary control: Dpad
+B (inner) (× cross)
+A (outer) (○ circle)
+Option 1 (upper): R1
+Option 2 (lower): R2
+Pause (Start)
+Select (Select)
 Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
@@ -57,24 +74,34 @@ Quick Load State (Right-Thumstick click)
 Exit emulator (PS Button)
 ````
 
-<a name="cd32x"></a>
+<a name="gbc"></a>
 ***
-##### Sega CD/32X
-This configuration uses the 6-button controller type.
+##### GBC
 ````
 Primary Control: Dpad
-A (○ circle)
 B (× cross)
-C (□ square)
-X (L1)
-Y (△ Triangle)
-Z (R1)
-Mode (L2)
+A (○ circle)
 Start (Start)
 Select (Select)
 Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
+````
+
+<a name="gba"></a>
+***
+##### GBA
+````
+Primary Control: Dpad  
+A (○ circle)
+B (× cross)
+Shoulder L (L1)
+Shoulder R (R1)
+Start (Start)  
+Select (Select)  
+Exit emulator (PS Button)  
+Quick Save State (Left-Thumbstick click)  
+Quick Load State (Right-Thumstick click)  
 ````
 
 <a name="mame"></a>
@@ -120,51 +147,68 @@ Quick Save State (Left-Thumbstick click), requires slot number 0-9!
 Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 
-<a name="lynx"></a>
+<a name="neocdz"></a>
 ***
-##### Atari Lynx
-This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
-```
-Primary control: Dpad
-B (inner) (× cross)
-A (outer) (○ circle)
-Option 1 (upper): R1
-Option 2 (lower): R2
-Pause (Start)
-Select (Select)
-Exit emulator (PS Button)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
+##### Neo Geo CDZ
+
+A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
+
+#### Please note!!!
+The joystick is disabled for movement on PS3 Controllers over USB connections **only**. The driver (hid_sony) seems to not want to play nice with some emulators, which for now, seems to be MAME/MESS. The Dpad is completely fine.
+````
+Primary Control: Joystick or Dpad
+Config Menu, in game (R2)
+UI Navigation: Dpad
+UI Cancel (PS Button)
+UI Select (× Cross)
+UI Page UP (L1)
+UI Page Down (R1)
+Pause Game (L2)
+P1 Start (Start)
+P1 Select (Select)
+P1 Button 1 (× Cross)
+P1 Button 2 (○ Circle)
+P1 Button 3 (□ Square)
+P1 Button 4 (△ Triangle)
+P1 Exit (Guide)
+1 Player Start (Start)
+2 Player Start (Start) 
+Volume Up: Right joystick up
+Volume Up: Right joystick down
+Save State (Left-Thumbstick click), requires slot number 0-9!
+Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 
-<a name="gbc"></a>
+<a name="neoaes"></a>
 ***
-##### GBC
-````
-Primary Control: Dpad
-B (× cross)
-A (○ circle)
-Start (Start)
-Select (Select)
-Exit emulator (PS Button)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
-````
+##### Neo Geo AES
 
-<a name="gba"></a>
-***
-##### GBA
+A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
+
+#### Please note!!!
+The joystick is disabled for movement on PS3 Controllers over USB connections **only**. The driver (hid_sony) seems to not want to play nice with some emulators, which for now, seems to be MAME/MESS. The Dpad is completely fine.
 ````
-Primary Control: Dpad  
-A (○ circle)
-B (× cross)
-Shoulder L (L1)
-Shoulder R (R1)
-Start (Start)  
-Select (Select)  
-Exit emulator (PS Button)  
-Quick Save State (Left-Thumbstick click)  
-Quick Load State (Right-Thumstick click)  
+Primary Control: Joystick or Dpad
+Config Menu, in game (R2)
+UI Navigation: Dpad
+UI Cancel (PS Button)
+UI Select (× Cross)
+UI Page UP (L1)
+UI Page Down (R1)
+Pause Game (L2)
+P1 Start (Start)
+P1 Select (Select)
+P1 Button 1 (× Cross)
+P1 Button 2 (○ Circle)
+P1 Button 3 (□ Square)
+P1 Button 4 (△ Triangle)
+P1 Exit (Guide)
+1 Player Start (Start)
+2 Player Start (Start) 
+Volume Up: Right joystick up
+Volume Up: Right joystick down
+Save State (Left-Thumbstick click), requires slot number 0-9!
+Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 
 <a name="nes"></a>
@@ -174,6 +218,65 @@ Quick Load State (Right-Thumstick click)
 Primary Control: Dpad
 A (○ circle)
 B (× cross)
+Start (Start)
+Select (Select)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="n64"></a>
+***
+##### Nintendo 64
+````
+Primary Control: Joystick
+Dpad enabled
+A (× cross)
+B (□ square)
+C Buttons (Right Joystick)
+L (L1)
+R (R1)
+Z Trigger (R2)
+Start (Start)
+Select (Select)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="ps2"></a>
+***
+##### Playstation 2
+````
+Primary Control: Joystick, Dpad
+△ triangle (△ triangle)
+□ square (□ square)
+× cross (× cross)
+○ circle (○ circle)
+L1 (L1)
+R2 (RR)
+R2 (R2)
+L2 (L2)
+Start (Start)
+Select (Select)
+Exit emulator (PS Button) - exit occurs roughly 2 seconds after button is pressed.
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
+
+<a name="psp"></a>
+***
+##### PSP
+````
+Primary Control: Joystick
+Dpad enabled
+△ triangle (△ triangle)
+□ square (□ square)
+× cross (× cross)
+○ circle (○ circle)
+L (L1)
+R (RR)
+Fullscreen toggle (R2)
 Start (Start)
 Select (Select)
 Exit emulator (PS Button)
@@ -203,6 +306,26 @@ R3 (Right Joystick Click)
 Start (Start)
 Select (Select)
 Exit emulator (PS Button)
+````
+
+<a name="cd32x"></a>
+***
+##### Sega CD/32X
+This configuration uses the 6-button controller type.
+````
+Primary Control: Dpad
+A (○ circle)
+B (× cross)
+C (□ square)
+X (L1)
+Y (△ Triangle)
+Z (R1)
+Mode (L2)
+Start (Start)
+Select (Select)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
 
 <a name="gg"></a>
@@ -285,128 +408,6 @@ VI (R1)
 Exit emulator (PS Button)  
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
-````
-<a name="neocdz"></a>
-***
-##### Neo Geo CDZ
-
-A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
-
-#### Please note!!!
-The joystick is disabled for movement on PS3 Controllers over USB connections **only**. The driver (hid_sony) seems to not want to play nice with some emulators, which for now, seems to be MAME/MESS. The Dpad is completely fine.
-````
-Primary Control: Joystick or Dpad
-Config Menu, in game (R2)
-UI Navigation: Dpad
-UI Cancel (PS Button)
-UI Select (× Cross)
-UI Page UP (L1)
-UI Page Down (R1)
-Pause Game (L2)
-P1 Start (Start)
-P1 Select (Select)
-P1 Button 1 (× Cross)
-P1 Button 2 (○ Circle)
-P1 Button 3 (□ Square)
-P1 Button 4 (△ Triangle)
-P1 Exit (Guide)
-1 Player Start (Start)
-2 Player Start (Start) 
-Volume Up: Right joystick up
-Volume Up: Right joystick down
-Save State (Left-Thumbstick click), requires slot number 0-9!
-Load State (Right-Thumstick click), requires slot number 0-9!
-````
-
-<a name="neoaes"></a>
-***
-##### Neo Geo AES
-
-A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
-
-#### Please note!!!
-The joystick is disabled for movement on PS3 Controllers over USB connections **only**. The driver (hid_sony) seems to not want to play nice with some emulators, which for now, seems to be MAME/MESS. The Dpad is completely fine.
-````
-Primary Control: Joystick or Dpad
-Config Menu, in game (R2)
-UI Navigation: Dpad
-UI Cancel (PS Button)
-UI Select (× Cross)
-UI Page UP (L1)
-UI Page Down (R1)
-Pause Game (L2)
-P1 Start (Start)
-P1 Select (Select)
-P1 Button 1 (× Cross)
-P1 Button 2 (○ Circle)
-P1 Button 3 (□ Square)
-P1 Button 4 (△ Triangle)
-P1 Exit (Guide)
-1 Player Start (Start)
-2 Player Start (Start) 
-Volume Up: Right joystick up
-Volume Up: Right joystick down
-Save State (Left-Thumbstick click), requires slot number 0-9!
-Load State (Right-Thumstick click), requires slot number 0-9!
-````
-
-<a name="n64"></a>
-***
-##### Nintendo 64
-````
-Primary Control: Joystick
-Dpad enabled
-A (× cross)
-B (□ square)
-C Buttons (Right Joystick)
-L (L1)
-R (R1)
-Z Trigger (R2)
-Start (Start)
-Select (Select)
-Exit emulator (PS Button)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
-````
-
-<a name="ps2"></a>
-***
-##### Playstation 2
-````
-Primary Control: Joystick, Dpad
-△ triangle (△ triangle)
-□ square (□ square)
-× cross (× cross)
-○ circle (○ circle)
-L1 (L1)
-R2 (RR)
-R2 (R2)
-L2 (L2)
-Start (Start)
-Select (Select)
-Exit emulator (PS Button) - exit occurs roughly 2 seconds after button is pressed.
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
-````
-
-<a name="psp"></a>
-***
-##### PSP
-````
-Primary Control: Joystick
-Dpad enabled
-△ triangle (△ triangle)
-□ square (□ square)
-× cross (× cross)
-○ circle (○ circle)
-L (L1)
-R (RR)
-Fullscreen toggle (R2)
-Start (Start)
-Select (Select)
-Exit emulator (PS Button)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
 ````
 
 <a name="xbmc"></a>
