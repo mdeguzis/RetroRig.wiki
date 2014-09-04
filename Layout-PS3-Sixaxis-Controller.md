@@ -1,29 +1,44 @@
 ### Controller Layout: Playstation 3 Sixaxis Controller
 
-* [Dolphin (Gamecube)](#gamecube)
-* [Gens (Sega CD/32X)](#cd32x)
+* [Atari 2600](#at2600)
+* [Gamecube](#gamecube)
+* [Sega CD/32X](#cd32x)
 * [MAME](#mame)
-* [Mednafen (Atari Lynx)](#medlynx)
-* [Mednafen (GBA)](#medgba)
-* [Mednafen (GBC)](#medgbc)
-* [Mednafen (NES)](#mednes)
-* [Mednafen (PSX)](#medpsx)
-* [Mednafen (Sega Game Gear)](#medgg)
-* [Mednafen (Sega Genesis)](#medgen)
-* [Mednafen (Sega Master System)](#medsms)
-* [Mednafen (SNES)](#medsnes)
-* [Mednafen (TurboGraphx 16)](#medtb16)
-* [MESS (Neo Geo CDZ)](#mess-neocdz)
-* [MESS (Neo Geo AES)](#mess-aes)
-* [Mupen64plus (Nintendo 64)](#mupen64plus)
-* [PCSX2 (Playstation 2)](#pcsx2)
-* [PPSSPP (Playstation Portable)](#ppsspp)
-* [Stella (Atari 2600)](#stella)
+* [Atari Lynx](#lynx)
+* [GBA](#gba)
+* [GBC](#gbc)
+* [NES](#nes)
+* [PS1/PSX](#ps1)
+* [Sega Game Gear](#gg)
+* [Sega Genesis](#gen)
+* [Sega Master System](#sms)
+* [SNES](#snes)
+* [TurboGraphx 16](tb16)
+* [Neo Geo CDZ](#neocdz)
+* [Neo Geo AES](#neoaes)
+* [Nintendo 64](#n64)
+* [Playstation 2](#ps2)
+* [Playstation Portable](#psp)
 * [XBMC](#xbmc)
+
+<a name="at2600"></a>
+***
+##### Atari 2600
+````
+Primary Control: Dpad
+Paddle Game Control: Joystick left/right
+Fire (× cross)
+Booster top trigger (○ circle)
+Select (Start)
+Reset (Select)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+````
 
 <a name="gamecube"></a>
 ***
-##### Dolphin (Gamecube)
+##### Gamecube
 **DualShock Controller USB Users:**  
 The joystick detection, using SDL and xboxdrv seems to very off with how it's centered in the gamepad setup screen. There isn't much I can do about this yet, other than highly suggest you purchase a relatively cheap [bluetooth adapter](http://www.amazon.com/gp/product/B007Q45EF4/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1) from a online retailer, such as Amazon. Detection using PS3 over bluetooth, and the sixad service works fine.
 ````
@@ -44,7 +59,7 @@ Exit emulator (PS Button)
 
 <a name="cd32x"></a>
 ***
-##### Gens GS (Sega CD/32X)
+##### Sega CD/32X
 This configuration uses the 6-button controller type.
 ````
 Primary Control: Dpad
@@ -105,9 +120,9 @@ Quick Save State (Left-Thumbstick click), requires slot number 0-9!
 Quick Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 
-<a name="medlynx"></a>
+<a name="lynx"></a>
 ***
-##### Mednafen (Atari Lynx)
+##### Atari Lynx
 This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
 ```
 Primary control: Dpad
@@ -122,10 +137,9 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
-
-<a name="medgbc"></a>
+<a name="gbc"></a>
 ***
-##### Mednafen (GBC)
+##### GBC
 ````
 Primary Control: Dpad
 B (× cross)
@@ -137,9 +151,9 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
-<a name="medgba"></a>
+<a name="gba"></a>
 ***
-##### Mednafen (GBA)
+##### GBA
 ````
 Primary Control: Dpad  
 A (○ circle)
@@ -153,9 +167,9 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)  
 ````
 
-<a name="mednes"></a>
+<a name="nes"></a>
 ***
-##### Mednafen (NES)
+##### NES
 ````
 Primary Control: Dpad
 A (○ circle)
@@ -167,9 +181,9 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
-<a name="medpsx"></a>
+<a name="ps1"></a>
 ***
-##### Mednafen (PSX)
+##### PS1
 **DualShock Controller Notes:**
 Mednafen does not officially support save or laod states, and also, due to the Dualshock analog configuration using those stick button presses, this function is disabled. The PS button still exits the game as expected.
 
@@ -191,9 +205,9 @@ Select (Select)
 Exit emulator (PS Button)
 ````
 
-<a name="medgg"></a>
+<a name="gg"></a>
 ***
-##### Mednafen (Sega Game Gear)
+##### Sega Game Gear
 ````
 Primary Control: Dpad
 Button 1 (× cross)
@@ -204,9 +218,9 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)  
 ````
 
-<a name="medgen"></a>
+<a name="gen"></a>
 ***
-##### Mednafen (Sega Genesis System)
+##### Sega Genesis System
 This configuration uses the 6-button controller type.
 ````
 Primary Control: Dpad
@@ -224,9 +238,9 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
-<a name="medsms"></a>
+<a name="sms"></a>
 ***
-##### Mednafen (Sega Master System)
+##### Sega Master System
 ````
 Primary Control: Dpad
 Fire 1/Start (× cross)
@@ -237,9 +251,9 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
-<a name="medsnes"></a>
+<a name="snes"></a>
 ***
-##### Mednafen (SNES)
+##### SNES
 ````
 Primary Control: Dpad
 A (○ circle)
@@ -253,9 +267,9 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
-<a name="medtb16"></a>
+<a name="tb16"></a>
 ***
-##### Mednafen (TurboGraphx 16)
+##### TurboGraphx 16
 **Note:** This layout uses the "[PC Engine Duo Controller](http://www.libregeek.org/wp-content/uploads/2014/06/turbographx16-PC-Engine-Duo.jpg)"
 ````
 Primary Control: Dpad
@@ -272,9 +286,9 @@ Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
 ````
-<a name="mess-neocdz"></a>
+<a name="neocdz"></a>
 ***
-##### MESS (Neo Geo CDZ)
+##### Neo Geo CDZ
 
 A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
 
@@ -304,9 +318,9 @@ Save State (Left-Thumbstick click), requires slot number 0-9!
 Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 
-<a name="mess-aes"></a>
+<a name="neoaes"></a>
 ***
-##### MESS (Neo Geo AES)
+##### Neo Geo AES
 
 A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
 
@@ -336,9 +350,9 @@ Save State (Left-Thumbstick click), requires slot number 0-9!
 Load State (Right-Thumstick click), requires slot number 0-9!
 ````
 
-<a name="mupen64plus"></a>
+<a name="n64"></a>
 ***
-##### Mupen64Plus
+##### Nintendo 64
 ````
 Primary Control: Joystick
 Dpad enabled
@@ -355,9 +369,9 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
-<a name="pcsx2"></a>
+<a name="ps2"></a>
 ***
-##### PCSX2 (Playstation 2)
+##### Playstation 2
 ````
 Primary Control: Joystick, Dpad
 △ triangle (△ triangle)
@@ -375,9 +389,9 @@ Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 ````
 
-<a name="ppsspp"></a>
+<a name="psp"></a>
 ***
-##### PPSSPP
+##### PSP
 ````
 Primary Control: Joystick
 Dpad enabled
@@ -390,21 +404,6 @@ R (RR)
 Fullscreen toggle (R2)
 Start (Start)
 Select (Select)
-Exit emulator (PS Button)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
-````
-
-<a name="stella"></a>
-***
-##### Stella
-````
-Primary Control: Dpad
-Paddle Game Control: Joystick left/right
-Fire (× cross)
-Booster top trigger (○ circle)
-Select (Start)
-Reset (Select)
 Exit emulator (PS Button)
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
