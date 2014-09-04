@@ -3,6 +3,7 @@
 * [Atari 2600](#at2600)
 * [Atari Lynx](#lynx)
 * [Gamecube](#gamecube)
+* [GB](#gb)
 * [GBA](#gba)
 * [GBC](#gbc)
 * [MAME](#mame)
@@ -72,6 +73,20 @@ Swap Discs (Keyboard "C") - unfortunately, this requires a keyboard or mouse for
 Quick Save State (Left-Thumbstick click)
 Quick Load State (Right-Thumstick click)
 Exit emulator (PS Button)
+````
+
+<a name="gb"></a>
+***
+##### GB
+````
+Primary Control: Dpad
+B (× cross)
+A (○ circle)
+Start (Start)
+Select (Select)
+Exit emulator (PS Button)
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
 ````
 
 <a name="gbc"></a>
