@@ -2,6 +2,7 @@
 * [Intro](#intro)
 * [IRC Channel](#irc)
 * [Wiki documentation](#wiki)
+* [Programming](#programming)
 * [Gamepad testing](#gamepad)
 * [Adding/Testing Emulators](#emulators)
 * [Testing/Debugging](#testing)
@@ -25,6 +26,13 @@ Basically, once you have an IRC client installed (you should register your nick,
 ***
 ### Wiki documentation
 If you are interested in writing documentation, just submit a contact inquiry (top right) on www.libregeek.org. I will get the email and respond as soon as I have time.  I know not many folks like writing documentation, but come on...it can be funnnnnnnnnn! heh
+
+<a name="programming"></a>
+***
+### Programming
+If you are interested in programming, the project is in need of folks good with Python, the XML structure of XBMC, and writing addons for XBMC. There is a crude "settings" menu in > 0.9.5b of the Ubuntu-14.04-Beta branch, but it will need some big changes to be useful as a settings menu.
+
+Debugging XBMC is something that you can also help out with the team. You don't need to be an expert programmer. I started this project with moderate Bash programming skills, knowledge of XML, and thanks to JC on the team, now have gained a lot of knowledge from his code changes and tremendous help. 
 
 <a name="gamepad"></a>
 ***
@@ -76,7 +84,7 @@ When writing this script, I can miss syntax errors from time to time. The instal
 <a name="checklist"</a>
 ***
 ### Standard test checklist
-It suggested you try to go over any large pull requests or features changes with the [Standard Checklist](https://github.com/ProfessorKaos64/RetroRig/supplimental/standard_test_checklist.txt) in the supplemental folder. This checklist is not mandatory, but saves me time and headaches if things break (I break things too, no worries). Any suggestions of corrections should be addressed to the developer team in the AUTHORS.md file.
+It is suggested you try to go over any large pull requests or features changes with the [Standard Checklist](https://github.com/ProfessorKaos64/RetroRig/supplimental/standard_test_checklist.txt) in the supplemental folder. This checklist is not mandatory, but saves me time and headaches if things break (I break things too, no worries). Any suggestions of corrections should be addressed to the developer team in the AUTHORS.md file.
 
 <a name="branches"></a>
 ***
