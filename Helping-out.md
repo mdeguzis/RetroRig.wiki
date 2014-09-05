@@ -116,4 +116,4 @@ If you end up becoming a contributor to this project, there are several resource
 * [Git Merge Tools: Merging via The GUI](http://www.gitguys.com/topics/merging-with-a-gui/)
 * [GitHub Training](https://training.github.com/)
 
-For all other questions, you can direct them to me, @ProfessorKaos64 via an issues request (concerning a pull request) or by contacting me via [libregeek.org](http://www.libregeek.org)
+For all other questions, you can direct them to me, @ProfessorKaos64 via an issues request (concerning a pull request) or by contacting me via [libregeek.org](http://www.libregeek.org). You can also visit [LibreGeek.org](http://www.libreek.org) and checkout the available social media portals, as well as the main contact page there.
