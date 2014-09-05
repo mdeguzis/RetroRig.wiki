@@ -59,13 +59,14 @@ $HOME/retrorig/.gens/
 <a name="emulators"></a>
 ***
 ### Adding/Testing Emulators
-Some internal emulators like MESS and mednafen can be adapted quite easily to add more console support than what I have preconfigured. Take a look at the other wiki docs and the script code for comments and documentation.
+Some internal emulators like MESS and mednafen can be adapted quite easily to add more console support than what I have preconfigured. Take a look at the other wiki docs and the script code for comments and documentation. Moste notably, checkout the [Emulator Resource Page](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulator-Resource-Page) for information on known emulators and projects.
 
 **Some of the biggest things that I consider for inclusion for an emulator by default**:
-* Is the emulator gamepad friendly?
+* Is it Open Source / Free software (as in freedom)
+* Is the emulator gamepad friendly? Can it be made to be?
 * Does the emulator have an editable configuration file?
 * Is the configuration file portable and extensible for multiple controllers?
-* Does the emulator support command line options (for RCB), and are they sufficient?
+* Does the emulator support command line options (for Rom Collection Browser), and are they sufficient?
 * What are the system requirements? Can this emulator run on low to medium hardware?
 
 One of the best resources at the moment to get a jump start on support and/or testing of an emulator, is the [XBMC Advanced Launcher](http://www.gwenael.org/xbmc/index.php?title=Main_Page) wiki page. While RetroRig does not largely use Advance Launcher, the wiki contains valuable information on emulator support, and command line options. There, you can also get an idea if Linux support is available.
