@@ -430,8 +430,9 @@ Quick Load State (Right-Thumstick click)
 <a name="wii"></a>
 ***
 ##### Wii
+**Note**: Only the Gamecube controller, and by consequence, Gamecube controller-enabled games are supported at this time.
 ````
-Primary Control: Joystick (Gamecube controller **only** for now)
+Primary Control: Joystick
 A (A)
 B (X)
 Y (Y)
