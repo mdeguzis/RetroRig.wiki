@@ -25,7 +25,7 @@
 
 <a name="at2600"></a>
 ***
-##### Atari 2600
+#### Atari 2600
 ````
 Primary Control: Dpad
 Paddle Game Control: Joystick left/right
