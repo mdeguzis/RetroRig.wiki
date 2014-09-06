@@ -2,7 +2,7 @@
 ***
 * Atari 2600
 * Atari Lynx
-* Game Boy **beta**
+* Game Boy **<beta**
 * Game Boy Color
 * Game Boy Advance
 * MAME
