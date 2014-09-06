@@ -40,7 +40,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="lynx"></a>
 ***
-##### Atari Lynx
+#### Atari Lynx
 This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
 ```
 Primary control: Dpad
@@ -57,7 +57,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="gamecube"></a>
 ***
-##### Gamecube
+#### Gamecube
 **DualShock Controller USB Users:**  
 The joystick detection, using SDL and xboxdrv seems to very off with how it's centered in the gamepad setup screen. There isn't much I can do about this yet, other than highly suggest you purchase a relatively cheap [bluetooth adapter](http://www.amazon.com/gp/product/B007Q45EF4/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1) from a online retailer, such as Amazon. Detection using PS3 over bluetooth, and the sixad service works fine.
 ````
@@ -78,7 +78,7 @@ Exit emulator (PS Button)
 
 <a name="gb"></a>
 ***
-##### GB
+#### GB
 ````
 Primary Control: Dpad
 B (× cross)
@@ -92,7 +92,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="gbc"></a>
 ***
-##### GBC
+#### GBC
 ````
 Primary Control: Dpad
 B (× cross)
@@ -106,7 +106,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="gba"></a>
 ***
-##### GBA
+#### GBA
 ````
 Primary Control: Dpad  
 A (○ circle)
@@ -122,7 +122,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="mame"></a>
 ***
-##### MAME
+#### MAME
 
 A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
 
@@ -165,7 +165,7 @@ Quick Load State (Right-Thumstick click), requires slot number 0-9!
 
 <a name="neocdz"></a>
 ***
-##### Neo Geo CDZ
+#### Neo Geo CDZ
 
 A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
 
@@ -197,7 +197,7 @@ Load State (Right-Thumstick click), requires slot number 0-9!
 
 <a name="neoaes"></a>
 ***
-##### Neo Geo AES
+#### Neo Geo AES
 
 A note on player "save/load" buttons. There has to be some kind of limitation somewhere with a gamepad. Saves must occur by entering a number 0-9. Also, until I figure out how to preset the PS3 P2-P4 buttons (maybe a selection during install), P1 is supported only. Pressing R2 will bring up the config screen where you can configure more controls. It's possible the "N/A" that MESS/MAME lists fills with the proper entry when a controller connects. Until I confirm this (I only have 1 controller), I will not preset these.
 
@@ -229,7 +229,7 @@ Load State (Right-Thumstick click), requires slot number 0-9!
 
 <a name="nes"></a>
 ***
-##### NES
+#### NES
 ````
 Primary Control: Dpad
 A (○ circle)
@@ -243,7 +243,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="n64"></a>
 ***
-##### Nintendo 64
+#### Nintendo 64
 ````
 Primary Control: Joystick
 Dpad enabled
@@ -262,7 +262,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="ps2"></a>
 ***
-##### Playstation 2
+#### Playstation 2
 ````
 Primary Control: Joystick, Dpad
 △ triangle (△ triangle)
@@ -282,7 +282,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="psp"></a>
 ***
-##### PSP
+#### PSP
 ````
 Primary Control: Joystick
 Dpad enabled
@@ -302,7 +302,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="ps1"></a>
 ***
-##### PS1
+#### PS1
 **DualShock Controller Notes:**
 Mednafen does not officially support save or laod states, and also, due to the Dualshock analog configuration using those stick button presses, this function is disabled. The PS button still exits the game as expected.
 
@@ -326,7 +326,7 @@ Exit emulator (PS Button)
 
 <a name="cd32x"></a>
 ***
-##### Sega CD/32X
+#### Sega CD/32X
 This configuration uses the 6-button controller type.
 ````
 Primary Control: Dpad
@@ -346,7 +346,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="gg"></a>
 ***
-##### Sega Game Gear
+#### Sega Game Gear
 ````
 Primary Control: Dpad
 Button 1 (× cross)
@@ -359,7 +359,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="gen"></a>
 ***
-##### Sega Genesis System
+#### Sega Genesis System
 This configuration uses the 6-button controller type.
 ````
 Primary Control: Dpad
@@ -379,7 +379,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="sms"></a>
 ***
-##### Sega Master System
+#### Sega Master System
 ````
 Primary Control: Dpad
 Fire 1/Start (× cross)
@@ -392,7 +392,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="snes"></a>
 ***
-##### SNES
+#### SNES
 ````
 Primary Control: Dpad
 A (○ circle)
@@ -408,7 +408,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="tb16"></a>
 ***
-##### TurboGraphx 16
+#### TurboGraphx 16
 **Note:** This layout uses the "[PC Engine Duo Controller](http://www.libregeek.org/wp-content/uploads/2014/06/turbographx16-PC-Engine-Duo.jpg)"
 ````
 Primary Control: Dpad
@@ -428,7 +428,7 @@ Quick Load State (Right-Thumstick click)
 
 <a name="wii"></a>
 ***
-##### Wii
+#### Wii
 **Note**: Only the Gamecube controller, and by consequence, Gamecube controller-enabled games are supported at this time. 
 
 **DualShock Controller USB Users:**  
