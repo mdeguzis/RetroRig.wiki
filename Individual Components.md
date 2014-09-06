@@ -36,7 +36,7 @@ Here you can find a current list of the individual components used for RetroRig.
 
 | Program Name          |Version                     |Issues          | dual monitor support|Comments|Active
 |:-----------------------|:--------------------------:|:----------------:|:----------------:|:----------------:|:----------------:|
-| dolphin-emu	        | 2:4.0.2.1.0	             | save state sound issue #80   |ok| Wii support work i.p. #106|pk
+| dolphin-emu	        | 2:4.0.2.1.0	             | save state sound issue #80   |ok| Wii support work i.p. #106, sound after save #80|pk for #106, jc 2nd for #80
 | mednafen	            | 0.9.36.2.2	             | |ok|
 | mupen64plus-core      | 2:2.0.1.0	                 | |ok| 
 | libmupen64plus2       | 2:2.0.1.0                  | |ok|
