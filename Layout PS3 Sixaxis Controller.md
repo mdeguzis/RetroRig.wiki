@@ -20,6 +20,7 @@
 * [Sega Master System](#sms)
 * [SNES](#snes)
 * [TurboGraphx 16](tb16)
+* [Wii](#wii)
 * [XBMC](#xbmc)
 
 <a name="at2600"></a>
@@ -423,6 +424,30 @@ VI (R1)
 Exit emulator (PS Button)  
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
+````
+
+<a name="wii"></a>
+***
+##### Wii
+**Note**: Only the Gamecube controller, and by consequence, Gamecube controller-enabled games are supported at this time. 
+
+**DualShock Controller USB Users:**  
+The joystick detection, using SDL and xboxdrv seems to very off with how it's centered in the gamepad setup screen. There isn't much I can do about this yet, other than highly suggest you purchase a relatively cheap [bluetooth adapter](http://www.amazon.com/gp/product/B007Q45EF4/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1) from a online retailer, such as Amazon. Detection using PS3 over bluetooth, and the sixad service works fine.
+
+````
+Primary Control: Joystick
+A (× cross)
+B (□ square)
+Y (△ triangle)
+X (○ circle)
+Z (R1)
+L (L2)
+R (R2)
+Start (Start)
+Swap Discs (Keyboard "C") - unfortunately, this requires a keyboard or mouse for now
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+Exit emulator (PS Button)
 ````
 
 <a name="xbmc"></a>
