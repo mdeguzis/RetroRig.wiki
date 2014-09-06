@@ -1,6 +1,7 @@
 ### Table of Contents
 * [About Dolphin](#about)
 * [Configuration File Locations](#config)
+* [System Requirements](#sysreq)
 * [Games with multiple discs](#multidisc)
 * [SDL Keymap codes](#sdlkeys)
 
@@ -17,6 +18,18 @@ The configuraiton files for this component are located at:
 /home/your_user/.retrorig/.dolphin-emu/
 /home/your_user/.retrorig/.dolphin-emu/Config
 ```
+
+<a name="sysreq"></a>
+***
+###  System Requirements
+Because both Gamecube and Wii games run under Dolphin, each have different system requirements. 
+
+##### Gamecube
+* TBD
+* Middle of the road hardware is generally ok
+
+##### Wii
+Testing has shown that on middle of the road hardware (test system: core 2 quad / 6 GB RAM / Nvidia GT640), some games behaved slowly. More testing over time will tell. For now, it is reccomended to have a high end configuration for Wii Games
 
 <a name="multidisc"></a>
 ***
