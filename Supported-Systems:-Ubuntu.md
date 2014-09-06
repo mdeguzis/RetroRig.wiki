@@ -2,18 +2,18 @@
 ***
 * Atari 2600
 * Atari Lynx
-* Game Boy **beta only**
+* Game Boy **(beta only)**
 * Game Boy Color
 * Game Boy Advance
 * MAME
-* Neo Geo (aka "AES") **beta only**
-* Neo Geo CD (aka "CDZ") **beta only**
+* Neo Geo (aka "AES") **(beta only)**
+* Neo Geo CD (aka "CDZ") **(beta only)**
 * Nintendo Entertainment System
 * Nintendo 64
 * Nintendo Gamecube
-* Nintendo Wii **beta only**
-* Sega 32X **beta only**
-* Sega CD **beta only**
+* Nintendo Wii **(beta only)**
+* Sega 32X **(beta only)**
+* Sega CD **(beta only)**
 * Sega Master System
 * Sega Genesis
 * Sony Playstation
