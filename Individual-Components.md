@@ -41,11 +41,11 @@ Here you can find a current list of the individual components used for RetroRig.
 | mupen64plus-core      | 2:2.0.1.0	                 | |ok| 
 | libmupen64plus2       | 2:2.0.1.0                  | |ok|
 | mupen64plus-data      | 2:2.0.1.0                  | |ok|
-| mupen64plus (misc. debris)| needs packaging | |n.a.| audio, video, data, etc.|jc 2nd|
+| mupen64plus (misc. debris)| needs packaging | |n.a.| audio, video, data, etc.|jc 1st|
 | pcsx2	                | 2:1.2.2.1	 |  |ok|||
 | stella	            | 2:4.0.0	                 | |not ok|
 | xbmc	                | 3:13.1.8                   | |ok|
-| antimicro	            | needs packaging           | |n.a.||jc 1st|
+| antimicro	            | 2.5.20140905.0           | |n.a.|||
 | qjoypad	            | needs packaging           | |n.a.|||
 | PPSSPP| needs packaging           | |not ok|
 | MAME| needs packaging           | |not ok|
