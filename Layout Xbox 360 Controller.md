@@ -20,8 +20,8 @@
 * [Sega Master System](#sms)
 * [SNES](#snes)
 * [TurboGraphx 16](tb16)
+* [Wii](#wii)
 * [XBMC](#xbmc)
-
 
 <a name="at2600"></a>
 ***
@@ -425,6 +425,25 @@ VI (RB)
 Exit emulator (Guide)  
 Quick Save State (Left-Thumbstick click)  
 Quick Load State (Right-Thumstick click)  
+````
+
+<a name="wii"></a>
+***
+##### Wii
+````
+Primary Control: Joystick (Gamecube controller **only** for now)
+A (A)
+B (X)
+Y (Y)
+X (B)
+Z (RB)
+L (LT)
+R (RT)
+Start (Start)
+Swap discs (Keyboard "C") - Unfortunately, this requires a keyboard or mouse for now.
+Quick Save State (Left-Thumbstick click)
+Quick Load State (Right-Thumstick click)
+Exit emulator (Guide)
 ````
 
 <a name="xbmc"></a>
