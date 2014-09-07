@@ -3,8 +3,8 @@
 * Atari 2600
 * Atari Lynx
 * Game Boy **(beta only)**
-* Game Boy Color
 * Game Boy Advance
+* Game Boy Color
 * MAME
 * Neo Geo (aka "AES") **(beta only)**
 * Neo Geo CD (aka "CDZ") **(beta only)**
