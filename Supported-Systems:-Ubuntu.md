@@ -8,8 +8,8 @@
 * MAME
 * Neo Geo (aka "AES") **(beta only)**
 * Neo Geo CD (aka "CDZ") **(beta only)**
-* Nintendo Entertainment System
 * Nintendo 64
+* Nintendo Entertainment System
 * Nintendo Gamecube
 * Nintendo Wii **(beta only)**
 * Sega 32X **(beta only)**
