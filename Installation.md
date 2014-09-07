@@ -57,6 +57,13 @@ Substitute `<platform>` with your Linux distribution. See the branches pulldown 
 
 You can also download a zip file or by other means on the github page.
 
+##### Post install
+Post-install, there should be:
+* An icon launcher on the Unity Bar (Ubuntu only)
+* A desktop shortcut
+* The ability to launch RetroRig by typing "retrorig" in a Terminal Window
+* The ability to find RetroRig in the Unity dash search menu (Ubuntu only)
+
 ## Updating
 The retrorig_setup.sh script also currently contains mechanisms to upgrade Ubuntu, update the
 emulator binaries, update our patched XBMC version, and also a way to pull the latest files from github.
