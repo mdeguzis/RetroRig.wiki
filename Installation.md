@@ -64,7 +64,8 @@ Post-install, there should be:
 * The ability to launch RetroRig by typing "retrorig" in a Terminal Window
 * The ability to find RetroRig in the Unity dash search menu (Ubuntu only)
 
-## Updating
+
+##### Updating
 The retrorig_setup.sh script also currently contains mechanisms to upgrade Ubuntu, update the
 emulator binaries, update our patched XBMC version, and also a way to pull the latest files from github.
 It is a good idea to load your [ROMs](https://github.com/ProfessorKaos64/RetroRig/wiki/ROMs) ahead of time. If you do not, SSH accessed can be enabled in the settings menu, or you can simply use your graphical folder browser to transfer them in the respective folder under $HOME/Games/ROMs.
