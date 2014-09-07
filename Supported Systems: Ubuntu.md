@@ -14,6 +14,7 @@
 * Nintendo Wii **(beta only)**
 * Sega 32X **(beta only)**
 * Sega CD **(beta only)**
+* Sega Game Gear
 * Sega Master System
 * Sega Genesis
 * Sony Playstation
