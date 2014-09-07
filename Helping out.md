@@ -48,6 +48,7 @@ $HOME/retrorig/.config/antimicro
 $HOME/retrorig/.dolphin-emu/
 $HOME/retrorig/.config/mupen64plus/
 $HOME/retrorig/.mame/cfg/
+$HOME/retrorig/.mess/cfg/
 $HOME/retrorig/.pcsx/
 $HOME/retrorig/.config/pcsx2/
 $HOME/retrorig/.stella/
