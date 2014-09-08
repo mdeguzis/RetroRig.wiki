@@ -1,6 +1,6 @@
 ### Table of Contents
 * [About](#about)
-* [Installation Videos Archive](#installation)
+* [Installation Videos](#installation)
 * [Introductory Videos Archive](#intros)
 
 <a name="about"></a>
