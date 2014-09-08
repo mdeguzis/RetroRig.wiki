@@ -39,9 +39,7 @@ Here you can find a current list of the individual components used for RetroRig.
 | dolphin-emu	        | 2:4.0.0.1	             |    |ok| Wii support work i.p. #106 |pk
 | mednafen	            | 0.9.36.2.2	             | |ok|
 | mupen64plus-core      | 2:2.0.1.0	                 | |ok| 
-| libmupen64plus2       | 2:2.0.1.0                  | |ok|
-| mupen64plus-data      | 2:2.0.1.0                  | |ok|
-| mupen64plus (misc. debris)| 2:2.0.0.0 | |n.a.| audio, video, data, etc.|jc 1st|
+| mupen64plus (misc. debris)| 2:2.0.0.0 | |n.a.| audio, video, data, etc.||
 | pcsx2	                | 2:1.2.2.1	 |  |ok|||
 | stella	            | 2:4.0.0	                 | |not ok|
 | xbmc	                | 3:13.1.8                   | |ok|
