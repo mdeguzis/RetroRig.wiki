@@ -57,6 +57,9 @@ Substitute `<platform>` with your Linux distribution. See the branches pulldown 
 
 You can also download a zip file or by other means on the github page.
 
+##### Ascinema video tutorials
+You can also view some video tutorials on certain installation, troubleshooting, and how-to procedures. This is a new piece that should help out folks. Please see the [Video Walkthroughs](https://github.com/ProfessorKaos64/RetroRig/wiki/Video-Walkthroughs) wiki page.
+
 ##### Post install
 Post-install, there should be:
 * An icon launcher on the Unity Bar (Ubuntu only)
