@@ -11,7 +11,7 @@ This wiki page is devote to Asciinema.org and varous video walkthroughs made for
 <a name="installation"></a>
 ***
 ### Installation Videos
-* [0.9.5b Ubuntu-14.04-Beta Install (video 1)(Asciinema)](https://asciinema.org/a/11993)
+* [0.9.5b Ubuntu-14.04-Beta Install 1 (Asciinema)](https://asciinema.org/a/11993)
 
 <a name="Intros"></a>
 ***
