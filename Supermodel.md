@@ -11,12 +11,12 @@ Supermodel is available in both 32-bit and 64-bit flavors for Windows and for Ma
 ### Compiling Supermodel
 Basic/Rough build notes are below:
 
-1. Ensure you have the necessary tools installed (this only needs to be done once):
+##### Ensure you have the necessary tools installed (this only needs to be done once):
 ```
 sudo apt-get install subversion build-essential libsdl1.2-dev libglew1.5-dev zlib1g-dev
 ```
 
-2. Download the source from SVN:
+##### Download the source from SVN:
 ```
 mkdir Supermodel
 cd Supermodel
@@ -47,13 +47,13 @@ NOTE: version 0.1.2a does not build under Ubuntu 11.10.
 
 d) Alternatively, download the latest release's source in a tar file from http://www.supermodel3.com/Download.html.
 
-3. Compile the source:
+##### Compile the source:
 ```
 ln -s Makefiles/Makefile.SDL.UNIX.GCC Makefile
 make
 ```
 
-4. Run the emulator:
+##### Run the emulator:
 ```
 cd bin
 mkdir Config NVRAM Saves
@@ -64,7 +64,8 @@ cp ../Config/Supermodel.ini Config
 
 where PATH_TO_ROMS is the path to where all your ROMs are and GAME is the name of the game's ROM.
 
-NOTE: for version 0.1.2a, the location of the outputted executable is different and there is no Supermodel.ini to copy.
+##### NOTE: 
+For version 0.1.2a, the location of the outputted executable is different and there is no Supermodel.ini to copy.
 
 See http://www.supermodel3.com/Usage.html for more help with running Supermodel.
 
