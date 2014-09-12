@@ -61,6 +61,7 @@ A set of example bash scripts to launch games game be found at libregeek.org [he
 ### (Advanced) Adding Supermodel3 Games To RetroRig
 
 If you wish to add Supermodel3 Sega games to RetroRig, the rough steps are below:
+
 1. Run RetroRig
 2. Open the context menu and choose to add a new ROM collection
 3. Choose "Scrape Game Info and Artwork Online", although it won't matter what you choose here
@@ -79,7 +80,7 @@ If you use the script examples linked above, and corrected the paths to where yo
 
 <a name="more"></a>
 ***
-### Additional Documentation]
+### Additional Documentation
 * [Supermodel3 Usage](http://www.supermodel3.com/Usage.html)
 * [Compiling (forum post)](http://www.supermodel3.com/Forum/viewtopic.php?f=7&t=311)
 * [Supermodel3 Readme](http://www.libregeek.org/RetroRig/Ubuntu-Trusty/emulators/Supermodel3/README.txt)
