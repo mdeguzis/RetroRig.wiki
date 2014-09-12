@@ -1,10 +1,16 @@
 * [About](#about)
 * [Compiling Supermodel](#compiling)
+* [Running Games Under Supermodel3](#running)
+* [(Advanced) Adding Supermodel3 Games To RetroRig](#adding)
+* [Additional Documentation](#docs)
 
 <a name="about"></a>
 ***
 ### About
-Supermodel is available in both 32-bit and 64-bit flavors for Windows and for Mac OS X. Keep in mind that the emulator is in a very preliminary state. Because it currently lacks a user interface, familiarity with your system's terminal or command prompt is essential. 
+Supermodel is available in both 32-bit and 64-bit flavors for Windows and for Mac OS X. Keep in mind that the emulator is in a very preliminary state. Because it currently lacks a user interface, familiarity with your system's terminal or command prompt is essential. Supermodel3 runs many popular Sega arcade cabinets, such as The Lost World, Star Wars Trilogy Arcade, and Virtua On!
+
+##### Please Note!!!
+Supermodel3 arcade games are NOT supported by RetroRig!!! This information is for **advanced users** only at this time.
 
 <a name="compiling"></a>
 ***
@@ -13,60 +19,67 @@ Basic/Rough build notes are below:
 
 ##### Ensure you have the necessary tools installed (this only needs to be done once):
 ```
-sudo apt-get install subversion build-essential libsdl1.2-dev libglew1.5-dev zlib1g-dev
+sudo apt-get install subversion build-essential \
+libsdl1.2-dev libglew1.5-dev zlib1g-dev
 ```
 
-##### Download the source from SVN:
+##### Compiling
 ```
 mkdir Supermodel
 cd Supermodel
-```
-
-a) To download the latest development version:
-```
 svn co https://model3emu.svn.sourceforge.net/svnroot/model3emu/trunk
 cd trunk
-```
-
-b) To download a particular SVN revision of the code:
-```
-svn co -r REVISION https://model3emu.svn.sourceforge.net/svnroot/model3emu/trunk
-cd trunk
-```
-
-where REVISION is the revision number, eg 264
-
-c) To download a particular release:
-```
-svn co https://model3emu.svn.sourceforge.net/svnroot/model3emu/tags/VERSION
-cd VERSION
-```
-where VERSION is the release number, eg 0.1.2a or 0.2a.
-
-NOTE: version 0.1.2a does not build under Ubuntu 11.10.
-
-d) Alternatively, download the latest release's source in a tar file from http://www.supermodel3.com/Download.html.
-
-##### Compile the source:
-```
 ln -s Makefiles/Makefile.SDL.UNIX.GCC Makefile
 make
 ```
 
-##### Run the emulator:
+##### Setup folders:
 ```
 cd bin
 mkdir Config NVRAM Saves
 cp ../Config/Supermodel.ini Config
-./Supermodel PATH_TO_ROMS/GAME.zip
 ```
 
+If you want to try it, I have uploaded a compiled set of code [here](http://www.libregeek.org/RetroRig/Ubuntu-Trusty/emulators/Supermodel3/Supermodel3.tar.gz)
 
-where PATH_TO_ROMS is the path to where all your ROMs are and GAME is the name of the game's ROM.
+<a name="about"></a>
+***
+### Running Games Under Supermodel3
 
-##### NOTE: 
-For version 0.1.2a, the location of the outputted executable is different and there is no Supermodel.ini to copy.
+Basic usage of running games under supermode is as such:
+```
+./Supermodel PATH_TO_ROMS/GAME.zip
+```
+#####Note:
+PATH_TO_ROMS is the path to where all your ROMs are and GAME is the name of the game's ROM.
 
-See http://www.supermodel3.com/Usage.html for more help with running Supermodel.
+#### Example profiles:
+A set of example bash scripts to launch games game be found at libregeek.org [here](http://www.libregeek.org/RetroRig/Ubuntu-Trusty/emulators/Supermodel3/Supermodel3_Script_Pack.tar.gz). You will have to amend the paths in the script files, as well as change the behaviour of your file browser if you wish to double click them in the GUI. For Ubuntu, open the file browser, go to edit > preferences > behaviour, and enable the "Run Executable text files when they are opened", or "Ask each time."
 
-Source: [Super Model 3 Forums](http://www.supermodel3.com/Forum/viewtopic.php?f=7&t=311)
+<a name="adding"></a>
+***
+### (Advanced) Adding Supermodel3 Games To RetroRig
+
+If you wish to add Supermodel3 Sega games to RetroRig, the rough steps are below:
+1. Run RetroRig
+2. Open the context menu and choose to add a new ROM collection
+3. Choose "Scrape Game Info and Artwork Online", although it won't matter what you choose here
+4. For platform, choose Other and enter "Supermodel3"
+6. For the emulator path, choose `/bin/bash`
+7. For emulator params, accept the "%ROM%" default
+8. Choose the path to your supermodel3 ROMs (zip archives)
+9. File Mask should be "*.sh"
+10. You can create a folder under `RetroRig/Artwork/Supermodel3` and previous to this step or choose any folder you wish
+11. Finish
+
+##### To break it down
+If you use the script examples linked above, and corrected the paths to where you stored the ROMs and emulator, RetroRig will input the scripts and list them in the new "Supermodel3" console cateogry. If they do not work, run the commands in the script file in a Terminal window to make sure they work
+
+**Please** see the Readme.txt linked in the next section for troubleshooting!!! I cannot stress this enough!
+
+<a name="more"></a>
+***
+### Additional Documentation]
+* [Supermodel3 Usage](http://www.supermodel3.com/Usage.html)
+* [Compiling (forum post)](http://www.supermodel3.com/Forum/viewtopic.php?f=7&t=311)
+* [Supermodel3 Readme](http://www.libregeek.org/RetroRig/Ubuntu-Trusty/emulators/Supermodel3/README.txt)
