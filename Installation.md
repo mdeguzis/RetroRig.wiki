@@ -169,7 +169,7 @@ Microsoft Corporation Controller [0114]
 
 <a name="branches"></a>
 ### About the Branches/Plaforms
-I make daily changes to this project, so if you notice something wrong, please submit an issue. 
+I make daily changes to this project, so if you notice something wrong, please submit an issue. There are several branches, noted below. The best thing to do is check the branches pull down menu on the main github page, or the github page stub [here](https://github.com/ProfessorKaos64/RetroRig/branches).
 
 * `master` - main stub, documents (readme)
 * `Ubuntu-14.04` - master/stable branch for Ubuntu 14.04 LTS
