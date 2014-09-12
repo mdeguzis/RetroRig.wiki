@@ -38,11 +38,11 @@ Please note the location of where you created the "Supermodel" directory as `$PA
 cd bin
 mkdir Config NVRAM Saves
 cp ../Config/Supermodel.ini Config
-cd /usr/bin
+cd /usr/games
 sudo ln -s $PATH/Supermodel/trunk/bin/Supermodel .
 ```
 
-Peform a `ll /usr/bin | grep Supermodel` to check the redirect.
+Peform a `ll /usr/games | grep Supermodel` to check the redirect.
 
 <a name="about"></a>
 ***
