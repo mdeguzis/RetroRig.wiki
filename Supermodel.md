@@ -50,7 +50,7 @@ Basic usage of running games under supermode is as such:
 ./Supermodel PATH_TO_ROMS/GAME.zip
 ```
 #####Note:
-PATH_TO_ROMS is the path to where all your ROMs are and GAME is the name of the game's ROM.
+PATH_TO_ROMS is the path to where all your ROMs are and GAME is the name of the game's ROM. Running supermodel's binary executable with no* ROM specified will yield available options. The most useful being fullscreen, wide-scree, res=X,Y, and options like ones to enable the on-screen cross-hairs for The Lost World.
 
 #### Example profiles:
 A set of example bash scripts to launch games game be found at libregeek.org [here](http://www.libregeek.org/RetroRig/Ubuntu-Trusty/emulators/Supermodel3/Supermodel3_Script_Pack.tar.gz). You will have to amend the paths in the script files, as well as change the behaviour of your file browser if you wish to double click them in the GUI. For Ubuntu, open the file browser, go to edit > preferences > behaviour, and enable the "Run Executable text files when they are opened", or "Ask each time."
