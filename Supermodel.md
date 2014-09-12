@@ -58,8 +58,9 @@ A set of example bash scripts to launch games game be found at libregeek.org [he
 <a name="adding"></a>
 ***
 ### (Advanced) Adding Supermodel3 Games To RetroRig
+This section details the general overview of adding supermodel3 support to RetroRig.
 
-If you wish to add Supermodel3 Sega games to RetroRig, the rough steps are below:
+##### If you wish to add Supermodel3 Sega games to RetroRig, the rough steps are below:
 
 1. Run RetroRig
 2. Open the context menu and choose to add a new ROM collection
@@ -71,6 +72,17 @@ If you wish to add Supermodel3 Sega games to RetroRig, the rough steps are below
 9. File Mask should be "*.sh"
 10. You can create a folder under `RetroRig/Artwork/Supermodel3` and previous to this step or choose any folder you wish
 11. Finish
+
+##### If you wish to make the center button exit the game (hard-coded to `Esc`):
+
+1. Create an antimicro gamepad profile with the center button set to Esc. 
+2. Place this in your `~/.retrorig/.config/antimicro/` directory. 
+3. Modify your `~/.retrorig/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml` file simlilar to below:
+
+```
+<preCmd>antimicro --hidden --profile /home/test/.retrorig/.config/antimicro/am_supermodel3_ps3_blu.joystick.xml &amp;</preCmd>
+<postCmd>killall antimicro</postCmd> 
+```
 
 ##### To break it down
 If you use the script examples linked above, and corrected the paths to where you stored the ROMs and emulator, RetroRig will input the scripts and list them in the new "Supermodel3" console cateogry. If they do not work, run the commands in the script file in a Terminal window to make sure they work
