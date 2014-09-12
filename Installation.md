@@ -55,7 +55,7 @@ git checkout <platform>
 sudo ./retrorig_setup.sh
 ````
 
-Substitute `<platform>` with your Linux distribution. See the branches pulldown menu at the top of the github repository for all available options (or the Branches section below).You can also download a zip file or by other means on the github page.  
+Substitute `<platform>` with your Linux distribution. See the branches pulldown menu at the top of the github repository for all available options (or the [Branches](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation#branches) section below).You can also download a zip file or by other means on the main github page.  
 
 You can also download a zip file or by other means on the github page.
 
@@ -171,10 +171,11 @@ Microsoft Corporation Controller [0114]
 ### About the Branches/Plaforms
 I make daily changes to this project, so if you notice something wrong, please submit an issue. 
 
-* master - main stub, documents (readme)
-* Ubuntu-14.04 - master/stable branch for Ubuntu 14.04 LTS
-* Ubuntu-14.04-Beta - beta/development branch for Ubuntu 14.04 LTS
-* Arch-Beta - beta/development branch for Arch Linux (not started/unfinished)
+* `master` - main stub, documents (readme)
+* `Ubuntu-14.04` - master/stable branch for Ubuntu 14.04 LTS
+* `Ubuntu-14.04-Beta` - beta/development branch for Ubuntu 14.04 LTS
+* `Arch-Beta` - beta/development branch for Arch Linux (not started/unfinished)
+* `Debian-Jessie-Beta` - beta/development branch for Debian "Jessie" / Testing
 
 You can use and play around with the other branches by "checking out" another branch like so
 ````
