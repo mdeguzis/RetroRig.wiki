@@ -58,8 +58,38 @@ PATH_TO_ROMS is the path to where all your ROMs are and GAME is the name of the 
 <a name="about"></a>
 ***
 ### Running Games Under Supermodel3
-Take note of the "Global and Game-Specific Sections" portion of the Readme.txt linked below. Some games require specific command line parameters. I will link my configuration file here below as soon as I iron out a few things
+Take note of the "Global and Game-Specific Sections" portion of the Readme.txt linked below. Some games require specific command line parameters. I will link my configuration file here below as soon as I iron out a few things. A good example, would be to have a heading for The Lost World game, to add the crosshairs, but leaving the resolution and other common options in the Global heading.
 * Supermodel.ini (version 1) - Link Pending
+
+Example from the Readme.txt:
+```
+    [ Global ]
+    
+    ; Run full screen at 1024x768
+    XResolution = 1024
+    YResolution = 768
+    FullScreen = 1
+
+    ; Scud Race
+    [ scud ]
+    
+    ; Run at 1080p
+    XResolution = 1920
+    YResolution = 1080
+    
+    ; Music is too quiet by default
+    SoundVolume = 50
+    MusicVolume = 200
+    
+    ; The Lost World
+    [ lostwsga ]
+    
+    PowerPCFrequency = 25   ; run PowerPC at 25 MHz
+```
+"In this example, only 'Scud Race' will run at 1920x1080.  All other games will
+use 1024x768.  'Scud Race' will also have altered volume settings.  'The Lost
+World' will be run with a lower PowerPC frequency but all other games will use
+the default."
 
 <a name="adding"></a>
 ***
