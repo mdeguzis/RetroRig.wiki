@@ -6,7 +6,7 @@
 * [Loading ROMs](#roms)
 * [BIOS Files](#bios)
 * [Using VirtualBox](#vbox)
-* [Alternative Branches](#branches)
+* [About the Branches/Plaforms](#branches)
 
 <a name="consoles"></a>
 ***
@@ -55,7 +55,7 @@ git checkout <platform>
 sudo ./retrorig_setup.sh
 ````
 
-Substitute `<platform>` with your Linux distribution. See the branches pulldown menu at the top of the github repository for all available options (or the branches page link).You can also download a zip file or by other means on the github page.  
+Substitute `<platform>` with your Linux distribution. See the branches pulldown menu at the top of the github repository for all available options (or the Branches section below).You can also download a zip file or by other means on the github page.  
 
 You can also download a zip file or by other means on the github page.
 
@@ -168,13 +168,13 @@ Microsoft Corporation Controller [0114]
 * It may be useful to share a folder here if you store your ROMs on the host OS.
 
 <a name="branches"></a>
-### About the other branches
-
+### About the Branches/Plaforms
 I make daily changes to this project, so if you notice something wrong, please submit an issue. 
 
-* master - "stable" (as much as I can I suppose)
-* beta - "test bed" for changes to merge into master
-* vbox-beta - branch for beta vbox implementation
+* master - main stub, documents (readme)
+* Ubuntu-14.04 - master/stable branch for Ubuntu 14.04 LTS
+* Ubuntu-14.04-Beta - beta/development branch for Ubuntu 14.04 LTS
+* Arch-Beta - beta/development branch for Arch Linux (not started/unfinished)
 
 You can use and play around with the other branches by "checking out" another branch like so
 ````
