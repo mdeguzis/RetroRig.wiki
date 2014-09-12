@@ -74,9 +74,9 @@ Goals for next release:
 * Brand new theme (Rom Collection Browser themed as well)
 * Initial crude support for pulling up emulator settings, system updater / settings, and applicable utilities for RetroRig (Requires mouse at the moment). In due time, I hope to create a native settings menu.
 * Support for Playstation 2 (PCSX2)
-* Support for Gamecube (Dolphin)
+* Support for Gamecube / Wii (Dolphin, Wii: GC gamepad only)
 * Support for the Atari Lynx (Mednafen)
-* Support for the Sega CD / 32X
+* Support for the Sega CD / 32X (Gens GS)
 * Code cleanup in master Ubuntu branch
 * Remove uneeded branches
 * Major fixes to PS3 Bluetooth pairing to accurately set correct MAC Address/ID for external programs that require it
@@ -86,7 +86,6 @@ Goals for next release:
 * XBMC Display fixes
 * Add experimental SDL2 support for Mednafen
 * Updates to RCB code from SVN
-* Hotpluggable qjoypad profiles for RCB to allow modular control designs for obscure emulators
 * Hotpluggable antimicro profiles for RCB to allow modular control designs for obscure emulators
 * Fullscreen/windowed fixes for ROM Collection Browser
 * Sound driver fixes for Mednafen (SDL drive support under SDL2)
@@ -96,14 +95,13 @@ Goals for next release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
-* Start with a solid set of 8 or so emulators, allow users to enable new ones
+* Start with a core set of 8 or so emulators, allow users to enable new ones
 * Automatic installation into deb package and should controller selection / other settings in RetroRig/XBMC itself.
-* Virtual Jaguar support
+* System/Console support for: Atari Jaguar, Sega Model 3 (arcade cabinet), Sega Model 2 (arcade cabinet)
 * Backup all saved games
 * Reorganize emulation configuration files and move "general purpose" configurations to a general location in the repo
 * Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
-* Debian support
-(You can see a preview of what that may look like here)
+* Debian, Fedora support
 * Add Steam launcher to RetorRig's home screen (Steam doesn't like my gamepad configs, needs testing)
 * Keyboard support if folks want it? Intended for gamepads, but why not? Would need demand
 * Gather more minions and awesome people :)
@@ -113,8 +111,6 @@ This section notes some features I would like to implement. No "release date" wi
 * Install option to send error logs libreek/developers?
 * Install option to copy down documentation for tools and emulators?
 * Allow control of RetroRig script in XBMC with gamepad? Possible? (currently some work being done)
-
-
 
 <a name="requests"></a>
 ***
