@@ -19,8 +19,7 @@ Basic/Rough build notes are below:
 
 ##### Ensure you have the necessary tools installed (this only needs to be done once):
 ```
-sudo apt-get install subversion build-essential \
-libsdl1.2-dev libglew1.5-dev zlib1g-dev
+sudo apt-get install subversion build-essential libsdl1.2-dev libglew1.5-dev zlib1g-dev
 ```
 
 ##### Compiling
