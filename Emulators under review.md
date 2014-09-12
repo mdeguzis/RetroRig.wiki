@@ -6,7 +6,7 @@
 ***
 ###  Under review 
 * [Yabause (Sega Saturn)](https://github.com/ProfessorKaos64/RetroRig/wiki/Yabause)
-* [FreeDO (3DOhttps://github.com/ProfessorKaos64/RetroRig/wiki/FreeDO)
+* [FreeDO (3DO)](https://github.com/ProfessorKaos64/RetroRig/wiki/FreeDO)
 * [KEGA Fusion (Sega CD and more)](http://www.carpeludum.com/kega-fusion/)
 * [Super Model 3 (Sega Arcade Games)](https://github.com/ProfessorKaos64/RetroRig/wiki/Supermodel)
 * [Satourne (S-TV Arcade Hardware)](https://github.com/ProfessorKaos64/RetroRig/wiki/Satourne) - **Unsure**
