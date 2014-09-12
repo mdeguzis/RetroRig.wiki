@@ -82,7 +82,10 @@ Below is a listing of known emulators I have come into contact with, and have po
 * **Wonderswan:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Sega arcade cabinets (SuperModel 3):**      
-[Supermodel3](http://www.supermodel3.com)
+[Super Model 3 (Sega Arcade Games)](https://github.com/ProfessorKaos64/RetroRig/wiki/Supermodel) | 
+[Satourne (S-TV Arcade Hardware)](https://github.com/ProfessorKaos64/RetroRig/wiki/Satourne) | 
+[Nebua M2 (Sega Model 2 / Variations)](https://github.com/ProfessorKaos64/RetroRig/wiki/Nebula-M2)
+
 
 <a name="list"></a>
 ***
