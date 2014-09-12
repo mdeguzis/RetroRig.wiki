@@ -64,7 +64,7 @@ Below is a listing of known emulators I have come into contact with, and have po
 * **Sega Dreamcast**  
 [lxdream](https://wiki.debian.org/lxdream)
 * **Sega Genesis:**  
-[Mednafen](http://mednafen.sourceforge.net/) | [Dgen](http://tamentis.com/projects/dgen/) | [Gens/GS I/II](http://segaretro.org/Gens/GS)
+[Mednafen](http://mednafen.sourceforge.net/) | [Dgen](http://tamentis.com/projects/dgen/) | [Gens GS](https://github.com/ProfessorKaos64/RetroRig/wiki/Gens-GS)
 * **Sega Master System:**    
 [Mednafen](http://mednafen.sourceforge.net/)
 * **Sega Saturn**  
