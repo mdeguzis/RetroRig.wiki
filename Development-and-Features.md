@@ -116,4 +116,4 @@ This section notes some features I would like to implement. No "release date" wi
 ***
 ### Requesting Features
 
-Please understand that workign in new features takes time. There are other [branches](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation#branches) that you can checkout with git to see what I am working on, but for the most part, please submit an [issue](https://github.com/ProfessorKaos64/RetroRig/issues) for requested features you may want.
+Please understand that working in new features takes time. There are other [branches](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation#branches) that you can checkout with git to see what I am working on, but for the most part, please submit an [issue](https://github.com/ProfessorKaos64/RetroRig/issues) for requested features you may want.
