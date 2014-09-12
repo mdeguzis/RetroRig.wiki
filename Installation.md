@@ -175,7 +175,8 @@ I make daily changes to this project, so if you notice something wrong, please s
 * `Ubuntu-14.04` - master/stable branch for Ubuntu 14.04 LTS
 * `Ubuntu-14.04-Beta` - beta/development branch for Ubuntu 14.04 LTS
 * `Arch-Beta` - beta/development branch for Arch Linux (not started/unfinished)
-* `Debian-Jessie-Beta` - beta/development branch for Debian "Jessie" / Testing
+* `Debian-Jessie-Beta` - beta/development branch for Debian "Jessie" / Testing (not started/unfinished)
+
 
 You can use and play around with the other branches by "checking out" another branch like so
 ````
