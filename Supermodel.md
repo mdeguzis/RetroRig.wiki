@@ -54,7 +54,9 @@ cd <to_directory_containing_supermodel>
 PATH_TO_ROMS is the path to where all your ROMs are and GAME is the name of the game's ROM. Running supermodel's binary executable with no* ROM specified will yield available options. The most useful being fullscreen, wide-scree, res=X,Y, and options like ones to enable the on-screen cross-hairs for The Lost World.
 
 #### Example profiles:
-A set of example bash scripts to launch games game be found at libregeek.org [here](http://www.libregeek.org/RetroRig/Ubuntu-Trusty/emulators/Supermodel3/Supermodel3_Script_Pack.tar.gz). You will have to amend the paths in the script files, the path to sueprmodel3's binary, as well as change the behaviour of your file browser if you wish to double click them in the GUI. For Ubuntu, open the file browser, go to edit > preferences > behaviour, and enable the "Run Executable text files when they are opened", or "Ask each time." I did not at the time of making the scripts, but you should be able to symlink the supermodel3 binary into `/usr/bin` with little issue.
+A set of example bash scripts to launch games game be found at libregeek.org [here](http://www.libregeek.org/RetroRig/Ubuntu-Trusty/emulators/Supermodel3/Supermodel3_Script_Pack.tar.gz). You will have to amend the paths in the script files, the path to sueprmodel3's binary, as well as change the behaviour of your file browser if you wish to double click them in the GUI. For Ubuntu, open the file browser, go to edit > preferences > behaviour, and enable the "Run Executable text files when they are opened", or "Ask each time." 
+
+I did not at the time of making the scripts, but you should be able to symlink the supermodel3 binary into `/usr/bin` with little issue. This will negate you having to cd to the directory in the start script. I figured the start scripts would be nice, since each game often needs a little tweak to the command, like adding crosshairs to the screen for The Lost World.
 
 <a name="adding"></a>
 ***
