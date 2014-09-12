@@ -1,5 +1,5 @@
 * [About](#about)
-* [Compiling Supermodel](#compiling)
+* [Compiling Supermodel and Post Configuration](#compiling-setup)
 * [Running Games Under Supermodel3](#running)
 * [(Advanced) Adding Supermodel3 Games To RetroRig](#adding)
 * [Additional Documentation](#docs)
@@ -12,9 +12,9 @@ Supermodel is available in both 32-bit and 64-bit flavors for Windows and for Ma
 ##### Please Note!!!
 Supermodel3 arcade games are NOT supported by RetroRig!!! This information is for **advanced users** only at this time.
 
-<a name="compiling"></a>
+<a name="compiling-setup"></a>
 ***
-### Compiling Supermodel
+### Compiling Supermodel and Post Configuration
 Basic/Rough build notes are below:
 
 ##### Ensure you have the necessary tools installed (this only needs to be done once):
@@ -32,7 +32,7 @@ ln -s Makefiles/Makefile.SDL.UNIX.GCC Makefile
 make
 ```
 
-##### Setup folders and binary:
+##### Post configuration:
 Please note the location of where you created the "Supermodel" directory as `$PATH` below
 ```
 cd bin
