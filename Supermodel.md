@@ -32,14 +32,17 @@ ln -s Makefiles/Makefile.SDL.UNIX.GCC Makefile
 make
 ```
 
-##### Setup folders:
+##### Setup folders and binary:
+Please note the location of where you created the "Supermodel" directory as `$PATH` below
 ```
 cd bin
 mkdir Config NVRAM Saves
 cp ../Config/Supermodel.ini Config
+cd /usr/bin
+sudo ln -s $PATH/Supermodel/trunk/bin/Supermodel .
 ```
 
-If you want to try it, I have uploaded a compiled set of code [here](http://www.libregeek.org/RetroRig/Ubuntu-Trusty/emulators/Supermodel3/Supermodel3.tar.gz)
+Peform a `ll /usr/bin | grep Supermodel` to check the redirect.
 
 <a name="about"></a>
 ***
@@ -47,16 +50,16 @@ If you want to try it, I have uploaded a compiled set of code [here](http://www.
 
 Basic usage of running games under supermode is as such:
 ```
-cd <to_directory_containing_supermodel>
-./Supermodel PATH_TO_ROMS/GAME.zip
+Supermodel PATH_TO_ROMS/GAME.zip
 ```
 #####Note:
 PATH_TO_ROMS is the path to where all your ROMs are and GAME is the name of the game's ROM. Running supermodel's binary executable with no* ROM specified will yield available options. The most useful being fullscreen, wide-scree, res=X,Y, and options like ones to enable the on-screen cross-hairs for The Lost World.
 
-#### Example profiles:
-A set of example bash scripts to launch games game be found at libregeek.org [here](http://www.libregeek.org/RetroRig/Ubuntu-Trusty/emulators/Supermodel3/Supermodel3_Script_Pack.tar.gz). You will have to amend the paths in the script files, the path to sueprmodel3's binary, as well as change the behaviour of your file browser if you wish to double click them in the GUI. For Ubuntu, open the file browser, go to edit > preferences > behaviour, and enable the "Run Executable text files when they are opened", or "Ask each time." 
-
-I did not at the time of making the scripts, but you should be able to symlink the supermodel3 binary into `/usr/bin` with little issue. This will negate you having to cd to the directory in the start script. I figured the start scripts would be nice, since each game often needs a little tweak to the command, like adding crosshairs to the screen for The Lost World.
+<a name="about"></a>
+***
+### Running Games Under Supermodel3
+Take note of the "Global and Game-Specific Sections" portion of the Readme.txt linked below. Some games require specific command line parameters. I will link my configuration file here below as soon as I iron out a few things
+* Supermodel.ini (version 1) - Link Pending
 
 <a name="adding"></a>
 ***
@@ -69,16 +72,16 @@ This section details the general overview of adding supermodel3 support to Retro
 2. Open the context menu and choose to add a new ROM collection
 3. Choose "Scrape Game Info and Artwork Online", although it won't matter what you choose here
 4. For platform, choose Other and enter "Supermodel3"
-6. For the emulator path, choose `/bin/bash`
+6. For the emulator path, choose `/usr/bin/Supermodel`
 7. For emulator params, accept the "%ROM%" default
 8. Choose the path to your supermodel3 ROMs (zip archives)
-9. File Mask should be "*.sh"
+9. File Mask should be "*.zip"
 10. You can create a folder under `RetroRig/Artwork/Supermodel3` and previous to this step or choose any folder you wish
 11. Finish
 
-##### If you wish to make the center button exit the game (hard-coded to `Esc`):
+##### If you wish to make the center button exit/save/load the game (hard-coded to `Esc`):
 
-1. Create an antimicro gamepad profile with the center button set to Esc. 
+1. Create an antimicro gamepad profile with the center button set to Esc (exit), the left joystick click to F5 (save), and the right joystick click to F7 (load).
 2. Place this in your `~/.retrorig/.config/antimicro/` directory. 
 3. Modify your `~/.retrorig/.xbmc/userdata/addon_data/script.games.rom.collection.browser/config.xml` file simlilar to below:
 
@@ -86,9 +89,6 @@ This section details the general overview of adding supermodel3 support to Retro
 <preCmd>antimicro --hidden --profile /home/test/.retrorig/.config/antimicro/am_supermodel3_ps3_blu.joystick.xml &amp;</preCmd>
 <postCmd>killall antimicro</postCmd> 
 ```
-
-##### To break it down
-If you use the script examples linked above, and corrected the paths to where you stored the ROMs and emulator, RetroRig will input the scripts and list them in the new "Supermodel3" console cateogry. If they do not work, run the commands in the script file in a Terminal window to make sure they work
 
 **Please** see the Readme.txt linked in the next section for troubleshooting!!! I cannot stress this enough!
 
