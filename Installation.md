@@ -18,6 +18,8 @@ Not every system below is included on every Linux platform/distribution RetroRig
 * [Systems supported under Ubuntu](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Ubuntu)
 * Systems supported under Debian Wheezy
 
+For all other emulator information please see the [Emulator Resource Page](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulator-Resource-Page) wiki entry. You will find emulators under review, as well as a lot of other information.
+
 <a name="gamepads"></a>
 ***
 ### Supported Gamepads
