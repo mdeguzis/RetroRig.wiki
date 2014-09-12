@@ -84,7 +84,7 @@ Below is a listing of known emulators I have come into contact with, and have po
 * **Sega arcade cabinets:**      
 [Super Model 3 (Model 3)](https://github.com/ProfessorKaos64/RetroRig/wiki/Supermodel) | 
 [Satourne (S-TV)](https://github.com/ProfessorKaos64/RetroRig/wiki/Satourne) | 
-[Nebua M2 (Sega Model 2)](https://github.com/ProfessorKaos64/RetroRig/wiki/Nebula-M2)
+[Nebua M2 (Model 2)](https://github.com/ProfessorKaos64/RetroRig/wiki/Nebula-M2)
 
 
 <a name="list"></a>
