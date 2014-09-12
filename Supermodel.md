@@ -58,7 +58,7 @@ PATH_TO_ROMS is the path to where all your ROMs are and GAME is the name of the 
 <a name="about"></a>
 ***
 ### Running Games Under Supermodel3
-Take note of the "Global and Game-Specific Sections" portion of the Readme.txt linked below. Some games require specific command line parameters. I will link my configuration file here below as soon as I iron out a few things. A good example, would be to have a heading for The Lost World game, to add the crosshairs, but leaving the resolution and other common options in the Global heading.
+Take note of the "Global and Game-Specific Sections" portion of the Readme.txt linked below. Some games require specific command line parameters. I will link my configuration file here below as soon as I iron out a few things. A good example, would be to have a heading for The Lost World game, to add the crosshairs, but leaving the resolution and other common options in the Global heading. Parameters are explained in the "Index of Configuration File Settings" section of the Readme.txt file.
 * Supermodel.ini (version 1) - Link Pending
 
 Example from the Readme.txt:
