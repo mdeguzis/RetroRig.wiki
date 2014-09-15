@@ -219,6 +219,13 @@ Accepted formats for ROMs: *.zip
 Notes: Some games require BIOS files to be placed under RetroRig/ROMs/MAME  
 
 ***
+#### Neo-Geo AES
+Emulator in use: MESS  
+Emulator parameters: neocdz -cdrom "%ROM%"     
+Accepted formats for ROMs: *.zip   
+Notes: Requires BIOS files be placed under RetroRig/BIOS/MESS  
+
+***
 #### Neo-Geo CDZ
 Emulator in use: MESS  
 Emulator parameters: neocdz -cdrom "%ROM%"     
@@ -246,6 +253,12 @@ Emulator parameters: %ROM%
 Accepted formats for ROMs: *.zip,*.nes  
 Notes:   
 
+***
+#### Nintendo Wii
+Emulator in use: Dolphin  
+Emulator parameters: %ROM%  
+Accepted formats for ROMs: *.iso 
+Notes: 
 
 ***
 #### Playstation Portable (PSP)  
@@ -287,6 +300,20 @@ Notes:
 Emulator in use: mednafen  
 Emulator parameters: %ROM%   
 Accepted formats for ROMs: *.zip,*.sms
+Notes:  
+
+***
+#### Sega 32X
+Emulator in use: Gens GS  
+Emulator parameters: %ROM%   
+Accepted formats for ROMs: *.zip,*.bin, *.32x   
+Notes:  
+
+***
+#### Sega CD
+Emulator in use: Gens GS  
+Emulator parameters: %ROM%   
+Accepted formats for ROMs: *.iso   
 Notes:  
 
 ***
