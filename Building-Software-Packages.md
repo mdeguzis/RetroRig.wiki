@@ -34,7 +34,7 @@ Below is the current state of packaging:
 <a name="ubuntu"></a>
 ##### Tutorial on Ubuntu Packaging
 
-To supply software in general, and to take control of the actual program versions that get installed in RetroRig and under Ubuntu, a Personal Package Archive (PPA) is utilized.  
+To supply software in general, and to take control of the actual program versions that get installed, a Personal Package Archive (PPA) is utilized.  
 
 Firstly, not all programs have been packaged for Ubuntu. In RetroRig we try to make good for that. The goal is to finally move all unpacked software to the PPA.
 
