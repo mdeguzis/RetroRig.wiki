@@ -187,13 +187,29 @@ until `binutils-dev` and don't forget to delete all the comma and version requir
                           libqt4-dev libsdl-ttf2.0-dev libsdl1.2-dev libxinerama-dev subversion python-dev zlib1g-dev
 ```
 
-Further down in the build script we need to extract the source code. The build script example `build-gens-ppa.sh` unfortunately was using git, it needs to be changed to tar:
+Further down in the build script we need to extract the source code. The build script example `build-gens-ppa.sh` unfortunately was using git, it needs to be changed to tar.
+
+Make sure to check the folder name of the extracted source package!
 ```
 echo "original tarball"
 wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
-tar xfz mame_0.152.orig.tar.xz
+tar xfJ mame_0.152.orig.tar.xz
 rm mame_0.152.orig.tar.xz
+
+file mame-0.152/
+
+if [ $? -eq 0 ]; then  
+    echo "successfully cloned"
+else  
+    echo "git clone failed, aborting"
+    exit
+fi 
+
+mv mame-0.152/ $SRC_FOLDER
+
 ```
+
+
 
 Again, if you are not using Github as source code server, delete any git commands.
 
