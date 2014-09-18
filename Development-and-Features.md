@@ -70,6 +70,7 @@ Next release is: **0.9.5**
 
 Goals for next release:
 
+* Fix for BIOS specifications disappearing after controller type is switched.
 * Ubuntu PPA for emulators (new versions will be tested for compatibility)
 * Brand new theme (Rom Collection Browser themed as well)
 * Initial crude support for pulling up emulator settings, system updater / settings, and applicable utilities for RetroRig (Requires mouse at the moment). In due time, I hope to create a native settings menu.
@@ -95,6 +96,7 @@ Goals for next release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
+* Support for Mayflash USB adapters
 * Start with a core set of 8 or so emulators, allow users to enable new ones
 * Automatic installation into deb package and should controller selection / other settings in RetroRig/XBMC itself.
 * System/Console support for: Atari Jaguar, Sega Model 3 (arcade cabinet), Sega Model 2 (arcade cabinet)
