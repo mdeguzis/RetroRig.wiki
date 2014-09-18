@@ -301,4 +301,4 @@ yo@yo:~$ ./RetroRig/supplemental/build-mame-ppa.sh
 ```
 and press `y` when being asked to upload.
 
-Check your mail account. Launchpad will send you an e-mail, to inform you if the package was accepted or rejected. If accepted, check the log files in your Launchpad repository. It can take up to 20min to compile. If compiled successfully, it can take an other 10 minutes until the package is published. Only then you can do a `sudo apt-get update` to inform your operating system about the new software available.
+Check your mail account. Launchpad will send you an e-mail, to inform you if the package was accepted or rejected. If accepted, check the log files in your Launchpad repository. It can take quite a long time to compile. If compiled successfully, it can take another 10 minutes until the package is published. Only then you can do a `sudo apt-get update` to inform your operating system about the new software being available.
