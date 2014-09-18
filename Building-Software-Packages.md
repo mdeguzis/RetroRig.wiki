@@ -71,7 +71,7 @@ x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/mul
 ```
 
 ###### Step 3: Renaming 
-Now we have to rename files and descriptions.
+Now we have to rename some files and descriptions.
 
 ```
 x@y:~/RetroRig/supplemental/mame$ mv mame_0.152-0ubuntu2.dsc mame.dsc
