@@ -194,3 +194,36 @@ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar
 tar xfz mame_0.152.orig.tar.xz
 rm mame_0.152.orig.tar.xz
 ```
+
+Again, if you are not using Github as source code server, delete any git commands.
+
+Unpack the Debian files in the source folder:
+```
+#change to source folder
+cd $SRC_FOLDER
+
+echo ""
+echo "##########################################"
+echo "Unpacking debian files"
+echo "##########################################"
+echo ""
+
+#unpack
+echo "unpacking template mupen64plus-video-glide64.debian.tar.xz"
+tar xfz ~/RetroRig/supplemental/MESS/mame.debian.tar.gz
+```
+
+Delete 
+```
+#get Makefiles straight
+aclocal && autoconf && autoreconf -i && automake --add-missing
+```
+Further down in the script a PPA to upload the package is stated. Adjust it to your needs.
+
+###### Step 8: Customizing the control file
+```
+x@y:~/RetroRig/supplemental/MESS$ mv debian/control .
+x@y:~/RetroRig/supplemental/MESS$ gedit control
+
+```
+Adjust the maintainer and delete any VCS entries.
