@@ -62,20 +62,20 @@ In RetroRig under `supplemental` we create a folder named after the program to b
 
 ```
 x@y:~$ cd RetroRig/supplemental/
-x@y:~/RetroRig/supplemental/MESS$ mkdir MESS
-x@y:~/RetroRig/supplemental/MESS$ cp build-gens-ppa.sh build-MESS-ppa.sh
-x@y:~/RetroRig/supplemental/MESS$ cd MESS
-x@y:~/RetroRig/supplemental/MESS$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.dsc
-x@y:~/RetroRig/supplemental/MESS$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.debian.tar.gz
-x@y:~/RetroRig/supplemental/MESS$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
+x@y:~/RetroRig/supplemental/mame$ mkdir mame
+x@y:~/RetroRig/supplemental/mame$ cp build-gens-ppa.sh build-mame-ppa.sh
+x@y:~/RetroRig/supplemental/mame$ cd mame
+x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.dsc
+x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.debian.tar.gz
+x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
 ```
 
 ###### Step 3: Renaming 
 Now we have to rename files and descriptions.
 
 ```
-x@y:~/RetroRig/supplemental/MESS$ mv mame_0.152-0ubuntu2.dsc mame.dsc
-x@y:~/RetroRig/supplemental/MESS$ mv mame_0.152-0ubuntu2.debian.tar.gz mame.debian.tar.gz
+x@y:~/RetroRig/supplemental/mame$ mv mame_0.152-0ubuntu2.dsc mame.dsc
+x@y:~/RetroRig/supplemental/mame$ mv mame_0.152-0ubuntu2.debian.tar.gz mame.debian.tar.gz
 ```
 
 The source should be put to the libregeek folder. It could directly be linked to a third-party server,
@@ -89,10 +89,10 @@ necessary tags or branches there and refer to those in the build scripts.
 
 In addition we need to change the build script the new program name.
 ```
-x@y:~/RetroRig/supplemental/MESS$ sed -i "s|gens|MESS|g" ../build-MESS-ppa.sh
+x@y:~/RetroRig/supplemental/mame$ sed -i "s|gens|mame|g" ../build-mame-ppa.sh
 ```
 
-###### Step 5: Customizing the change log
+###### Step 4: Customizing the change log
 
 Now we need to adapt some files to our project. 
 
@@ -101,9 +101,9 @@ e-mail and will only be accepted by Launchpad if the e-mail address corresponds 
 
 First we unpack the debian template archive, then we move the file to `supplemental/program`
 ```
-x@y:~/RetroRig/supplemental/MESS$ tar xfz mame.debian.tar.gz 
-x@y:~/RetroRig/supplemental/MESS$ mv debian/changelog .
-x@y:~/RetroRig/supplemental/MESS$ gedit changelog
+x@y:~/RetroRig/supplemental/mame$ tar xfz mame.debian.tar.gz 
+x@y:~/RetroRig/supplemental/mame$ mv debian/changelog .
+x@y:~/RetroRig/supplemental/mame$ gedit changelog
 ```
 
 It should then look like
@@ -116,9 +116,9 @@ mame (version_placeholder) trusty; urgency=medium
 ```
 If an earlier version of the package has been uploaded to the PPA before, don't forget to merge the log entry into the new changelog version!
 
-###### Step 6: Customizing the DSC file
+###### Step 5: Customizing the DSC file
 ```
-x@y:~/RetroRig/supplemental/MESS$ gedit mame.dsc
+x@y:~/RetroRig/supplemental/mame$ gedit mame.dsc
 ```
 Delete the signing header and everything after the package list, starting with the checkums.
 The format is `native`, meaning that we upload the source code rather then using `bzr`.
@@ -145,15 +145,15 @@ Package-List:
 
 Copy the build dependencies into the clip board, we will need it in the next step.
 
-###### Step 7: Customizing the build script
+###### Step 6: Customizing the build script
 ```
-x@y:~/RetroRig/supplemental/MESS$ gedit ../build-MESS-ppa.sh
+x@y:~/RetroRig/supplemental/mame$ gedit ../build-mame-ppa.sh
 ```
  
 Adjust the header and versions:
 ```
 #========================================================================
-# Build Script for custom MESS RetroRig PPA
+# Build Script for custom mame RetroRig PPA
 #======================================================================== 
 #
 # Author      : beaumanvienna @ jc techno labs 2014
@@ -210,7 +210,7 @@ echo ""
 
 #unpack
 echo "unpacking template mame.debian.tar.gz"
-tar xfz ~/RetroRig/supplemental/MESS/mame.debian.tar.gz
+tar xfz ~/RetroRig/supplemental/mame/mame.debian.tar.gz
 ```
 
 Copy format file:
@@ -218,7 +218,7 @@ Copy format file:
 echo "format"
 rm -rf debian/source 
 mkdir debian/source
-cp ~/RetroRig/supplemental/MESS/format debian/source/
+cp ~/RetroRig/supplemental/mame/format debian/source/
 ```
 
 We don't need the file `debian/watch`, it's used to look out for new upstream source code. Neither do we want to use the series file in `debian/patches`. We use git to track the latest changes, or if we patch, then we do that locally and upload the patched code. So no patched needed in the package itself:
@@ -241,18 +241,31 @@ aclocal && autoconf && autoreconf -i && automake --add-missing
 ```
 Further down in the script there is a PPA stated where to upload the Debian package. Adjust it to your liking.
 
-###### Step 8: Customizing the control file
+###### Step 7: Customizing the control file
 ```
-x@y:~/RetroRig/supplemental/MESS$ mv debian/control .
-x@y:~/RetroRig/supplemental/MESS$ gedit control
+x@y:~/RetroRig/supplemental/mame$ mv debian/control .
+x@y:~/RetroRig/supplemental/mame$ gedit control
 
 ```
 Adjust the maintainer and delete any VCS entries.
 
 ###### Step 8: Adjust the package format
 ```
-x@y:~/RetroRig/supplemental/MESS$ mv debian/source/format .
-x@y:~/RetroRig/supplemental/MESS$ gedit format
+x@y:~/RetroRig/supplemental/mame$ mv debian/source/format .
+x@y:~/RetroRig/supplemental/mame$ gedit format
 
 ```
 Change the format to native.
+
+
+###### Step 9: Test if it compile
+This is a good moment to revert your build operating system to a scratch install.
+Only this way you can make sure that all dependencies are satisfied correctly.
+For the first comile run you can now have the script fetch the build environment. 
+Later on you can skip the second option ("update").
+```
+yo@yo:~/RetroRig/supplemental/mame$ cd
+yo@yo:~$ ./RetroRig/supplemental/build-mame-ppa.sh compile update
+```
+
+If it compiles, proceed to the next step. If not, jump back to previous step and amend it.
