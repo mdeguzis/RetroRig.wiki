@@ -38,7 +38,7 @@ To supply software in general, and to take control of the actual program version
 
 Firstly, not all programs have been packaged for Ubuntu. In RetroRig we try to make good for that. The goal is to finally move all unpacked software to the PPA.
 
-Secondly, we like to control the software version of each backend that gets installed. A basic idea in RetroRig is to encapsulate the emulator installation and hide it from the end user. While doing so, we decide on a particular program version. By adding a prefix to its version tag, we can ensure that exactly this package gets installed, even if the official Ubuntu repositories provides a newer version. This mechanism is called *superseeding*.
+Secondly, we like to control the software version of each backend that gets installed. A basic idea in RetroRig is to encapsulate the emulator installation and hide it from the end user. While doing so, we decide on a particular program version. By adding a prefix to its version tag, we can ensure that exactly this package gets installed, even if the official Ubuntu repositories provide a newer version. This mechanism is called *superseeding*.
 
 And thirdly, we have changed the source code of many programs in use. Be it bug fixes, feature improvements, or just compatibility for abandoned programs, if we see a need for improvement, we fork programs and amend them.
 
