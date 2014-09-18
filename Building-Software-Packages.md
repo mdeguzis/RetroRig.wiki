@@ -144,3 +144,38 @@ Package-List:
 ```
 
 Copy the build dependencies into the clip board, we will need it in the next step.
+
+###### Step 7: Customizing the build script
+```
+x@y:~/RetroRig/supplemental/MESS$ gedit ../build-MESS-ppa.sh
+```
+ 
+Adjust the header and versions:
+```
+#========================================================================
+# Build Script for custom MESS RetroRig PPA
+#======================================================================== 
+#
+# Author      : beaumanvienna @ jc techno labs 2014
+# Date        : 20140918
+# Version     : 1:0.152
+# Description : Version 0.152-0ubuntu1, patch level 0
+#               
+# ========================================================================
+
+#define base version
+PRE=1
+BASE=0.152
+
+# define patch level
+PL=0
+BRANCH=unpatched
+```
+In this case we could skip stating a branch because we don't get the source from Github.
+
+Only keep the 32bit operating system check if needed. For MESS we can delete it.
+
+Adjust the compile dependencies, that you copied into the clipboard in the previous step. These dependencies will only be used to test-compile the package on your local rig. The PPA build server
+will later determine the dependencies by the statements in the dsc-file. Keep the first line
+until `binutils-dev` and don't forget to delete all the comma and version requirements.
+
