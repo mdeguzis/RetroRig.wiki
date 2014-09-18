@@ -9,9 +9,10 @@ This page serves as a landing page on information about RetroRig's packaging pro
 
 <a name="ubuntu"></a>
 ***
+### Ubuntu PPA Packaging
 Below is the current state of packaging:
 
-### Packaging Status Table
+##### Packaging Status Table
 
 | Program Name          |Version                     |Issues          | dual monitor support|Comments|Active
 |:-----------------------|:--------------------------:|:----------------:|:----------------:|:----------------:|:----------------:|
