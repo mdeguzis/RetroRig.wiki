@@ -62,9 +62,9 @@ In RetroRig under `supplemental` we create a folder named after the program to b
 
 ```
 x@y:~$ cd RetroRig/supplemental/
-x@y:~/RetroRig/supplemental/mame$ mkdir mame
-x@y:~/RetroRig/supplemental/mame$ cp build-gens-ppa.sh build-mame-ppa.sh
-x@y:~/RetroRig/supplemental/mame$ cd mame
+x@y:~/RetroRig/supplemental$ mkdir mame
+x@y:~/RetroRig/supplemental$ cp build-gens-ppa.sh build-mame-ppa.sh
+x@y:~/RetroRig/supplemental$ cd mame
 x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.dsc
 x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.debian.tar.gz
 x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
