@@ -283,4 +283,22 @@ yo@yo:~/RetroRig/supplemental/mame$ cd
 yo@yo:~$ ./RetroRig/supplemental/build-mame-ppa.sh compile update
 ```
 
-If it compiles, proceed to the next step. If not, jump back to previous step and amend it.
+You should see something like this:
+```
+
+```
+
+If it compiles, proceed to the next step. If not, jump back to the previous step and amend it.
+
+###### Step 9: Upload
+
+Get your GPG keys ready as described [here](https://wiki.debian.org/Keysigning).
+
+Run
+```
+yo@yo:~/RetroRig/supplemental/mame$ cd
+yo@yo:~$ ./RetroRig/supplemental/build-mame-ppa.sh 
+```
+and press `y` when being asked to upload.
+
+Check your mail account. Launchpad will send you an e-mail, to inform you if the package was accepted or rejected. If accepted, check the log files in your Launchpad repository. It can take up to 20min to compile. If compiled successfully, it can take an other 10 minutes until the package is published. Only then you can do a `sudo apt-get update` to inform your operating system about the new software available.
