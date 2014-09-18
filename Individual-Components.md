@@ -1,7 +1,7 @@
 ### Table of Contents
 * [About](#about)
 * [Individual Components](#components)
-* [Packaging Status Table](#pkgstatus)
+* [Software Package Status](#pkg)
 
 <a name="about"></a>
 ***
@@ -30,22 +30,7 @@ Here you can find a current list of the individual components used for RetroRig.
 * [xboxdrv](https://github.com/ProfessorKaos64/RetroRig/wiki/xboxdrv)
 * [XBMC](https://github.com/ProfessorKaos64/RetroRig/wiki/XBMC)
 
-<a name="pkgstatus"></a>
+<a name="pkg"></a>
 ***
-### Packaging Status Table
-
-| Program Name          |Version                     |Issues          | dual monitor support|Comments|Active
-|:-----------------------|:--------------------------:|:----------------:|:----------------:|:----------------:|:----------------:|
-| dolphin-emu	        | 2:4.0.0.1	             |    |ok| |pk
-| mednafen	            | 0.9.36.2.2	             | |ok|
-| mupen64plus-core      | 2:2.0.1.0	                 | |ok| 
-| mupen64plus (misc. debris)| 2:2.0.0.0 | |n.a.| audio, video, data, etc.||
-| pcsx2	                | 2:1.2.2.1	 |  |ok|||
-| stella	            | 2:4.0.0	                 | |not ok|
-| xbmc	                | 3:13.1.8                   | |ok|
-| antimicro	            | 2.5.20140905.0           | |n.a.|||
-| qjoypad	            | Removed from 0.9.5b           | |n.a.|||
-| PPSSPP| needs packaging           | |not ok|
-| MAME| needs packaging           | |not ok|
-| MESS| needs packaging           | |not ok|
-|gens| 1:2.16.7.2.2          | |ok|in testing|pk,jc|
+### Software Package Status
+For the current version and status of any software packages, please refer to the [Building Software Packages](https://github.com/ProfessorKaos64/RetroRig/wiki/Building-Software-Packages) wiki page.
