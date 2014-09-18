@@ -42,3 +42,7 @@ Secondly, we like to control the software version of each backend that gets inst
 
 And thirdly, we have changed the source code of many programs in use. Be it bug fixes, feature improvements, or just compatibility for abandoned programs, if we see a need for improvement, we fork programs and amend them.
 
+Without further ado, a step-by-step tutorial will follow, the packaging process functions.
+
+Step 1 Getting the prerequisite files 
+------------------------------------
