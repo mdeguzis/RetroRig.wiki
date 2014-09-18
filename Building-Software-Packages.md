@@ -209,7 +209,7 @@ echo "##########################################"
 echo ""
 
 #unpack
-echo "unpacking template mupen64plus-video-glide64.debian.tar.xz"
+echo "unpacking template mame.debian.tar.gz"
 tar xfz ~/RetroRig/supplemental/MESS/mame.debian.tar.gz
 ```
 
@@ -218,7 +218,7 @@ Delete
 #get Makefiles straight
 aclocal && autoconf && autoreconf -i && automake --add-missing
 ```
-Further down in the script a PPA to upload the package is stated. Adjust it to your needs.
+Further down in the script there is a PPA stated where to upload the Debian package. Adjust it to your liking.
 
 ###### Step 8: Customizing the control file
 ```
