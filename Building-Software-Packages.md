@@ -44,5 +44,15 @@ And thirdly, we have changed the source code of many programs in use. Be it bug 
 
 Without further ado, a step-by-step tutorial will follow, the packaging process functions.
 
-Step 1 Getting the prerequisite files 
-------------------------------------
+###### Step 1: Getting the prerequisite files 
+
+We need three thing for the packaging:
+* a DSC-file
+* a Debian folder 
+* and the source code
+
+Those files can be downloaded at [Ubuntu packages](http://packages.ubuntu.com/precise/video/xbmc) at the right side of the page or in a [Launchpad PPA](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages) under "package details". It is highly recommended to find a template project and use that as starting point, rather then starting from scratch. 
+
+###### Step 2: Setting up the build environment
+
+In RetroRig in folder `supplemental` we create a folder named after the program to be packaged. And we copy one of the build-x-ppa.sh-files and rename after the program to as well.  
