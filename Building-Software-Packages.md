@@ -213,6 +213,27 @@ echo "unpacking template mame.debian.tar.gz"
 tar xfz ~/RetroRig/supplemental/MESS/mame.debian.tar.gz
 ```
 
+Copy format file:
+```
+echo "format"
+rm -rf debian/source 
+mkdir debian/source
+cp ~/RetroRig/supplemental/MESS/format debian/source/
+```
+
+We don't need the file `debian/watch`, it's used to look out for new upstream source code. Neither do we want to use the series file in `debian/patches`. We use git to track the latest changes, or if we patch, then we do that locally and upload the patched code. So no patched needed in the package itself:
+
+```
+echo "patches"
+rm -rf debian/patches
+
+echo "clean up"
+rm -rf debian/upstream/
+rm -f debian/upstream-signing-key.pgp
+rm -f debian/watch
+rm -rf debian/backports
+```
+
 Delete 
 ```
 #get Makefiles straight
@@ -227,3 +248,11 @@ x@y:~/RetroRig/supplemental/MESS$ gedit control
 
 ```
 Adjust the maintainer and delete any VCS entries.
+
+###### Step 8: Adjust the package format
+```
+x@y:~/RetroRig/supplemental/MESS$ mv debian/source/format .
+x@y:~/RetroRig/supplemental/MESS$ gedit format
+
+```
+Change the format to native.
