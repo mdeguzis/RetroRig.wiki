@@ -112,6 +112,35 @@ mame (version_placeholder) trusty; urgency=medium
 
   * Packaged for project RetroRig
 
- -- Jens-Christian Lache <jc.lache@web.de>  Thu, 18 Sep 2014 23:00:00 +0200
+ -- Frank Drebin <frank.drebin@ps.com>  Thu, 18 Sep 2014 23:00:00 +0200
 ```
 If an earlier version of the package has been uploaded to the PPA before, don't forget to merge the log entry into the new changelog version!
+
+###### Step 6: Customizing the DSC file
+```
+x@y:~/RetroRig/supplemental/MESS$ gedit mame.dsc
+```
+Delete the signing header and everything after the package list, starting with the checkums.
+The format is `native`, meaning that we upload the source code rather then using `bzr`.
+The version tag will also later be processed by `sed`: `Version: version_placeholder`
+As maintainer use `RetroRig Dev Team plus your mail address`.
+Delete the VCS entries.
+
+```
+Format: 3.0 (native)
+Source: mame
+Binary: mame, mame-tools, mess, mess-data
+Architecture: any all
+Version: version_placeholder
+Maintainer: RetroRig Development Team <frank.drebin@ps.com>
+Homepage: http://mamedev.org/
+Standards-Version: 3.9.4
+Build-Depends: debhelper (>= 9), libexpat1-dev, libflac-dev, libfontconfig1-dev, libjpeg8-dev, libportmidi-dev, libqt4-dev (>= 4.7), libsdl-ttf2.0-dev, libsdl1.2-dev, libxinerama-dev, subversion, python-dev, zlib1g-dev
+Package-List: 
+ mame deb non-free/games optional
+ mame-tools deb non-free/utils optional
+ mess deb non-free/games optional
+ mess-data deb non-free/games optional
+```
+
+Copy the build dependencies into the clip board, we will need it in the next step.
