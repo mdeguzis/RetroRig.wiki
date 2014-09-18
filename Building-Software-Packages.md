@@ -42,17 +42,46 @@ Secondly, we like to control the software version of each backend that gets inst
 
 And thirdly, we have changed the source code of many programs in use. Be it bug fixes, feature improvements, or just compatibility for abandoned programs, if we see a need for improvement, we fork programs and amend them.
 
-Without further ado, a step-by-step tutorial will follow, the packaging process functions.
+Without further ado, a step-by-step tutorial will follow, that explains how the packaging process functions.
 
 ###### Step 1: Getting the prerequisite files 
 
-We need three thing for the packaging:
+We need three thing to create a Debian package:
+
 * a DSC-file
 * a Debian folder 
 * and the source code
 
 Those files can be downloaded at [Ubuntu packages](http://packages.ubuntu.com/precise/video/xbmc) at the right side of the page or in a [Launchpad PPA](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa/+packages) under "package details". It is highly recommended to find a template project and use that as starting point, rather then starting from scratch. 
 
+Let's say we want to package MESS. Step 1 would be: [dsc, debian, source](http://packages.ubuntu.com/trusty/mess)
+
 ###### Step 2: Setting up the build environment
 
-In RetroRig in folder `supplemental` we create a folder named after the program to be packaged. And we copy one of the build-x-ppa.sh-files and rename after the program to as well.  
+In RetroRig under `supplemental` we create a folder named after the program to be packaged. Furthermore we duplicate one of the build-x-ppa.sh-files and rename after the program to as well.  
+
+```
+cd RetroRig/supplemental/
+mkdir MESS
+cp build-gens-ppa.sh build-MESS-ppa.sh
+cd MESS
+wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.dsc
+wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.debian.tar.gz
+wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
+```
+
+###### Step 3: Renaming 
+Now we have to rename various file names and descriptions inside some files.
+
+```
+mv mame_0.152-0ubuntu2.dsc mame.dsc
+mv mame_0.152-0ubuntu2.debian.tar.gz mame.debian.tar.gz
+```
+
+The source should be put to the libregeek folder. It directly be linked to a third-party server,
+but after it is not guarantied that this server will keep the file, it's safer to 
+use libregeek. Github is also an excellent place to store or retrieve source code from.
+If the source code must be altered, Github is actually the only choice. To achieve 
+reproducible compile results, a baseline naming scheme should be used with `retrorig-pl0` for
+the original version and then counting for the patch levels.
+
