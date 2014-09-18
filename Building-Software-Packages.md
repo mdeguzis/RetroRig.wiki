@@ -83,5 +83,7 @@ but after it is not guarantied that this server will keep the file, it's safer t
 use libregeek. Github is also an excellent place to store or retrieve source code from.
 If the source code must be altered, Github is actually the only choice. To achieve 
 reproducible compile results, a baseline naming scheme should be used with `retrorig-pl0` for
-the original version and then counting for the patch levels.
+the original version and then counting for the patch levels. Like just explained for third party servers,
+also on Github we firstly fork external projects into our own repositories, create the 
+necessary tags or branches and refer to those in the build scripts. 
 
