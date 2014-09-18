@@ -171,7 +171,8 @@ BASE=0.152
 PL=0
 BRANCH=unpatched
 ```
-In this case we could skip stating a branch because we don't get the source from Github.
+In this case we could skip stating a branch because we don't get the source from Github. The version prefix is used to superseed the exiting and official version. In this example the exiting version is `0.152`. When we now call our version `1:0.152` the Ubuntu package manager `apt-get` will decide to install MESS from our repository, not from the official server. It will still use our version if the 
+official version gets updated.
 
 Only keep the 32bit operating system check if needed. For MESS we can delete it.
 
@@ -184,4 +185,12 @@ until `binutils-dev` and don't forget to delete all the comma and version requir
   sudo apt-get install -y build-essential fakeroot devscripts  autoconf autotools-dev binutils-dev \
                           debhelper libexpat1-dev libflac-dev libfontconfig1-dev libjpeg8-dev libportmidi-dev \
                           libqt4-dev libsdl-ttf2.0-dev libsdl1.2-dev libxinerama-dev subversion python-dev zlib1g-dev
+```
+
+Further down in the build script we need to extract the source code. The build script example `build-gens-ppa.sh` unfortunately was using git, it needs to be changed to tar:
+```
+echo "original tarball"
+wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
+tar xfz mame_0.152.orig.tar.xz
+rm mame_0.152.orig.tar.xz
 ```
