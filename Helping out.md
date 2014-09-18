@@ -3,6 +3,7 @@
 * [IRC Channel](#irc)
 * [Wiki documentation](#wiki)
 * [Programming](#programming)
+* [Building Software Packages](#pkgs)
 * [Gamepad testing](#gamepad)
 * [Adding/Testing Emulators](#emulators)
 * [Testing/Debugging](#testing)
@@ -32,7 +33,15 @@ If you are interested in writing documentation, just submit a contact inquiry (t
 ### Programming
 If you are interested in programming, the project is in need of folks good with Python, the XML structure of XBMC, and writing addons for XBMC. There is a crude "settings" menu in > 0.9.5b of the Ubuntu-14.04-Beta branch, but it will need some big changes to be useful as a settings menu.
 
-Debugging XBMC is something that you can also help out with the team. You don't need to be an expert programmer. I started this project with moderate Bash programming skills, knowledge of XML, and thanks to JC on the team, now have gained a lot of knowledge from his code changes and tremendous help. 
+Debugging XBMC is something that you can also help out with the team. You don't need to be an expert programmer. I started this project with moderate Bash programming skills, knowledge of XML, and thanks to JC 
+on the team, now have gained a lot of knowledge from his code changes and tremendous help. 
+
+<a name="pkgs"></a>
+***
+### Building Software Packages
+We are in increasing need of folks to help build software packages for various platforms. The reason we do so, is to make enhancements and fixes particular to our project, such as proper Dual-display support. 
+
+If you would like to help us build packages, the landing page for information is located in the [Building Software Packages](https://github.com/ProfessorKaos64/RetroRig/wiki/Building-Software-Packages) wiki page. Feel free to contact us for direction.
 
 <a name="gamepad"></a>
 ***
