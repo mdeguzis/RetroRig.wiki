@@ -61,21 +61,21 @@ Let's say we want to package MESS. Step 1 would be: [dsc, debian, source](http:/
 In RetroRig under `supplemental` we create a folder named after the program to be packaged. Furthermore we duplicate one of the build-x-ppa.sh-files and rename after the program to as well.  
 
 ```
-yo@yo:~$ cd RetroRig/supplemental/
-yo@yo:~/RetroRig/supplemental/MESS$ mkdir MESS
-yo@yo:~/RetroRig/supplemental/MESS$ cp build-gens-ppa.sh build-MESS-ppa.sh
-yo@yo:~/RetroRig/supplemental/MESS$ cd MESS
-yo@yo:~/RetroRig/supplemental/MESS$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.dsc
-yo@yo:~/RetroRig/supplemental/MESS$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.debian.tar.gz
-yo@yo:~/RetroRig/supplemental/MESS$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
+x@y:~$ cd RetroRig/supplemental/
+x@y:~/RetroRig/supplemental/MESS$ mkdir MESS
+x@y:~/RetroRig/supplemental/MESS$ cp build-gens-ppa.sh build-MESS-ppa.sh
+x@y:~/RetroRig/supplemental/MESS$ cd MESS
+x@y:~/RetroRig/supplemental/MESS$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.dsc
+x@y:~/RetroRig/supplemental/MESS$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152-0ubuntu2.debian.tar.gz
+x@y:~/RetroRig/supplemental/MESS$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
 ```
 
 ###### Step 3: Renaming 
 Now we have to rename files and descriptions.
 
 ```
-yo@yo:~/RetroRig/supplemental/MESS$ mv mame_0.152-0ubuntu2.dsc mame.dsc
-yo@yo:~/RetroRig/supplemental/MESS$ mv mame_0.152-0ubuntu2.debian.tar.gz mame.debian.tar.gz
+x@y:~/RetroRig/supplemental/MESS$ mv mame_0.152-0ubuntu2.dsc mame.dsc
+x@y:~/RetroRig/supplemental/MESS$ mv mame_0.152-0ubuntu2.debian.tar.gz mame.debian.tar.gz
 ```
 
 The source should be put to the libregeek folder. It could directly be linked to a third-party server,
@@ -89,7 +89,7 @@ necessary tags or branches there and refer to those in the build scripts.
 
 In addition we need to change the build script the new program name.
 ```
-yo@yo:~/RetroRig/supplemental/MESS$ sed -i "s|gens|MESS|g" ../build-MESS-ppa.sh
+x@y:~/RetroRig/supplemental/MESS$ sed -i "s|gens|MESS|g" ../build-MESS-ppa.sh
 ```
 
 ###### Step 5: Customizing the change log
@@ -101,7 +101,7 @@ e-mail and will only be accepted by Launchpad if the mail address corresponds to
 
 First we unpack the debian template archive, then we move the file to `supplemental/program`
 ```
-yo@yo:~/RetroRig/supplemental/MESS$ tar xfz mame.debian.tar.gz 
-yo@yo:~/RetroRig/supplemental/MESS$ mv debian/changelog .
+x@y:~/RetroRig/supplemental/MESS$ tar xfz mame.debian.tar.gz 
+x@y:~/RetroRig/supplemental/MESS$ mv debian/changelog .
 
 ```
