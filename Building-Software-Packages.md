@@ -58,7 +58,7 @@ Let's say we want to package MESS. Step 1 would be: [dsc, debian, source](http:/
 
 ###### Step 2: Setting up the build environment
 
-In RetroRig under `supplemental` we create a folder named after the program to be packaged. Furthermore we duplicate one of the build-x-ppa.sh-files and rename after the program to as well.  
+In RetroRig under `supplemental` we create a folder named after the program to be packaged. Furthermore we duplicate one of the build-x-ppa.sh-files and rename it after the program as well.  
 
 ```
 x@y:~$ cd RetroRig/supplemental/
