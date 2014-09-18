@@ -258,11 +258,10 @@ x@y:~/RetroRig/supplemental/mame$ gedit format
 Change the format to native.
 
 
-###### Step 9: Test if it compile
+###### Step 9: Compile Test Run
 This is a good moment to revert your build operating system to a scratch install.
 Only this way you can make sure that all dependencies are satisfied correctly.
-For the first comile run you can now have the script fetch the build environment. 
-Later on you can skip the second option ("update").
+For the very first compile run you can have the script fetch the build environment by using a second command line argument. Later on you can skip the second option ("update").
 ```
 yo@yo:~/RetroRig/supplemental/mame$ cd
 yo@yo:~$ ./RetroRig/supplemental/build-mame-ppa.sh compile update
