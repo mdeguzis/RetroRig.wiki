@@ -87,7 +87,7 @@ the original version and then counting for the patch levels. Like just explained
 also on Github we firstly fork external projects into our own repositories, create the 
 necessary tags or branches there and refer to those in the build scripts. 
 
-In addition we need to change the build script the new program name.
+In addition we need to change the build script to the new program name.
 ```
 x@y:~/RetroRig/supplemental/mame$ sed -i "s|gens|mame|g" ../build-mame-ppa.sh
 ```
