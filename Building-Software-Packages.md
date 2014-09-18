@@ -179,3 +179,9 @@ Adjust the compile dependencies, that you copied into the clipboard in the previ
 will later determine the dependencies by the statements in the dsc-file. Keep the first line
 until `binutils-dev` and don't forget to delete all the comma and version requirements.
 
+```
+  #apt-get install packages
+  sudo apt-get install -y build-essential fakeroot devscripts  autoconf autotools-dev binutils-dev \
+                          debhelper libexpat1-dev libflac-dev libfontconfig1-dev libjpeg8-dev libportmidi-dev \
+                          libqt4-dev libsdl-ttf2.0-dev libsdl1.2-dev libxinerama-dev subversion python-dev zlib1g-dev
+```
