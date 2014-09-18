@@ -96,12 +96,22 @@ x@y:~/RetroRig/supplemental/MESS$ sed -i "s|gens|MESS|g" ../build-MESS-ppa.sh
 
 Now we need to adapt some files to our project. 
 
-* debian/changelog holds the package name, version and target Ubuntu version. It contains the uploaders
-e-mail and will only be accepted by Launchpad if the mail address corresponds to the GPG key. The actual version is replaced by the string `version_placeholder`
+* debian/changelog holds the package name, program version and the name of the target Ubuntu distribution. It contains the uploaders
+e-mail and will only be accepted by Launchpad if the e-mail address corresponds to the GPG key we will later use to sign it with. The actual version is replaced by the string `version_placeholder`.
 
 First we unpack the debian template archive, then we move the file to `supplemental/program`
 ```
 x@y:~/RetroRig/supplemental/MESS$ tar xfz mame.debian.tar.gz 
 x@y:~/RetroRig/supplemental/MESS$ mv debian/changelog .
-
+x@y:~/RetroRig/supplemental/MESS$ gedit changelog
 ```
+
+It should then look like
+```
+mame (version_placeholder) trusty; urgency=medium
+
+  * Packaged for project RetroRig
+
+ -- Jens-Christian Lache <jc.lache@web.de>  Thu, 18 Sep 2014 23:00:00 +0200
+```
+If an earlier version of the package has been uploaded to the PPA before, don't forget to merge the log entry into the new changelog version!
