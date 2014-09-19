@@ -32,9 +32,9 @@ RetroRig is meant solely to provide an easy base for retro gaming to work from. 
 ***
 ### Should I use branch X over the master branch?
 
-There currently are 3 branches:
+There currently are 2 types of branches:
 ````
-* master - "stable" (as much as I can I suppose)
-* beta - "test bed" for changes to merge into master
+* <platform> - "stable" (as much as I can I suppose)
+* <platform>-Beta - "test bed" for changes to merge into master
 ````
-The master branch is considered "stable," where as the "beta" branch is where I stage upcoming changes I need to test out first. The "vbox-beta" branch is where early testing occurs for VirtualBox users, which is a tricky area to tackle at times (with graphics support and USB host issues). There is a non listed branch called "testing," where I just play around with random things, and really shouldn't be used by anyone.
+The main <platform> branch is considered "stable," where as the "Beta" branch is where I stage upcoming changes I need to test out first. The "vbox-beta" branch is where early testing occurs for VirtualBox users, which is a tricky area to tackle at times (with graphics support and USB host issues). There is a non listed branch at times called "testing," where I just play around with random things, and really shouldn't be used by anyone.
