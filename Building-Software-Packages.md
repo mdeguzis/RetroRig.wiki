@@ -285,7 +285,23 @@ yo@yo:~$ ./RetroRig/supplemental/build-mame-ppa.sh compile update
 
 You should see something like this:
 ```
+##########################################
+Building finished
+##########################################
 
+total 65M
+drwxrwxr-x  3 yo yo 4,0K Sep 19 02:00 .
+drwxrwxr-x  4 yo yo 4,0K Sep 19 01:24 ..
+drwxr-xr-x 11 yo yo 4,0K Sep 19 01:59 mame-0.152.0
+-rw-r--r--  1 yo yo 265K Sep 19 02:01 mame_0.152.0_amd64.build
+-rw-r--r--  1 yo yo 2,3K Sep 19 02:00 mame_0.152.0_amd64.changes
+-rw-r--r--  1 yo yo  14M Sep 19 02:00 mame_0.152.0_amd64.deb
+-rw-r--r--  1 yo yo  955 Sep 19 01:24 mame_0.152.0.dsc
+-rw-r--r--  1 yo yo  38M Sep 19 01:24 mame_0.152.0.tar.gz
+-rw-rw-r--  1 yo yo  613 Sep 19 01:24 mame-1:0.152.0.dsc
+-rw-r--r--  1 yo yo 383K Sep 19 02:00 mame-tools_0.152.0_amd64.deb
+-rw-r--r--  1 yo yo 7,0M Sep 19 02:00 mess_0.152.0_amd64.deb
+-rw-r--r--  1 yo yo 6,2M Sep 19 02:00 mess-data_0.152.0_all.deb
 ```
 
 If it compiles, proceed to the next step. If not, jump back to the previous step and amend it.
