@@ -94,7 +94,7 @@ x@y:~/RetroRig/supplemental/mame$ mv mame_0.152-0ubuntu2.dsc mame.dsc
 x@y:~/RetroRig/supplemental/mame$ mv mame_0.152-0ubuntu2.debian.tar.gz mame.debian.tar.gz
 ```
 
-The source should be put to the libregeek folder. It could directly be linked to a third-party server,
+The source should be uploaded to the libregeek server. It could directly be linked to a third-party server,
 but after it's not guarantied that this server will keep the file, it's safer to 
 use libregeek. Github is also an excellent place to store or retrieve source code from.
 If the source code must be altered, Github is actually the only choice. To achieve 
