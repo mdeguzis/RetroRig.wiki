@@ -131,7 +131,7 @@ mame (version_placeholder) trusty; urgency=medium
 
  -- Frank Drebin <frank.drebin@ps.com>  Thu, 18 Sep 2014 23:00:00 +0200
 ```
-If an earlier version of the package has been uploaded to the PPA before, don't forget to merge the log entry into the new changelog version!
+If an earlier version of the package has been uploaded to the PPA before, don't forget to merge its log entry into the new changelog version!
 
 <a name="ubuntu-step5"></a>
 ![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-5.png)
