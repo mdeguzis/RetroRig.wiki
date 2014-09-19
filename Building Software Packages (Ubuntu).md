@@ -210,7 +210,7 @@ until `binutils-dev` and don't forget to delete all the comma and version requir
 
 Further down in the build script we need to extract the source code. The template build script `build-gens-ppa.sh` we used is using git. This needs to be changed to `tar`.
 
-Make sure to check the folder name of the extracted source package!
+Make sure to get the folder name right of the extracted source package!
 ```
 echo "original tarball"
 wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
