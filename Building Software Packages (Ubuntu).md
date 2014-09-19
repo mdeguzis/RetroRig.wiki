@@ -11,6 +11,7 @@
    * [Step 7: Customizing the control file](#ubuntu-step1)
    * [Step 8: Adjust the package format](#ubuntu-step1)
    * [Step 9: Compile Test Run](#ubuntu-step1)
+   * [Step 10: Compile Test Run](#ubuntu-step1)
 
 <a name="about"></a>
 ***
@@ -56,7 +57,7 @@ And thirdly, we have changed the source code of many programs in use. Be it bug 
 Without further ado, a step-by-step tutorial will follow, that explains how the packaging process functions.
 
 <a name="ubuntu-step1"></a>
-##### Step 1: Getting the prerequisite files 
+![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-1.png)
 
 We need three thing to create a Debian package:
 
@@ -69,6 +70,7 @@ Those files can be downloaded at [Ubuntu packages](http://packages.ubuntu.com/pr
 Let's say we want to package MESS. Step 1 would be: [dsc, debian, source](http://packages.ubuntu.com/trusty/mess)
 
 <a name="ubuntu-step2"></a>
+![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-2.png)
 ##### Step 2: Setting up the build environment
 
 In RetroRig under `supplemental` we create a folder named after the program to be packaged. Furthermore we duplicate one of the build-x-ppa.sh-files and rename it after the program as well.  
@@ -84,6 +86,7 @@ x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/mul
 ```
 
 <a name="ubuntu-step3"></a>
+![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-3.png)
 ##### Step 3: Renaming 
 Now we have to rename some files and descriptions.
 
@@ -107,6 +110,7 @@ x@y:~/RetroRig/supplemental/mame$ sed -i "s|gens|mame|g" ../build-mame-ppa.sh
 ```
 
 <a name="ubuntu-step4"></a>
+![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-4.png)
 ##### Step 4: Customizing the change log
 
 Now we need to adapt some files to our project. 
@@ -132,6 +136,7 @@ mame (version_placeholder) trusty; urgency=medium
 If an earlier version of the package has been uploaded to the PPA before, don't forget to merge the log entry into the new changelog version!
 
 <a name="ubuntu-step5"></a>
+![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-5.png)
 ##### Step 5: Customizing the DSC file
 ```
 x@y:~/RetroRig/supplemental/mame$ gedit mame.dsc
@@ -162,6 +167,7 @@ Package-List:
 Copy the build dependencies into the clip board, we will need it in the next step.
 
 <a name="ubuntu-step6"></a>
+![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-6.png)
 ##### Step 6: Customizing the build script
 ```
 x@y:~/RetroRig/supplemental/mame$ gedit ../build-mame-ppa.sh
@@ -273,6 +279,7 @@ aclocal && autoconf && autoreconf -i && automake --add-missing
 Further down in the script there is a PPA stated where to upload the Debian package. Adjust it to your liking.
 
 <a name="ubuntu-step7"></a>
+![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-7.png)
 ##### Step 7: Customizing the control file
 ```
 x@y:~/RetroRig/supplemental/mame$ mv debian/control .
@@ -282,6 +289,7 @@ x@y:~/RetroRig/supplemental/mame$ gedit control
 Adjust the maintainer and delete any VCS entries.
 
 <a name="ubuntu-step8"></a>
+![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-8.png)
 ##### Step 8: Adjust the package format
 ```
 x@y:~/RetroRig/supplemental/mame$ mv debian/source/format .
@@ -290,6 +298,8 @@ x@y:~/RetroRig/supplemental/mame$ gedit format
 ```
 Change the format to native.
 
+<a name="ubuntu-step9"></a>
+![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-9.png)
 ###### Step 9: Compile Test Run
 This is a good moment to revert your build operating system to a scratch install.
 Only this way you can make sure that all dependencies are satisfied correctly.
@@ -322,8 +332,9 @@ drwxr-xr-x 11 yo yo 4,0K Sep 19 01:59 mame-0.152.0
 
 If it compiles, proceed to the next step. If not, jump back to the previous step and amend it.
 
-<a name="ubuntu-step9"></a>
-##### Step 9: Upload
+<a name="ubuntu-step10"></a>
+![](http://www.libregeek.org/RetroRig/wiki-images/ubuntu-10.png)
+##### Step 10: Upload
 
 Get your GPG keys ready as described [here](https://wiki.debian.org/Keysigning).
 
