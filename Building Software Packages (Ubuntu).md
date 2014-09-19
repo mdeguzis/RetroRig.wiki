@@ -192,7 +192,7 @@ BASE=0.152
 PL=0
 BRANCH=unpatched
 ```
-In this case we could skip stating a branch because we don't get the source from Github. The version prefix is used to superseed the exiting and official version. In this example the exiting version is `0.152`. When we now call our version `1:0.152` the Ubuntu package manager `apt-get` will decide to install MESS from our repository, not from the official server. It will still use our version if the 
+In this case we could skip stating a branch because we don't get the source from Github. The version prefix is used to superseed the existing official version. In this example the existing version is `0.152`. When we now call our version `1:0.152` the Ubuntu package manager `apt-get` will decide to install MESS from our repository, not from the official server. It will still use our version if the 
 official version gets updated.
 
 Only keep the 32bit operating system check if needed. For MESS we can delete it.
