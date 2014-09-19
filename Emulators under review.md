@@ -22,5 +22,5 @@
 <a name="revpass"></a>
 ***
 ###  Reviewed but not accepted at this time
-* [KEGA Fusion (Sega CD and more)](http://www.carpeludum.com/kega-fusion/)
+* [KEGA Fusion (Sega CD and more)](http://www.carpeludum.com/kega-fusion/)  
   Reason: Poor support for xboxdrv under Linux
