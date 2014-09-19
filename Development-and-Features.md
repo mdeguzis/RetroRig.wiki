@@ -91,12 +91,13 @@ Goals for next release:
 * Fullscreen/windowed fixes for ROM Collection Browser
 * Sound driver fixes for Mednafen (SDL drive support under SDL2)
 
-<a name="current"></a>
+<a name="upcoming"></a>
 ***
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
 * Support for Mayflash USB adapters
+* Method to load MAME artwork
 * Start with a core set of 8 or so emulators, allow users to enable new ones
 * Automatic installation into deb package and should controller selection / other settings in RetroRig/XBMC itself.
 * System/Console support for: Atari Jaguar, Sega Model 3 (arcade cabinet), Sega Model 2 (arcade cabinet)
