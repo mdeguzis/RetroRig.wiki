@@ -96,7 +96,7 @@ x@y:~/RetroRig/supplemental/mame$ mv mame_0.152-0ubuntu2.debian.tar.gz mame.debi
 
 The source should be uploaded to the libregeek server. It could directly be linked to a third-party server,
 but after it's not guarantied that this server will keep the file, it's safer to 
-use libregeek. Github is also an excellent place to store or retrieve source code from.
+use libregeek. Furthermore, Github is an excellent place to store or retrieve source code from.
 If the source code must be altered, Github is actually the only choice. To achieve 
 reproducible compile results, a baseline naming scheme should be used with `retrorig-pl0` for
 the original version and then counting for the patch levels. Like just explained for third party servers,
@@ -141,7 +141,7 @@ x@y:~/RetroRig/supplemental/mame$ gedit mame.dsc
 ```
 Delete the signing header and everything after the package list, starting with the checkums.
 The format is `native`, meaning that we upload the source code rather then using `bzr` or any other source control system.
-The version tag will also later be processed by `sed`: `Version: version_placeholder`
+The version tag will later be processed by `sed`, same as in the change log: `Version: version_placeholder`
 As maintainer use `RetroRig Dev Team plus your mail address`.
 Delete the VCS entries.
 
