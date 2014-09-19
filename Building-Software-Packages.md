@@ -1,6 +1,16 @@
 ### Table of Contents
 * [About](#about)
-* [Ubuntu Packaging](#ubuntu)
+* [Ubuntu Packaging Status](#ubuntu)
+* [Tutorial on Ubuntu Packaging](#howto-ubuntu)  
+   * [Step 1: Getting the prerequisite files ](#ubuntu-step1)
+   * [Step 2: Setting up the build environment](#ubuntu-step1)
+   * [Step 3: Renaming](#ubuntu-step1)
+   * [Step 4: Customizing the change log](#ubuntu-step1)
+   * [Step 5: Customizing the DSC file](#ubuntu-step1)
+   * [Step 6: Customizing the build script](#ubuntu-step1)
+   * [Step 7: Customizing the control file](#ubuntu-step1)
+   * [Step 8: Adjust the package format](#ubuntu-step1)
+   * [Step 9: Compile Test Run](#ubuntu-step1)
 
 <a name="about"></a>
 ***
@@ -9,7 +19,7 @@ This page serves as a landing page on information about RetroRig's packaging pro
 
 <a name="ubuntu"></a>
 ***
-### Ubuntu PPA Packaging
+### Ubuntu Packaging Status
 Below is the current state of packaging:
 
 ##### Packaging Status Table
@@ -32,7 +42,8 @@ Below is the current state of packaging:
 
 
 <a name="ubuntu"></a>
-##### Tutorial on Ubuntu Packaging
+***
+### Tutorial on Ubuntu Packaging
 
 To supply software in general, and to take control of the actual program versions that get installed, a Personal Package Archive (PPA) is utilized.  
 
@@ -44,7 +55,8 @@ And thirdly, we have changed the source code of many programs in use. Be it bug 
 
 Without further ado, a step-by-step tutorial will follow, that explains how the packaging process functions.
 
-###### Step 1: Getting the prerequisite files 
+<a name="ubuntu-step1"></a>
+##### Step 1: Getting the prerequisite files 
 
 We need three thing to create a Debian package:
 
@@ -56,7 +68,8 @@ Those files can be downloaded at [Ubuntu packages](http://packages.ubuntu.com/pr
 
 Let's say we want to package MESS. Step 1 would be: [dsc, debian, source](http://packages.ubuntu.com/trusty/mess)
 
-###### Step 2: Setting up the build environment
+<a name="ubuntu-step2"></a>
+##### Step 2: Setting up the build environment
 
 In RetroRig under `supplemental` we create a folder named after the program to be packaged. Furthermore we duplicate one of the build-x-ppa.sh-files and rename it after the program as well.  
 
@@ -70,7 +83,8 @@ x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/mul
 x@y:~/RetroRig/supplemental/mame$ wget http://archive.ubuntu.com/ubuntu/pool/multiverse/m/mame/mame_0.152.orig.tar.xz
 ```
 
-###### Step 3: Renaming 
+<a name="ubuntu-step3"></a>
+##### Step 3: Renaming 
 Now we have to rename some files and descriptions.
 
 ```
@@ -92,7 +106,8 @@ In addition we need to change the build script to the new program name.
 x@y:~/RetroRig/supplemental/mame$ sed -i "s|gens|mame|g" ../build-mame-ppa.sh
 ```
 
-###### Step 4: Customizing the change log
+<a name="ubuntu-step4"></a>
+##### Step 4: Customizing the change log
 
 Now we need to adapt some files to our project. 
 
@@ -116,7 +131,8 @@ mame (version_placeholder) trusty; urgency=medium
 ```
 If an earlier version of the package has been uploaded to the PPA before, don't forget to merge the log entry into the new changelog version!
 
-###### Step 5: Customizing the DSC file
+<a name="ubuntu-step5"></a>
+##### Step 5: Customizing the DSC file
 ```
 x@y:~/RetroRig/supplemental/mame$ gedit mame.dsc
 ```
@@ -145,7 +161,8 @@ Package-List:
 
 Copy the build dependencies into the clip board, we will need it in the next step.
 
-###### Step 6: Customizing the build script
+<a name="ubuntu-step6"></a>
+##### Step 6: Customizing the build script
 ```
 x@y:~/RetroRig/supplemental/mame$ gedit ../build-mame-ppa.sh
 ```
@@ -209,8 +226,6 @@ mv mame-0.152/ $SRC_FOLDER
 
 ```
 
-
-
 Again, if you are not using Github as source code server, delete any git commands.
 
 Unpack the Debian files in the source folder:
@@ -257,7 +272,8 @@ aclocal && autoconf && autoreconf -i && automake --add-missing
 ```
 Further down in the script there is a PPA stated where to upload the Debian package. Adjust it to your liking.
 
-###### Step 7: Customizing the control file
+<a name="ubuntu-step7"></a>
+##### Step 7: Customizing the control file
 ```
 x@y:~/RetroRig/supplemental/mame$ mv debian/control .
 x@y:~/RetroRig/supplemental/mame$ gedit control
@@ -265,14 +281,14 @@ x@y:~/RetroRig/supplemental/mame$ gedit control
 ```
 Adjust the maintainer and delete any VCS entries.
 
-###### Step 8: Adjust the package format
+<a name="ubuntu-step8"></a>
+##### Step 8: Adjust the package format
 ```
 x@y:~/RetroRig/supplemental/mame$ mv debian/source/format .
 x@y:~/RetroRig/supplemental/mame$ gedit format
 
 ```
 Change the format to native.
-
 
 ###### Step 9: Compile Test Run
 This is a good moment to revert your build operating system to a scratch install.
@@ -306,7 +322,8 @@ drwxr-xr-x 11 yo yo 4,0K Sep 19 01:59 mame-0.152.0
 
 If it compiles, proceed to the next step. If not, jump back to the previous step and amend it.
 
-###### Step 9: Upload
+<a name="ubuntu-step9"></a>
+##### Step 9: Upload
 
 Get your GPG keys ready as described [here](https://wiki.debian.org/Keysigning).
 
