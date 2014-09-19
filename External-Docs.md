@@ -1,7 +1,7 @@
 ### XBMC
 * [Rom Collection Browser](http://code.google.com/p/romcollectionbrowser/wiki/Welcome)
 * [XBMC keyboard.xml file help](http://forum.xbmc.org/showthread.php?tid=89630)
-* [RetroRig's Default XBMC Skin (orig. code)](https://github.com/chrisbevan/skin.maximinimalism)
+* [RetroRig's Default XBMC Skin (orig. code)](http://forum.xbmc.org/showthread.php?tid=159405)
 
 ***
 ### Emulator Documentation
@@ -11,6 +11,9 @@
 * [MESS](http://www.mess.org/)
 * [Stella](http://stella.sourceforge.net/)
 * [PSP](http://www.ppsspp.org/guides.html)
+* [PCSX2](http://pcsx2.net/)
+* [Gens GS](http://segaretro.org/Gens/GS)
+* [RetroArch](http://www.libretro.com/)
 
 ***
 ### Supplemental Guides
