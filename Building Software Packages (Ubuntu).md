@@ -256,7 +256,7 @@ mkdir debian/source
 cp ~/RetroRig/supplemental/mame/format debian/source/
 ```
 
-We don't need the file `debian/watch`, it's used to look out for new upstream source code. Neither do we want to use the series file in `debian/patches`. We use git to track the latest changes, or if we patch, then we do that locally and upload the patched code. So no patched needed in the package itself:
+We don't need the file `debian/watch`, it's used to look out for new upstream source code. Neither do we want to use the series file in `debian/patches`. We use git to track the latest changes, or if we patch, then we do that locally and upload the patched code. So no patches needed in the package itself:
 
 ```
 echo "patches"
