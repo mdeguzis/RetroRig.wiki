@@ -1,6 +1,7 @@
 ### Table of Contents
 * [Under Review](#review)
 * [Incomplete / unfinished](#broke)
+* [Reviewed but not accepted at this time](#revpass)
 
 <a name="review"></a>
 ***
@@ -17,3 +18,9 @@
 ###  Incomplete / unfinished
 * [XQEMU (Xbox)](http://emulation.gametechwiki.com/index.php/Xbox_emulators)
 * [RPCS3 (PS3)](https://github.com/DHrpcs3/rpcs3)
+
+<a name="revpass"></a>
+***
+###  Reviewed but not accepted at this time
+* [KEGA Fusion (Sega CD and more)](http://www.carpeludum.com/kega-fusion/)
+  Reason: Poor support for xboxdrv under Linux
