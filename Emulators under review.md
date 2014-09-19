@@ -25,4 +25,4 @@
 * [KEGA Fusion (Sega CD and more)](http://www.carpeludum.com/kega-fusion/)  
   * Reason: Poor support for xboxdrv under Linux. Not open source
   * Used in it's place: Gens GS
-  * Notes: None
+  * Notes: Very fast and accurate emulator.
