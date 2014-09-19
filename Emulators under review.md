@@ -16,4 +16,4 @@
 ***
 ###  Incomplete / unfinished
 * [XQEMU (Xbox)](http://emulation.gametechwiki.com/index.php/Xbox_emulators)
-* [RPCS3 (PS3)(https://github.com/DHrpcs3/rpcs3)
+* [RPCS3 (PS3)](https://github.com/DHrpcs3/rpcs3)
