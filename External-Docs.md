@@ -5,7 +5,7 @@
 
 ***
 ### Emulator Documentation
-Internal/External docs moved to [Emulator Resource Page](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulator-Resource-Page)
+Internal/external docs moved to [Emulator Resource Page](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulator-Resource-Page)
 
 ***
 ### Supplemental Guides
