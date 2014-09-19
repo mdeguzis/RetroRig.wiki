@@ -201,7 +201,7 @@ file mame-0.152/
 if [ $? -eq 0 ]; then  
     echo "successfully cloned"
 else  
-    echo "git clone failed, aborting"
+    echo "cloning failed, aborting"
     exit
 fi 
 
