@@ -140,7 +140,7 @@ If an earlier version of the package has been uploaded to the PPA before, don't 
 x@y:~/RetroRig/supplemental/mame$ gedit mame.dsc
 ```
 Delete the signing header and everything after the package list, starting with the checkums.
-The format is `native`, meaning that we upload the source code rather then using `bzr`.
+The format is `native`, meaning that we upload the source code rather then using `bzr` or any other source control system.
 The version tag will also later be processed by `sed`: `Version: version_placeholder`
 As maintainer use `RetroRig Dev Team plus your mail address`.
 Delete the VCS entries.
