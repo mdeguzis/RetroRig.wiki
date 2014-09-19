@@ -86,7 +86,7 @@ You can also request new emulator support via an Issue ticket, or submit a pull 
 
 **Emulators in progress/testing/**  
 For a list of emulators that have been looked at previously, and their current problems, please see the links below:
-* [lxdream](https://github.com/ProfessorKaos64/RetroRig/wiki/lxdream)
+* [Emulators Under Review](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulators-under-review)
 
 <a name="testing"></a>
 ***
