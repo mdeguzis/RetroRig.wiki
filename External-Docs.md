@@ -5,15 +5,7 @@
 
 ***
 ### Emulator Documentation
-* [Mupen64plus](https://github.com/mupen64plus/mupen64plus-core/wiki)  
-* [Mednafen](http://mednafen.sourceforge.net/documentation/)
-* [MAME](http://www.mamedev.org/devwiki/index.php?title=Main_Page)
-* [MESS](http://www.mess.org/)
-* [Stella](http://stella.sourceforge.net/)
-* [PSP](http://www.ppsspp.org/guides.html)
-* [PCSX2](http://pcsx2.net/)
-* [Gens GS](http://segaretro.org/Gens/GS)
-* [RetroArch](http://www.libretro.com/)
+Move to [Emulator Resource Page](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulator-Resource-Page)
 
 ***
 ### Supplemental Guides
