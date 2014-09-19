@@ -99,7 +99,7 @@ Now we need to adapt some files to our project.
 `debian/changelog` holds the package name, program version and the name of the target Ubuntu distribution. It contains the uploaders
 e-mail and will only be accepted by Launchpad if the e-mail address corresponds to the GPG key we will later use to sign it with. The actual version is replaced by the string `version_placeholder`.
 
-First we unpack the debian template archive, then we move the file to `supplemental/program`
+First we unpack the debian template archive, then we move the file to `supplemental/program/`
 ```
 x@y:~/RetroRig/supplemental/mame$ tar xfz mame.debian.tar.gz 
 x@y:~/RetroRig/supplemental/mame$ mv debian/changelog .
