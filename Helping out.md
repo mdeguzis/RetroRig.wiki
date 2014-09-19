@@ -41,7 +41,8 @@ on the team, now have gained a lot of knowledge from his code changes and tremen
 ### Building Software Packages
 We are in increasing need of folks to help build software packages for various platforms. The reason we do so, is to make enhancements and fixes particular to our project, such as proper Dual-display support. 
 
-If you would like to help us build packages, the landing page for information is located in the [Building Software Packages](https://github.com/ProfessorKaos64/RetroRig/wiki/Building-Software-Packages) wiki page. Feel free to contact us for direction.
+If you would like to help us build packages, the landing page for information is located in the following wiki pages. If/When more distributions are added, they will appear below.
+* [Building Software Packages (Ubuntu)](https://github.com/ProfessorKaos64/RetroRig/wiki/Building-Software-Packages-%28Ubuntu%29)
 
 <a name="gamepad"></a>
 ***
