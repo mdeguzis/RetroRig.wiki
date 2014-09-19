@@ -53,17 +53,17 @@ The following controllers are currently supported: [Supported Gamepads](https://
 
 The following configurations affect controller usability:
 ````
-$HOME/retrorig/.qjoypad3/ (deprecated > 0.9.5b)
-$HOME/retrorig/.config/antimicro
-$HOME/retrorig/.dolphin-emu/
-$HOME/retrorig/.config/mupen64plus/
-$HOME/retrorig/.mame/cfg/
-$HOME/retrorig/.mess/cfg/
-$HOME/retrorig/.pcsx/
-$HOME/retrorig/.config/pcsx2/
-$HOME/retrorig/.stella/
-$HOME/retrorig/.mednafen/
-$HOME/retrorig/.gens/
+$HOME/.retrorig/.qjoypad3/ (deprecated > 0.9.5b)
+$HOME/.retrorig/.config/antimicro
+$HOME/.retrorig/.dolphin-emu/
+$HOME/.retrorig/.config/mupen64plus/
+$HOME/.retrorig/.mame/cfg/
+$HOME/.retrorig/.mess/cfg/
+$HOME/.retrorig/.pcsx/
+$HOME/.retrorig/.config/pcsx2/
+$HOME/.retrorig/.stella/
+$HOME/.retrorig/.mednafen/
+$HOME/.retrorig/.gens/
 /usr/share/xboxdrv/ (your xboxdrv config file, if modified)
 /etc/init.d/ (your xboxdrv init script, if modified)
 ````
