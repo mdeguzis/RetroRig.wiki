@@ -15,7 +15,7 @@ The easiest thing to do, is just remove the system/console using the Rom Collect
 <a name="unsupported"></a>
 ***
 ### Why isn't X console supported?
-There are a lot of version good reasons for this. Primary, some emulators, such as Dolphin, don't seem to allow you to "preset" you controller config within an ini file before starting (even with profiles). No text editor I tried seemed to make a difference, so it wasn't a "ASCII format" issues or some sort. It seems the only way to set the profiles, is via the GUI. Until problems like this get sorted out, or ever, I will not include the emulator by default, even though it's quite possible to use it (with a keyboard and mouse to set things to the gamepad).
+There are a lot of version good reasons for this. Primary, some emulators don't seem to allow you to "preset" you controller config within an ini file before starting (even with profiles). Furthermore, some presets do not exist to make the entire process "gamepad friendly," but that has largely been solved by including Antimicro control profiles in RCB's XML code.
 
 <a name="features"></a>
 ***
