@@ -11,7 +11,7 @@
    * [Step 7: Customizing the control file](#ubuntu-step7)
    * [Step 8: Adjust the package format](#ubuntu-step8)
    * [Step 9: Compile Test Run](#ubuntu-step9)
-   * [Step 10: Compile Test Run](#ubuntu-step10)
+   * [Step 10: Uploading the software](#ubuntu-step10)
 
 <a name="about"></a>
 ***
@@ -303,8 +303,8 @@ This is a good moment to revert your build operating system to a scratch install
 Only this way you can make sure that all dependencies are satisfied correctly.
 For the very first compile run you can have the script fetch the build environment by using a second command line argument. Later on you can skip the second option ("update").
 ```
-yo@yo:~/RetroRig/supplemental/mame$ cd
-yo@yo:~$ ./RetroRig/supplemental/build-mame-ppa.sh compile update
+x@y:~/RetroRig/supplemental/mame$ cd
+x@y:~$ ./RetroRig/supplemental/build-mame-ppa.sh compile update
 ```
 
 You should see something like this:
@@ -337,9 +337,28 @@ Get your GPG keys ready as described [here](https://wiki.debian.org/Keysigning).
 
 Run
 ```
-yo@yo:~/RetroRig/supplemental/mame$ cd
-yo@yo:~$ ./RetroRig/supplemental/build-mame-ppa.sh 
+x@y:~/RetroRig/supplemental/mame$ cd
+x@y:~$ ./RetroRig/supplemental/build-mame-ppa.sh 
 ```
 and press `y` when being asked to upload.
 
 Check your mail account. Launchpad will send you an e-mail, to inform you about the package being accepted or rejected. If accepted, check the log files in your Launchpad repository. It can take quite a long time to compile. If compiled successfully, it can take another 10 minutes until the package is published. Only then you can do a `sudo apt-get update` to inform your operating system about the new software being available.
+
+Finally, we need to commit the changes to RetroRig:
+
+```
+x@y:~$ cd ~/RetroRig
+x@y:~/RetroRig$ rm -rvf supplemental/mame/debian/ supplemental/mame/*orig* supplemental/*~ supplemental/*~
+x@y:~/RetroRig$ git status
+x@y:~/RetroRig$ git add supplemental/build-mame-ppa.sh supplemental/mame/
+x@y:~/RetroRig$ git commit -m "build script for packages mess and mame"
+[Ubuntu-14.04-Beta 29fc0af] build script for packages mess and mame
+ 6 files changed, 743 insertions(+)
+ create mode 100755 supplemental/build-mame-ppa.sh
+ create mode 100644 supplemental/mame/changelog
+ create mode 100644 supplemental/mame/control
+ create mode 100644 supplemental/mame/format
+ create mode 100644 supplemental/mame/mame.debian.tar.gz
+ create mode 100644 supplemental/mame/mame.dsc
+
+```
