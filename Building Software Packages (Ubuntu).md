@@ -208,7 +208,7 @@ until `binutils-dev` and don't forget to delete all the comma and version requir
                           libqt4-dev libsdl-ttf2.0-dev libsdl1.2-dev libxinerama-dev subversion python-dev zlib1g-dev
 ```
 
-Further down in the build script we need to extract the source code. The build script example `build-gens-ppa.sh` unfortunately was using git, it needs to be changed to tar.
+Further down in the build script we need to extract the source code. The template build script `build-gens-ppa.sh` we used is using git. This needs to be changed to `tar`.
 
 Make sure to check the folder name of the extracted source package!
 ```
