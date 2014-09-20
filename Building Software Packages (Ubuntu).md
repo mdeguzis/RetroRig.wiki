@@ -37,8 +37,8 @@ Below is the current state of packaging:
 | antimicro	            | 2.5.20140905.0           | |n.a.|||
 | qjoypad	            | Removed from 0.9.5b           | |n.a.|||
 | PPSSPP| needs packaging           | |not ok|
-| MAME| needs packaging           | |not ok|
-| MESS| needs packaging           | |not ok|
+| MAME| 1:0.152.0          | |not ok|
+| MESS| 1:0.152.0           | |not ok|
 |gens| 1:2.16.7.2.2          | |ok|in testing|pk,jc|
 
 
