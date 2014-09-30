@@ -2,7 +2,7 @@
 * [About Mednafen](#about)
 * [Configuration File Locations](#config)
 * [Pre-configured changes for RetroRig](#preconfig)
-* [Adjusting Gamepad Controls](#gamepad)
+* [Gamepad Controls and Shortcuts](#gamepad)
 * [BIOS Files](#bios)
 * [SDL2 Support](#sdl2)
 * [Ubuntu PPA packages - beta only](#ppa)
@@ -35,9 +35,10 @@ This section will expand in the future, but I will briefly go over what I change
 
 <a name="gamepad"></a>
 ***
-###  Adjusting Gamepad Controls
-If you are unsatisfied with system controls for Mednafen, here are some handy tips:
+###  Gamepad Controls and ShortcutsIf you are unsatisfied with system controls for Mednafen, here are some handy tips:
+* `Esc` will exit
 * `F1` will show the help
+* `F2` wil remap any control function (such as remapping Esc to a gamepad button)
 * `ALT`+`SHIFT`+`1` will reconfiguring controls for player 1
 * `CTRL`+`SHIFT`+`1` will change the gamepad type
 * `ALT`+`F2` will remap a control function
