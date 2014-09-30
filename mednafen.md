@@ -75,7 +75,7 @@ For more information, please see the [Mednafen documentation website](http://med
 <a name="sdl2"></a>
 ***
 ###  SDL2 Support
-This is currently in progress in the beta to better take advantage of key features of the development library, most notably dual-display support and relative position specification.
+This is currently only in the beta, and is used to better take advantage of key features of the development library, most notably dual-display support and relative position specification. This will soon transition to the main Ubuntu branch.
 
 <a name="ppa"></a>
 ***
