@@ -32,13 +32,13 @@ Below is the current state of packaging:
 | mupen64plus-core      | 2:2.0.1.0	                 | |ok| 
 | mupen64plus (misc. debris)| 2:2.0.0.0 | |n.a.| audio, video, data, etc.||
 | pcsx2	                | 2:1.2.2.1	 |  |ok|||
-| stella	            | 2:4.0.0	                 | |not ok|
+| stella	            | 2:4.0.0	                 | |ok|
 | xbmc	                | 3:13.1.8                   | |ok|
 | antimicro	            | 2.5.20140905.0           | |n.a.|||
 | qjoypad	            | Removed from 0.9.5b           | |n.a.|||
 | PPSSPP| 0:0.9.9.1.1           | |ok|
-| MAME| 1:0.152.0          | |not ok|
-| MESS| 1:0.152.0           | |not ok|
+| MAME| 1:0.152.0          | |ok|
+| MESS| 1:0.152.0           | |ok|
 |gens| 1:2.16.7.2.2          | |ok|in testing|pk,jc|
 
 
