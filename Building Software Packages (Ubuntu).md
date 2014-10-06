@@ -39,7 +39,7 @@ Below is the current state of packaging:
 | PPSSPP| 0:0.9.9.1.1           | |ok|
 | MAME| 1:0.152.0          | |ok|
 | MESS| 1:0.152.0           | |ok|
-|gens| 1:2.16.7.2.2          | |ok|in testing|pk,jc|
+|gens| 1:2.16.7.2.2          | |ok| |pk,jc|
 
 
 <a name="ubuntu"></a>
