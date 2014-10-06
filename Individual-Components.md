@@ -33,4 +33,4 @@ Here you can find a current list of the individual components used for RetroRig.
 <a name="pkg"></a>
 ***
 ### Software Package Status
-For the current version and status of any software packages, please refer to the [Building Software Packages](https://github.com/ProfessorKaos64/RetroRig/wiki/Building-Software-Packages) wiki page.
+For the current version and status of any software packages, please refer to the [Building Software Packages](https://github.com/ProfessorKaos64/RetroRig/wiki/Helping-out#pkgs) section of the Helping Out wiki page.
