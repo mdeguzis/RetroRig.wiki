@@ -171,12 +171,8 @@ Microsoft Corporation Controller [0114]
 ### About the Branches/Plaforms
 I make daily changes to this project, so if you notice something wrong, please submit an issue. There are several branches, noted below. The best thing to do is check the branches pull down menu on the main github page, or the github page stub [here](https://github.com/ProfessorKaos64/RetroRig/branches).
 
-* `master` - main stub, documents (readme)
-* `Ubuntu-14.04` - master/stable branch for Ubuntu 14.04 LTS
-* `Ubuntu-14.04-Beta` - beta/development branch for Ubuntu 14.04 LTS
-* `Arch-Beta` - beta/development branch for Arch Linux (not started/unfinished)
-* `Debian-Jessie-Beta` - beta/development branch for Debian "Jessie" / Testing (not started/unfinished)
-
+* `master` - main repository, documents, readme (stable)
+* `Beta` - upcoming changes being tested, code fixes, enhancements, and more (unstable)
 
 You can use and play around with the other branches by "checking out" another branch like so
 ````
