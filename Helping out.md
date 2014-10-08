@@ -31,10 +31,12 @@ If you are interested in writing documentation, just submit a contact inquiry (t
 <a name="programming"></a>
 ***
 ### Programming
-If you are interested in programming, the project is in need of folks good with Python, the XML structure of XBMC, and writing addons for XBMC. There is a crude "settings" menu in > 0.9.5b of the Ubuntu-14.04-Beta branch, but it will need some big changes to be useful as a settings menu.
+If you are interested in programming, the project is in need of folks good with Python, the XML structure of XBMC, and writing addons for XBMC. There is a crude "settings" menu in > 0.9.5b of the Beta branch, but it will need some big changes to be useful as a settings menu. Developing a competent native (XBMC) menu system for that area is one of the biggest examples where help is needed.
 
 Debugging XBMC is something that you can also help out with the team. You don't need to be an expert programmer. I started this project with moderate Bash programming skills, knowledge of XML, and thanks to JC 
-on the team, now have gained a lot of knowledge from his code changes and tremendous help. 
+on the team, now have gained a lot of knowledge from his code changes and tremendous help. Those that are handy with Python are extremely welcome, as well as C/Cpp programmers.
+
+Features and implementations change over time, so it is hard to pinpoint a singular feature or issue that needs help. With that in mind, joining the IRC channel, contacting PK via libregeek.org, or an issues ticket, is often the best approach to reach out. 
 
 <a name="pkgs"></a>
 ***
