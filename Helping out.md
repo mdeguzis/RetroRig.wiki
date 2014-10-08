@@ -49,7 +49,7 @@ If you would like to help us build packages, the landing page for information is
 <a name="gamepad"></a>
 ***
 ### Gamepad testing
-There is a large need for folks to test out other gamepads. Since there are many configuration files, I ask that you submit a tarball or zip archive of your emulator configurations via the contact page on www.libregeek.org, or note them in a pull request. If there is enough demand to support new controllers, I will make supporting them a larger priority.
+There is a large need for folks to test out other gamepads. Since there are many configuration files, I ask that you submit a tarball or zip archive of your emulator configurations via the contact page on www.libregeek.org, or note them in a pull request. If there is enough demand to support new controllers, I will make supporting them a larger priority. For the moment, the most common controllers (PS3/Xbox 360) are the prime targets. 
 
 The following controllers are currently supported: [Supported Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation#gamepads)
 
@@ -61,7 +61,6 @@ $HOME/.retrorig/.dolphin-emu/
 $HOME/.retrorig/.config/mupen64plus/
 $HOME/.retrorig/.mame/cfg/
 $HOME/.retrorig/.mess/cfg/
-$HOME/.retrorig/.pcsx/
 $HOME/.retrorig/.config/pcsx2/
 $HOME/.retrorig/.stella/
 $HOME/.retrorig/.mednafen/
