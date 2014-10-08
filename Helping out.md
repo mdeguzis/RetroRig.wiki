@@ -114,10 +114,6 @@ The beta branch is mainly for development purposes, and should be considered "un
 
 When you "checkout" a new branch, the files in the source folder of RetroRig literally change instantly (or near instantly). It is a good idea to quit any work in progress, or text editors beforehand, but **some** will let you reload the contents just fine. As far as contributing goes, you can always submit a pull request on the GitHub page or learn more about contributing from GitHub themselves [here](https://help.github.com/articles/fork-a-repo). A cheat sheet can be found at this [PDF link](https://github.com/github/training-materials/blob/master/downloads/github-git-cheat-sheet.pdf?raw=true). 
 
-##### A note about the VirtualBox branch
-
-The vbox-beta branch is a bit unstable and some emulators don't work quite right. For the most part this branch is stale now, as most of the work goes into beta. The branch will likely go unused, or be deleted in the near future. You can refer Issue #18 for the current set of problems and potential fixes.  Please see the wiki for more
-
 <a name="branches"></a>
 ***
 ### Merging code / pushing changes
