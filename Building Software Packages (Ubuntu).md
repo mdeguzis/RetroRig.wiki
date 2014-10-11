@@ -25,7 +25,7 @@ Below is the current state of packaging:
 
 ##### Packaging Status Table
 
-| Program Name          |Version                      | dual monitor support|Comments|Active
+| Program Name          |Version                      | Dual Monitor Support|Comments|Active
 |:-----------------------|:--------------------------:|:----------------:|:----------------:|:----------------:|
 | dolphin-emu	        | 3:4.0.0.2	           |ok| |
 | mednafen	            | 0.9.36.2.2	   |ok|
