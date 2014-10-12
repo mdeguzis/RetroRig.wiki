@@ -27,8 +27,8 @@ Below is the current state of packaging:
 
 | Program Name          |Version                      | Dual Monitor Support|Comments|Active
 |:-----------------------|:--------------------------:|:----------------:|:----------------:|:----------------:|
-| dolphin-emu	        | 3:4.0.0.2	           |ok| |
-| mednafen	            | 0.9.36.2.2	   |ok|
+| dolphin-emu	        | 3:4.0.0.3	           |ok| |
+| mednafen	            | 1:0.9.36.2.2	   |ok|
 | mupen64plus-core      | 2:2.0.1.0	           |ok| 
 | mupen64plus (misc. debris)| 2:2.0.0.0            |n.a.| audio, video, data, etc.||
 | pcsx2	                | 2:1.2.2.2	           |ok|||
