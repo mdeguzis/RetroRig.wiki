@@ -12,6 +12,7 @@
    * [Step 8: Adjust the package format](#ubuntu-step8)
    * [Step 9: Compile Test Run](#ubuntu-step9)
    * [Step 10: Uploading the software](#ubuntu-step10)
+* [Resources](#resources)
 
 <a name="about"></a>
 ***
@@ -362,3 +363,8 @@ x@y:~/RetroRig$ git commit -m "build script for packages mess and mame"
  create mode 100644 supplemental/mame/mame.dsc
 
 ```
+
+<a name="resources"></a>
+***
+###  Resources
+* [GPG Cheat Sheet](http://irtfweb.ifa.hawaii.edu/~lockhart/gpg/gpg-cs.html)
