@@ -65,31 +65,11 @@ For the time being, the RetroRig development phases fall into place as follows:
 ### Next Release Goals
 **Note:** There are so many big changes coming to the next master branch release, that the version number will get a big bump up. Version numbers don't mean much to most, but I try to use them to denote the development stages (see "Version notation" above).
 
-The current release is: **0.9.1**    
-Next release is: **0.9.5** 
+The current release is: **0.9.5**    
+Next release is: **0.9.7** 
 
 Goals for next release:
-
-- [x] Fix for BIOS specifications disappearing after controller type is switched.
-- [x] Ubuntu PPA for emulators (new versions will be tested for compatibility)
-- [x] Brand new theme (Rom Collection Browser themed as well)
-- [x] Initial crude support for pulling up emulator settings, system updater / settings, and applicable utilities for RetroRig (Requires mouse at the moment). In due time, I hope to create a native settings menu.
-- [x] Support for Playstation 2 (PCSX2)
-- [x] Support for Gamecube / Wii (Dolphin, Wii: GC gamepad only)
-- [x] Support for the Atari Lynx (Mednafen)
-- [x] Support for the Sega CD / 32X (Gens GS)
-- [x] Code cleanup in master Ubuntu branch
-- [x] Remove uneeded branches
-- [x] Major fixes to PS3 Bluetooth pairing to accurately set correct MAC Address/ID for external programs that require it
-- [x] XBMC core code changes to allow RCB to act more console like
-- [x] XBMC splash screen with RetroRig tag
-- [x] Debian packaging control file for RetroRig
-- [x] XBMC Display fixes
-- [x] Add experimental SDL2 support for Mednafen
-- [x] Updates to RCB code from SVN
-- [x] Hotpluggable antimicro profiles for RCB to allow modular control designs for obscure emulators
-- [x] Fullscreen/windowed fixes for ROM Collection Browser
-- [x] Sound driver fixes for Mednafen (SDL drive support under SDL2)
+ * TBD
 
 <a name="upcoming"></a>
 ***
