@@ -69,7 +69,10 @@ The current release is: **0.9.5**
 Next release is: **0.9.7** 
 
 Goals for next release:
- * TBD
+ * Improve RetroRig settings menu in XBMC
+ * Fix/Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
+ * Backup all saved games to external location
+ * Automatic installation from Debian package fore core features (configure controller post-install)
 
 <a name="upcoming"></a>
 ***
@@ -79,12 +82,9 @@ This section notes some features I would like to implement. No "release date" wi
 * Support for Mayflash USB adapters
 * Method to load MAME artwork
 * Start with a core set of 8 or so emulators, allow users to enable new ones
-* Automatic installation into deb package and should controller selection / other settings in RetroRig/XBMC itself.
 * System/Console support for: Atari Jaguar, Sega Model 3 (arcade cabinet), Sega Model 2 (arcade cabinet)
-* Backup all saved games
 * Reorganize emulation configuration files and move "general purpose" configurations to a general location in the repo
-* Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
-* Debian, Fedora support
+* Fedora support
 * Add Steam launcher to RetorRig's home screen (Steam doesn't like my gamepad configs, needs testing)
 * Keyboard support if folks want it? Intended for gamepads, but why not? Would need demand
 * Gather more minions and awesome people :)
