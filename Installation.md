@@ -15,8 +15,7 @@ The console listing below is included the default installation set of RetroRig. 
 
 Not every system below is included on every Linux platform/distribution RetroRig supports. Some may function better on one distribution, or worse on another, depending on how it was packaged or compiled. If you see a system missing that you want, you can either submit an Issues ticket, or contact me via [LibreGeek.org](http://www.libregeek.org). Every bit helps, especially with quirky emulators.
 
-* [Systems supported under Ubuntu](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Ubuntu)
-* Systems supported under Debian Wheezy
+* [Systems supported under Ubuntu/Derivatives](https://github.com/ProfessorKaos64/RetroRig/wiki/Supported-Systems:-Ubuntu)
 
 For all other emulator information please see the [Emulator Resource Page](https://github.com/ProfessorKaos64/RetroRig/wiki/Emulator-Resource-Page) wiki entry. You will find emulators under review, as well as a lot of other information.
 
