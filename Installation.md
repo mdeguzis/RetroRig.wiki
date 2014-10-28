@@ -1,4 +1,5 @@
 ### Table of Contents
+* [Supported Platforms/Distros](#platforms)
 * [Supported Consoles](#consoles)
 * [Supported Gamepads](#gamepads)
 * [Pre-requisites](#prereq)
@@ -7,6 +8,17 @@
 * [BIOS Files](#bios)
 * [Using VirtualBox](#vbox)
 * [About the Branches/Plaforms](#branches)
+
+<a name="consoles"></a>
+***
+### Supported Platforms/Distros
+Support is started to expand to a few non-Ubuntu / Debian derivatives, so be sure to check this list often to see if your platform or distribution is supported. If it is not, you will receive a brief message when you start the setup script. Requests for platform/distribution support can be made via an issues ticket.
+ 
+* Ubuntu 14.04 
+* Ubuntu 14.10
+* Linux Mint 17
+* Deepin 2014
+
 
 <a name="consoles"></a>
 ***
