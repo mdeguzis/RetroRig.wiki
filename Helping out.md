@@ -1,5 +1,6 @@
 ### Table of Contents
 * [Intro](#intro)
+* [Getting Started](#starting)
 * [IRC Channel](#irc)
 * [Wiki documentation](#wiki)
 * [Programming](#programming)
@@ -15,6 +16,13 @@
 ***
 ### Intro
 This section will contain guidelines for contributing code/corrections, as well as how you can help out. For now, please keep an eye on "help wanted" tags in the Issues section of the project, as well as any pull requests that are withstanding.
+
+<a name="starting"></a>
+***
+### Getting Started
+Below are some helpful sites and documents to start you out on contributing:
+
+* [Git Reference Documents](http://git-scm.com/docs/)
 
 <a name="irc"></a>
 ***
