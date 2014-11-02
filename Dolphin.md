@@ -22,27 +22,7 @@ The configuraiton files for this component are located at:
 <a name="sysreq"></a>
 ***
 ###  Suggested System Requirements
-Because both Gamecube and Wii games run under Dolphin, each have different system requirements. Dolphin makes use of two processors if present!
-
-##### General
-* Fast CPU with SSE2.
-* GPU with Pixel Shader 2.0 or greater. 
-* Some integrated graphics chips work but it depends on the model (and only with DirectX 9).
-* You must have a video card that supports OpenGL 2.x fully
-* Make sure your graphic drivers are up to date.
-
-##### Gamecube
-* Core 2 Duo/Quad/i3/5 or equivalent clocked @ 2.4 GHz or  higher
-* 4 GB RAM
-* Graphics card with Clock speed @ 600 MHz, Memory Clock @ 900 Mhz, 256 bit Bus or higher
-* Middle of the road hardware is generally ok
-
-##### Wii
-Testing has shown that on middle of the road hardware (test system: core 2 quad / 6 GB RAM / Nvidia GT640), some games behaved slowly. More testing over time will tell. For now, it is reccomended to have a high end configuration for Wii Games
-
-* Intel Core i5/i7  @ 3.2 GHz CPU or higher 
-* Nvidia GeForce GTX 5xx >= 2GB GDDR5 graphics card or equivalent 
-* 6 GB DDR3 RAM or higher
+Because both Gamecube and Wii games run under Dolphin, each have different system requirements. Dolphin makes use of two processors if present! Please see the official [Dolphin FAQ](https://dolphin-emu.org/docs/faq/) for a list of the current system requirements.
 
 <a name="multidisc"></a>
 ***
