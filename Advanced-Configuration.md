@@ -1,7 +1,6 @@
 ### Table of Contents
 * [Intro](#intro)
 * [Individual Components](#components)
-* [Miscellaneous Components](#misc-components)
 * [How it all works](#howitworks)
 * [Backend Files](#backend)
 * [Language support for local folders](#lang)
@@ -32,18 +31,13 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * [Dolphin](https://github.com/ProfessorKaos64/RetroRig/wiki/Dolphin)
 * [AntiMicro](https://github.com/ProfessorKaos64/RetroRig/wiki/AntiMicro)
 
-<a name="misc-components"></a>
-***
-### Miscellaneous components
-* [Desktop Shortcuts](https://github.com/ProfessorKaos64/RetroRig/wiki/Desktop-Shortcuts)
-
 <a name="howitworks"</a>
 ***
 ### How it all works
 
 ###### RetroRig application launcher
 * Path: /usr/share/applications/RetroRig.desktop
-* RetroRig is either launched from the Desktop or Unity shortcuts
+* RetroRig is either launched from the [Desktop Shortcut](https://github.com/ProfessorKaos64/RetroRig/wiki/Desktop-Shortcuts) or Unity shortcuts
 * The desktop file is a standard launcher file that launchers /usr/share/applications/startXBMC.sh
 
 ###### startXBMC.sh
