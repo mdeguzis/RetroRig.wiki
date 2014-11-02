@@ -34,15 +34,16 @@ Basically, once you have an IRC client installed (you should register your nick,
 <a name="wiki"></a>
 ***
 ### Wiki documentation
-If you are interested in writing documentation, just submit a contact inquiry (top right) on www.libregeek.org. I will get the email and respond as soon as I have time.  I know not many folks like writing documentation, but come on...it can be funnnnnnnnnn! heh
+If you are interested in writing documentation, just submit a contact inquiry (top right) on www.libregeek.org. I will get the email and respond as soon as I have time.  I know not many folks like writing documentation, but come on...it can be funnnnnnnnnn! heh. For current areas that need work, please ask on IRC, or via the contact page at www.libregeek.org.
 
 <a name="programming"></a>
 ***
 ### Programming
 If you are interested in programming, the project is in need of folks good with Python, the XML structure of XBMC, and writing addons for XBMC. There is a crude "settings" menu in > 0.9.5b of the Beta branch, but it will need some big changes to be useful as a settings menu. Developing a competent native (XBMC) menu system for that area is one of the biggest examples where help is needed.
 
-Debugging XBMC is something that you can also help out with the team. You don't need to be an expert programmer. I started this project with moderate Bash programming skills, knowledge of XML, and thanks to JC 
-on the team, now have gained a lot of knowledge from his code changes and tremendous help. Those that are handy with Python are extremely welcome, as well as C/Cpp programmers.
+Debugging and programming XBMC is something that you can also help out with the team. You don't need to be an expert programmer. I started this project with moderate Bash programming skills, knowledge of XML, and thanks to JC on the team, now have gained a lot of knowledge from his code changes and tremendous help. Those that are handy with Python are extremely welcome, as well as C/Cpp programmers.
+
+Have a good idea? Don't be afraid to ask! We are very open to adding neat features, so don't hesitate. If there is an emulator feature you cannot get in upstream code, it's possible we would be willing to work that in. There is always work to be done to improve the emulators, services, code, and more.
 
 Features and implementations change over time, so it is hard to pinpoint a singular feature or issue that needs help. With that in mind, joining the IRC channel, contacting PK via libregeek.org, or an issues ticket, is often the best approach to reach out. 
 
@@ -51,8 +52,14 @@ Features and implementations change over time, so it is hard to pinpoint a singu
 ### Building Software Packages
 We are in increasing need of folks to help build software packages for various platforms. The reason we do so, is to make enhancements and fixes particular to our project, such as proper Dual-display support. 
 
-If you would like to help us build packages, the landing page for information is located in the following wiki pages. If/When more distributions are added, they will appear below.
+We are currently in need of packaging help for:
+* Arch Linux (AUR)
+* Fedora (RPM)
+
+If you would like to help us build packages, the landing page for information is located in the following wiki pages. If/When more distributions are added, they will appear below. The sections below only pertain to information that has been currently compiled for contributors.
 * [Building Software Packages (Ubuntu)](https://github.com/ProfessorKaos64/RetroRig/wiki/Building-Software-Packages-%28Ubuntu%29)
+
+For all other information not in the wiki, please check back for updates.
 
 <a name="gamepad"></a>
 ***
@@ -67,14 +74,16 @@ $HOME/.retrorig/.qjoypad3/ (deprecated > 0.9.5b)
 $HOME/.retrorig/.config/antimicro
 $HOME/.retrorig/.dolphin-emu/
 $HOME/.retrorig/.config/mupen64plus/
+$HOME/.retrorig/.config/ppsspp
 $HOME/.retrorig/.mame/cfg/
 $HOME/.retrorig/.mess/cfg/
 $HOME/.retrorig/.config/pcsx2/
 $HOME/.retrorig/.stella/
 $HOME/.retrorig/.mednafen/
 $HOME/.retrorig/.gens/
-/usr/share/xboxdrv/ (your xboxdrv config file, if modified)
-/etc/init.d/ (your xboxdrv init script, if modified)
+/usr/default/xboxdrv/ (your xboxdrv config file, if modified)
+/etc/init.d/xboxdrv (your xboxdrv init script)
+/etc/init.d/sixad (your Playstation Bluetooth init script)
 ````
 <a name="emulators"></a>
 ***
