@@ -2,7 +2,8 @@
 * [Intro](#intro)
 * [Individual Components](#components)
 * [Miscellaneous Components](#misc-components)
-* [Backend Configurations](#backend)
+* [How it all works](#howitworks)
+* [Backend Files](#backend)
 * [Language support for local folders](#lang)
 * [Controller configurations](#controllers)
 * [Suggested Emulators](#emus)
@@ -36,10 +37,51 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 ### Miscellaneous components
 * [Desktop Shortcuts](https://github.com/ProfessorKaos64/RetroRig/wiki/Desktop-Shortcuts)
 
+<a name="howitworks"</a>
+***
+### How it all works
+
+###### RetroRig application launcher
+* Path: /usr/share/applications/RetroRig.desktop
+* RetroRig is either launched from the Desktop or Unity shortcuts
+* The desktop file is a standard launcher file that launchers /usr/share/applications/startXBMC.sh
+
+###### startXBMC.sh
+* Path: /usr/share/applications/startXBMC.sh
+* startXBMC.sh is referenced from the application launcher
+* It's main job is to handle the environment paths and status of RetroRig
+* The $HOME path is set for RetroRig 
+* The main xbmc-retrorig excutable is run
+* xbmc-retrorig is continually monitored for it's application state (running/not running)
+
+###### xbmc-retrorig
+* Path: /usr/bin/xbmc-retrorig
+* This file takes care of launching our modified versions of xbmc.bin, as well as the typical logging XBMC provides.
+
+###### gp_autodetect_xbmc
+* Path: /usr/share/applications/gp_autodetect_xbmc.sh
+* This monitoring script detects if there is a disconnection in the controller
+* If a connection is severed, XBMC is notified of the change and triggers a small piece of code to reinitialize the joysticks.
+
+##### rescan
+* Path: /etc/init.d/rescan
+* This service starts, stops or restarts gp_autodetect_xbmc.sh based on the running state of XBMC
+* The service also is responsible for determining if the correct patched version of XBMC is present
+
+##### Controller init services
+* Path: dependent on distro
+* Most commonly, xboxdrv is used for most controller types, sixad for PS3 Bluetooth services
+* xboxdrv uses /etc/default/xboxdrv to maintain it's service configuration file
+
 <a name="backend"></a>
 ***
-###  Backend configurations
-For all affected files and backend configurations, the code is commented in that spot. Most, if not all notation about this, is contained in the scriptmodules/ folder on GitHub. Very soon, I will write in a function to save all the current configs as ".old" files for restoration purposes. The beta branch currently **switches to its own dotfile** (`.retrorig`), so this list will change soon. A general summary of affected file/folder locations are as follows:
+###  Backend Files
+For all affected files and backend configurations, the code is commented in that spot. Most, if not all notation about this, is contained in the scriptmodules/ folder on GitHub. 
+
+#### How RetroRig functions
+For historical purposes, and to remind even myself what I'm doing half the time, I thought that it would be pertinent to sketch just how RetroRig launches and interacts with files. This area is subject to change and may not always be 100% up to date.
+
+A general summary of affected file/folder locations are as follows:
 
 #### Application files
 * $HOME/.retrorig/.xbmc
@@ -48,7 +90,6 @@ For all affected files and backend configurations, the code is commented in that
 * /usr/share/applications/gp_autodetect.sh 
 
 ##### Utilities / Tools 
-* $HOME/.retrorig/.qjoypad3
 * $HOME/.retrorig/.config/antimicro
 
 ##### Emulators
@@ -61,9 +102,10 @@ For all affected files and backend configurations, the code is commented in that
 * $HOME/.retrorig/.mess
 * $HOME/.retrorig/.mame
 
-##### System Files
+##### System Files (dependent on distro type)
 * /etc/default/xboxdrv
 * /etc/init.d/xboxdrv
+* /etc/init.d/sixad
 * /etc/init.d/rescan
 * /usr/bin/xbmc-retrorig
 
