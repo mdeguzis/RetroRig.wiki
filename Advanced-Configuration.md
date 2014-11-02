@@ -35,12 +35,12 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 ***
 ### How it all works
 
-###### RetroRig application launcher
+##### RetroRig application launcher
 * Path: /usr/share/applications/RetroRig.desktop
 * RetroRig is either launched from the [Desktop Shortcut](https://github.com/ProfessorKaos64/RetroRig/wiki/Desktop-Shortcuts) or Unity shortcuts
 * The desktop file is a standard launcher file that launchers /usr/share/applications/startXBMC.sh
 
-###### startXBMC.sh
+##### startXBMC.sh
 * Path: /usr/share/applications/startXBMC.sh
 * startXBMC.sh is referenced from the application launcher
 * It's main job is to handle the environment paths and status of RetroRig
@@ -48,11 +48,11 @@ Many configuration files and pre-sets are setup within RetroRig. Each component 
 * The main xbmc-retrorig excutable is run
 * xbmc-retrorig is continually monitored for it's application state (running/not running)
 
-###### xbmc-retrorig
+##### xbmc-retrorig
 * Path: /usr/bin/xbmc-retrorig
 * This file takes care of launching our modified versions of xbmc.bin, as well as the typical logging XBMC provides.
 
-###### gp_autodetect_xbmc
+##### gp_autodetect_xbmc
 * Path: /usr/share/applications/gp_autodetect_xbmc.sh
 * This monitoring script detects if there is a disconnection in the controller
 * If a connection is severed, XBMC is notified of the change and triggers a small piece of code to reinitialize the joysticks.
