@@ -77,7 +77,7 @@ For historical purposes, and to remind even myself what I'm doing half the time,
 
 A general summary of affected file/folder locations are as follows:
 
-#### Application files
+##### Application files
 * $HOME/.retrorig/.xbmc
 * /usr/share/applications/startXBMC.sh
 * /usr/share/applications/RetroRig.desktop
