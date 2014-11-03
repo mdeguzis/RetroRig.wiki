@@ -23,7 +23,6 @@ Here you can find a current list of the individual components used for RetroRig.
 * [Mednafen](https://github.com/ProfessorKaos64/RetroRig/wiki/mednafen)
 * [MESS](https://github.com/ProfessorKaos64/RetroRig/wiki/mess)
 * [Mupen64plus](https://github.com/ProfessorKaos64/RetroRig/wiki/mupen64plus)
-* [Qjoypad](https://github.com/ProfessorKaos64/RetroRig/wiki/qjoypad)
 * [ROM Collection Browser](https://github.com/ProfessorKaos64/RetroRig/wiki/ROM-Collection-Browser)
 * [Stella](https://github.com/ProfessorKaos64/RetroRig/wiki/stella)
 * [Ubuntu 14.04 LTS](releases.ubuntu.com/14.04/)
