@@ -53,7 +53,10 @@ sudo apt-get install dialog git figlet
 ***
 ### Installation
 
-RetroRig will try to install the pre-requisites for you (for instance, if you download the zip archive), but if you experience any issues starting the script,enusre they exist with the CLI commands 'which [pkg_name]" where [pkg_name] is the application.
+#### Warning:
+RetroRig implements a separated ".xbmc" configuration folder, wowever, we do not have separated xbmc itself. RetroRig will upgrade XBMC to the latest Helix (Now called Kodi). It is paramount to check in advance, if all your regular xbmc plugins, skins, etc. still work under Helix. 
+
+RetroRig will try to install the installation pre-requisites for you (for instance, if you download the zip archive), but if you experience any issues starting the script,enusre they exist with the CLI commands 'which [pkg_name]" where [pkg_name] is the application.
 
 To clone this repo via the CLI:
 
@@ -62,13 +65,9 @@ To clone this repo via the CLI:
 To install:
 ````
 cd RetroRig
-git checkout <platform>  
-sudo ./retrorig_setup.sh
+sudo ./retrorig-setup.sh
 ````
-
-Substitute `<platform>` with your Linux distribution. See the branches pulldown menu at the top of the github repository for all available options (or the [Branches](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation#branches) section below).You can also download a zip file or by other means on the main github page.  
-
-You can also download a zip file or by other means on the github page.
+You can also download a zip file or by other means on the github page. Be aware that you can also peform a `git checkout beta` after cloning the repository to install/update to the beta. Please backup your .retrorig/ and ~/RetroRig/ directories beforehand please!
 
 ##### Ascinema video tutorials
 You can also view some video tutorials on certain installation, troubleshooting, and how-to procedures. This is a new piece that should help out folks. Please see the [Video Walkthroughs](https://github.com/ProfessorKaos64/RetroRig/wiki/Video-Walkthroughs) wiki page.
