@@ -69,10 +69,13 @@ The current release is: **0.9.5**
 Next release is: **0.9.7** 
 
 Goals for next release:
- * Improve RetroRig settings menu in XBMC
- * Fix/Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
- * Backup all saved games to external location
- * Automatic installation from Debian package fore core features (configure controller post-install)
+* Improve RetroRig settings menu in XBMC
+* Split GC/Wii config file locations for Dolphin, to allow individual adjustments and proper controller states
+* Fix settings menu in XBMC / Improve functionality
+* Confirm all PPA packages update correctly
+* Fix/Add hotplugging for USB devices (Wired Xbox 360 and PS3 controllers)
+* Backup all saved games to external location
+* Automatic installation from Debian package fore core features (configure controller post-install)
 
 <a name="upcoming"></a>
 ***
