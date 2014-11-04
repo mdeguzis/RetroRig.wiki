@@ -55,7 +55,7 @@ sudo apt-get install dialog git figlet
 ### Installation
 
 ###### Warning!
-RetroRig implements a separated ".xbmc" configuration folder, wowever, we do not have separated xbmc itself. RetroRig will upgrade XBMC to the latest Helix (Now called Kodi). It is paramount to check in advance, if all your regular xbmc plugins, skins, etc. still work under Helix. 
+RetroRig implements a separated ".xbmc" configuration folder, however, we do not have separated xbmc itself. RetroRig will upgrade XBMC to the latest Helix (Now called Kodi). It is paramount to check in advance, if all your regular xbmc plugins, skins, etc. still work under Helix. 
 
 RetroRig will try to install the installation pre-requisites for you (for instance, if you download the zip archive), but if you experience any issues starting the script,enusre they exist with the CLI commands 'which [pkg_name]" where [pkg_name] is the application.
 
