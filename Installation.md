@@ -53,7 +53,7 @@ The preferred method for typical users, is to install RetroRig from the package 
 ###### Warning!
 RetroRig implements a separated ".xbmc" configuration folder, however, we do not have separated xbmc itself. RetroRig will upgrade XBMC to the latest Helix (Now called Kodi). It is paramount to check in advance, if all your regular xbmc plugins, skins, etc. still work under Helix. 
 
-#### Typical Method: preferred for most users
+#### Typical Method: Pre built package
 There are two ways you can approach this. You can either add our repository (noted below), or download the direct package "retrorig-setup" from the same area.
 
 ```
@@ -63,7 +63,7 @@ sudo apt-get install retrorig-setup
 sudo retrorig-setup
 ```
 
-#### Github Method: For adventure seekers, CLI fans, and developers:
+#### Alternate Method: Github
 To clone this repo via the CLI:
 
 `git clone https://github.com/ProfessorKaos64/RetroRig`
