@@ -20,7 +20,6 @@ Support is started to expand to a few non-Ubuntu / Debian derivatives, so be sur
 * Linux Mint 17
 * Deepin 2014
 
-
 <a name="consoles"></a>
 ***
 ### Supported Consoles
@@ -45,11 +44,8 @@ Please refer to the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/
 <a name="prereq"></a>
 ***
 ### Pre-requisites
+The preferred method for typical users, is to install RetroRig from the package provided. There are no pre-requisites if you install via a compiled package, such as the retrorig-setup package from the Ubuntu PPA we have. If, however, you use the direct github installation method, it is required you have at the minimum, dialog installed to use the installer. Figlet (to display the welcome banner) is optional, and not a hard-dependency.
 
-You will need git, figlet, and dialog to run the installer (the script will try to install them for you):
-````
-sudo apt-get install dialog git figlet
-````
 <a name="install"></a>
 ***
 ### Installation
@@ -57,8 +53,17 @@ sudo apt-get install dialog git figlet
 ###### Warning!
 RetroRig implements a separated ".xbmc" configuration folder, however, we do not have separated xbmc itself. RetroRig will upgrade XBMC to the latest Helix (Now called Kodi). It is paramount to check in advance, if all your regular xbmc plugins, skins, etc. still work under Helix. 
 
-RetroRig will try to install the installation pre-requisites for you (for instance, if you download the zip archive), but if you experience any issues starting the script,enusre they exist with the CLI commands 'which [pkg_name]" where [pkg_name] is the application.
+#### Typical Method: preferred for most users
+There are two ways you can approach this. You can either add our repository (noted below), or download the direct package "retrorig-setup" from the same area.
 
+```
+sudo add-apt-repository ppa:mdeguzis/retrorig
+sudo apt-get update
+sudo apt-get install retrorig-setup
+sudo retrorig-setup
+```
+
+#### Github Method: For adventure seekers, CLI fans, and developers:
 To clone this repo via the CLI:
 
 `git clone https://github.com/ProfessorKaos64/RetroRig`
