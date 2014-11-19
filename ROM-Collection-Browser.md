@@ -318,7 +318,7 @@ Notes:
 
 ***
 #### Sega Genesis
-Emulator in use: mednafen  
+Emulator in use: Gens GS  
 Emulator parameters: %ROM%   
 Accepted formats for ROMs: *.zip,*.bin   
 Notes:  
