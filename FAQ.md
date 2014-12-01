@@ -1,9 +1,15 @@
 ### Table of contents
+* [Why does it take forever for RCB to scrape my ROMs?](#rcbscrape)
 * [Why do I have to have so many systems in the RCB list?](#rcblist)
 * [Why isn't X console supported?] (#unsupported)
 * [When will feature X come out?](#features)
 * [Why don't I just load XBMC+RCB myself?](#whyretro)
 * [Should I use branch X over the master branch?](#branches)
+
+<a name="rcbscrape"></a>
+***
+### Why does it take forever for RCB to scrape my ROMs?
+This is a shortcoming of the scraping functionality of RCB, and largely out of my control, for now. If you have hundreds of ROMs in a given system's folder, it will take time. If there is a specific game you want to play, you can either not scrape the artwork and info for the time being, or scrape a few games, with the rest running the operation over night.
 
 <a name="rcblist"></a>
 ***
