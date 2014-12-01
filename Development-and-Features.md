@@ -59,7 +59,6 @@ For the time being, the RetroRig development phases fall into place as follows:
 * BIOS checker for existing emulators
 * Enable XBMC session to boot directly to XBMC without Unity (beta, unstable)
 * Backup/restore old configuration folders
-* Package updates for PPA builds
 
 <a name="nextup"></a>
 ***
@@ -75,6 +74,7 @@ Goals for next release:
 * Steam Big Picture support from within RetroRig
 * Log file fixes
 * Code cleanup / syntax fixes
+* Package updates for PPA builds
 
 <a name="upcoming"></a>
 ***
