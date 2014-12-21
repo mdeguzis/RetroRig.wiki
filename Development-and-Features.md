@@ -65,13 +65,12 @@ For the time being, the RetroRig development phases fall into place as follows:
 ### Next Release Goals
 **Note:** There are so many big changes coming to the next master branch release, that the version number will get a big bump up. Version numbers don't mean much to most, but I try to use them to denote the development stages (see "Version notation" above).
 
-The current release is: **0.9.7**    
-Next release is: **0.9.8** 
+The current release is: **0.9.8**    
+Next release is: **0.9.9** 
 
 Goals for next release:
 * Improve RetroRig settings menu in XBMC
 * Fix settings menu in XBMC / Improve functionality
-* Steam Big Picture support from within RetroRig
 * Log file fixes
 * Code cleanup / syntax fixes
 * Package updates for PPA builds
