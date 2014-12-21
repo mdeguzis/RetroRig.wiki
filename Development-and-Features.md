@@ -38,6 +38,7 @@ For the time being, the RetroRig development phases fall into place as follows:
 * Modular design to allow any functional emulator that is gamepad friendly
 * Auto-install software, emulator configs, and required components
 * Many supported consoles (Please see the wiki under [installation](https://github.com/ProfessorKaos64/RetroRig/wiki/Installation))
+* Steam launcher integration on the main screen
 * Preset Controller mappings for supported gamepads
 * Save state, load state, exit emulators with gamepad
 * A cobbled together "first run" state of RCB with a blank games database and pre-set configs
