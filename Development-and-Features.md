@@ -75,13 +75,14 @@ Goals for next release:
 * Log file fixes
 * Code cleanup / syntax fixes
 * Package updates for PPA builds
+* Support for Mayflash USB adapters (Gamecube/SNES)
 
 <a name="upcoming"></a>
 ***
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
-* Support for Mayflash USB adapters
+* Provide option to load fallback XBMC/Kodi if ours is not available for platform?
 * Method to load MAME artwork
 * Start with a core set of 8 or so emulators, allow users to enable new ones
 * System/Console support for: Atari Jaguar, Sega Model 3 (arcade cabinet), Sega Model 2 (arcade cabinet)
