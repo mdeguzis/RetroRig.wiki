@@ -76,6 +76,7 @@ Goals for next release:
 * Code cleanup / syntax fixes
 * Package updates for PPA builds
 * Support for Mayflash USB adapters (Gamecube/SNES)
+* Bug fixes
 
 <a name="upcoming"></a>
 ***
