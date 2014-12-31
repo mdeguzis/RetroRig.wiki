@@ -83,6 +83,7 @@ Goals for next release:
 ### Upcoming Planned Features
 This section notes some features I would like to implement. No "release date" will be given. Some features will trickle into upcoming releases, others are merely "pipedreams" that I must look into. Please do not expect all items below to become part of RetroRig. Please request features on the issues page.
 
+* Support for Xbox One and Playstation 4 controllers.
 * Provide option to load fallback XBMC/Kodi if ours is not available for platform?
 * Method to load MAME artwork
 * Start with a core set of 8 or so emulators, allow users to enable new ones
