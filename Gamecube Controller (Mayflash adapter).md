@@ -1,5 +1,8 @@
 ### Controller Layout: Gamecube Controller
 
+##### Warning!
+Save state controls are not* supported on the Gamcube Controller due to button limitations
+
 * [Atari 2600](#at2600)
 * [Atari Lynx](#lynx)
 * [Gamecube](#gamecube)
@@ -34,8 +37,6 @@ Booster top trigger (B)
 Select (Start)
 Reset (Y)
 Exit emulator (Z)
-Quick Save State (Dpad Right)
-Quick Load State (Dpad Left)
 ````
 
 <a name="lynx"></a>
@@ -68,8 +69,7 @@ L (LT)
 R (RT)
 Start (Start)
 Swap discs (Keyboard "C") - Unfortunately, this requires a keyboard or mouse for now.
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
+
 Exit emulator (Guide)
 ````
 
