@@ -27,7 +27,7 @@
 ***
 #### Atari 2600
 ````
-Primary Control: Dpad
+Primary Control: Joystick
 Paddle Game Control: Joystick left/right
 Fire (× cross)
 Booster top trigger (○ circle)
