@@ -27,32 +27,31 @@
 #### Atari 2600
 
 ````
-Primary Control: Dpad
-Paddle Game Control: Dpad
+Primary Control: Joystick
+Paddle Game Control: Joystick
 Fire (A)
 Booster top trigger (B)
 Select (Start)
-Reset (Select)
-Exit emulator (Guide)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
+Reset (Y)
+Exit emulator (Z)
+Quick Save State (Dpad Right)
+Quick Load State (Dpad Left)
 ````
 
 <a name="lynx"></a>
 ***
 #### Atari Lynx
-This emulator is currently being implemented in the beta branch(s) and is not yet complete!!!
 ```
-Primary control: Dpad
+Primary control: Joystick
 B (inner) (A)
 A (outer) (B)
-Option 1 (upper): RB
-Option 2 (lower): RT
+Option 1 (upper): (Y)
+Option 2 (lower): (X)
 Pause (Start)
-Select (Select)
-Exit emulator (Guide)
-Quick Save State (Left-Thumbstick click)
-Quick Load State (Right-Thumstick click)
+Select (none)
+Exit emulator (Z)
+Quick Save State (Dpad Left)
+Quick Load State (Dpad Right)
 ````
 
 <a name="gamecube"></a>
