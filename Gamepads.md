@@ -1,7 +1,7 @@
 ### Table of Contents
 * [About](#about)
 * [Controllers supported by default](#supported)
-* [Unsupported controllers](#unsupported)
+* [Unsupported Emulators for Controllers](#unsupported)
 * [Controller Layouts](#layouts)
 
 <a name="about"></a>
@@ -19,10 +19,11 @@ This page serves as a configuration guide for the different supported controller
 
 <a name="unsupported"></a>
 ***
-### Unsupported controllers
-The list below is a rough overview of unsupported controllers that have been asked for, but have not yet been fully implementted. This does **not** mean documentation will not be provided, it merely means that the controller is not a selectable option during install and must be manually configured for various reasons. 
+### Unsupported Emulators for Controllers
+The list below is a rough overview of unsupported emulators for certain gamepads/controllers. Some gamepads, such as the Gamecube controller, and the obvious example, the SNES controller, cannot play every emulator 100% due to button or functional limitations.
 
-* TBD
+#### Gamecube Controller (Mayflash Adapter)
+* PXSX2 (Playstation 2)
 
 <a name="layouts"></a>
 ***
