@@ -451,6 +451,7 @@ Due to the dpad and triggers being mapped as buttons, the entire XML keyboard ma
 ##### General
 ````
 Primary Control: Dpad
+Select: (A)
 Back (B)
 Context Menu (X)
 Full Screen, Menu on home screen (Y)
@@ -467,10 +468,10 @@ Fullscreen (X)
 Skip next (Y)
 Codec Info (LB)
 Show Time (RB)
-Info (Back)
-OSD (start)
-Fast forward (RT)
-Rewind (LT)
+Info (Start)
+OSD (none)
+Fast forward (none)
+Rewind (none)
 BigStepForward (dpad up)
 BigStepBack (dpad down)
 StepBack (dpad left)
