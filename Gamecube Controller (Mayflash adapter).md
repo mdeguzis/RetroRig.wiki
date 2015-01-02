@@ -78,13 +78,13 @@ Exit emulator (Guide)
 #### GB
 ````
 Primary Control: Dpad  
-A (B)  
-B (A)  
+A (A)  
+B (B)  
 Start (Start)  
-Select (Select)  
-Exit emulator (Guide)  
-Quick Save State (Left-Thumbstick click)  
-Quick Load State (Right-Thumstick click)  
+Select (Y)  
+Exit emulator (Z)  
+Quick Save State (Dpad Right)  
+Quick Load State (Dpad Left)  
 ````
 
 <a name="gba"></a>
