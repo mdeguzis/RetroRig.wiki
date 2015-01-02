@@ -31,4 +31,3 @@ The list below is a rough overview of unsupported emulators for certain gamepads
 * [Xbox 360 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout-Xbox-360-Controller)
 * [Playstation 3 Controller](https://github.com/ProfessorKaos64/RetroRig/wiki/Layout-PS3-Sixaxis-Controller)
 * [Generic 16 button USB](https://github.com/ProfessorKaos64/RetroRig/wiki/generic_16btn_USB)
-* [Gamecube Controller (Mayflash Adapter) - In progress](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamecube-Controller-%28Mayflash-adapter%29)
