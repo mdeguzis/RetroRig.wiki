@@ -10,6 +10,8 @@
 ###  About Dolphin
 Dolphin is a free and open-source emulator of Nintendo GameCube, Wii and Triforce that runs on Windows, OS X, Linux, and Android. It was the first emulator to successfully run commercial Nintendo GameCube and Wii games, and is the only emulator capable of running commercial Wii games. Its name refers to the development codename for the GameCube.
 
+**Using X.Org / Nouveau drivers is not supported!**
+
 <a name="config"></a>
 ***
 ###  Configuration File Locations
