@@ -23,7 +23,7 @@ This page serves as a configuration guide for the different supported controller
 The list below is a rough overview of unsupported emulators for certain gamepads/controllers. Some gamepads, such as the Gamecube controller, and the obvious example, the SNES controller, cannot play every emulator 100% due to button or functional limitations.
 
 #### Gamecube Controller (Mayflash Adapter)
-* PXSX2 (Playstation 2)
+* PCSX2 (Playstation 2)
 
 <a name="layouts"></a>
 ***
