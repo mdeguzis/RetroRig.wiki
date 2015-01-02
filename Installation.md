@@ -39,7 +39,7 @@ For all other emulator information please see the [Emulator Resource Page](https
 * Playstation 3 Sixaxis (Bluetooth) 
 * Playstation 3 Sixaxis (Wired) 
 
-Please refer to the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) section of the wiki for supported and unsupported controller documentation, including button mappings and layouts for the emulators.
+Please refer to the [Gamepads](https://github.com/ProfessorKaos64/RetroRig/wiki/Gamepads) section of the wiki for supported and unsupported controller documentation, including button mappings and layouts for the emulators. Please take note that some emulators are **not supported** under certain gamepads due to button limitations or restrictions!
 
 <a name="prereq"></a>
 ***
