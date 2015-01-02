@@ -1,4 +1,4 @@
-### Controller Layout: Generic 16 button USB
+### Controller Layout: Gamecube Controller
 
 * [Atari 2600](#at2600)
 * [Atari Lynx](#lynx)
